@@ -194,6 +194,26 @@ function initTimers() {
   });
 }
 
+let currentScale = 1;
+
+function applyScale() {
+  document.documentElement.style.fontSize = `${+(16 * currentScale).toFixed(2)}px`;
+  const resetBtn = document.getElementById('scale-reset-btn');
+  if (resetBtn) {
+    resetBtn.title = `Ripristina dimensione testo al 100% (attuale: ${Math.round(currentScale * 100)}%)`;
+  }
+}
+
+function changeScale(delta) {
+  currentScale = Math.min(1.4, Math.max(0.75, +(currentScale + delta).toFixed(2)));
+  applyScale();
+}
+
+function resetScale() {
+  currentScale = 1;
+  applyScale();
+}
+
 document.addEventListener('keydown', (e) => {
   if (activeModalEl) {
     if (e.key === 'Escape') {
@@ -209,6 +229,10 @@ document.addEventListener('keydown', (e) => {
   } else if (e.key === 'ArrowLeft') {
     e.preventDefault();
     prevSlide();
+  } else if (e.key === '+' || e.key === '=') {
+    changeScale(0.1);
+  } else if (e.key === '-') {
+    changeScale(-0.1);
   }
 });
 

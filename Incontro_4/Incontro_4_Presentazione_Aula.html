@@ -132,15 +132,23 @@
       background: rgba(74, 222, 128, 0.12);
       border-color: var(--accent-green);
     }
+    header { padding: 12px 24px; gap: 12px; }
+    header .brand { font-size: 16px; }
+    header .controls { gap: 8px; flex-wrap: wrap; }
+    header button, header select { font-size: 14px; padding: 7px 12px; }
+    header .badge { font-size: 13px; padding: 4px 12px; }
+    footer { font-size: 14px; padding: 9px 24px; }
   </style>
 </head>
 <body>
   <header>
     <div class="brand">
       <span>🎓 VALUTARE PER CRESCERE · Incontro 4 di 5 (4h)</span>
-      <span id="block-badge" class="badge b1">Blocco 1 · Area 1 (00:00–01:50)</span>
     </div>
     <div class="controls">
+      <button type="button" onclick="changeScale(-0.1)" title="Riduci dimensione testo (-)">A−</button>
+      <button type="button" id="scale-reset-btn" onclick="resetScale()" title="Ripristina dimensione testo al 100%">100%</button>
+      <button type="button" onclick="changeScale(0.1)" title="Ingrandisci dimensione testo (+)">A+</button>
       <button id="prev-btn" onclick="prevSlide()" title="Slide precedente (Freccia Sinistra)">◀ Prec</button>
       <select id="slide-select" onchange="jumpToSlide(this.value)" aria-label="Seleziona slide"></select>
       <span id="counter" class="badge">Slide 1 / 14</span>
