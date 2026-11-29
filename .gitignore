@@ -1,5 +1,6 @@
 # Esclusione documenti compilati e PDF
 *.pdf
+!Incontro_3/Griglia_Valutazione_Avverbi_Vaghi.pdf
 
 # File temporanei
 temp_*

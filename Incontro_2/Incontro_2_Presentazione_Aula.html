@@ -38,7 +38,7 @@
         <div class="card highlight-green">
           <h2>🎯 Cosa Facciamo Oggi in Laboratorio</h2>
           <ul>
-            <li><strong>Concetti generali A&amp;K (4×6) + KSM</strong> ed <strong>esempi specifici per materia</strong> (menù a tendina).</li>
+            <li><strong>Concetti generali A&amp;K (4×6) + KSM</strong> ed <strong>esempi specifici per materia</strong>.</li>
             <li><strong>Pratica su Gemini for Education</strong>: Drive, Thinking, Canvas e Skill.</li>
             <li><strong>Fase 2A (30')</strong>: Radiografia di una verifica reale.</li>
             <li><strong>Fase 2B (55')</strong>: Verifica UDL a 3 Livelli + <em>"Caccia all'errore"</em>.</li>
@@ -155,7 +155,7 @@
       </table>
       <div class="subject-bridge-banner">
         <div class="subject-bridge-text">
-          <div class="subject-bridge-title">🎯 <strong>Esempi specifici per le materie disponibili!</strong> Clicca su una materia o apri il menù a tendina nella Slide 4:</div>
+          <div class="subject-bridge-title">🎯 <strong>Esempi specifici per le materie disponibili!</strong> Clicca su una materia per aprire direttamente la scheda nella Slide 4:</div>
           <div class="subject-bridge-tags">
             <button type="button" class="subject-mini-btn" onclick="openSubjectExample('narrativa', 3)">📖 Narrativa italiana</button>
             <button type="button" class="subject-mini-btn" onclick="openSubjectExample('grammatica', 3)">🧩 Grammatica italiana</button>
@@ -164,35 +164,23 @@
             <button type="button" class="subject-mini-btn" onclick="openSubjectExample('matematica', 3)">📐 Matematica</button>
           </div>
         </div>
-        <button type="button" class="subject-bridge-cta" onclick="nextSlide()">📚 Menù Esempi per Materia ▶</button>
+        <button type="button" class="subject-bridge-cta" onclick="nextSlide()">📚 Vai agli Esempi per Materia ▶</button>
       </div>
     </section>
 
-    <!-- SLIDE 4 (ESEMPI SPECIFICI PER MATERIA CON MENÙ A TENDINA BEN VISIBILE) -->
-    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="4. Esempi Specifici per Materia (Menù a Tendina)">
+    <!-- SLIDE 4 (ESEMPI SPECIFICI PER MATERIA CON SELETTORE BEN VISIBILE) -->
+    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="4. Esempi Specifici per Materia">
       <div class="slide-header" style="margin-bottom:0.85rem; padding-bottom:0.65rem;">
         <div class="slide-kicker">Applicazione Disciplinare · Dal Modello Generale ai Quesiti Reali di Verifica</div>
         <h1>Esempi Specifici per Materia (Matrice A&amp;K × KSM)</h1>
       </div>
 
       <div class="subject-selector-box">
-        <div class="subject-selector-main">
-          <div class="subject-selector-info">
-            <span class="subject-selector-kicker">🔽 Menù Esempi Disciplinari · 5 Materie</span>
-            <label for="subject-examples-select" class="subject-selector-label">Seleziona la materia dal menù a tendina per vedere gli esempi specifici:</label>
-          </div>
-          <div class="subject-select-wrap">
-            <select id="subject-examples-select" class="subject-select-dropdown" onchange="selectSubjectExample(this.value)" aria-label="Seleziona esempi specifici per materia">
-              <option value="narrativa">📖 Narrativa italiana</option>
-              <option value="grammatica">🧩 Grammatica italiana</option>
-              <option value="geografia">🌍 Geografia</option>
-              <option value="inglese">🇬🇧 Inglese</option>
-              <option value="matematica">📐 Matematica</option>
-            </select>
-          </div>
+        <div class="subject-selector-info">
+          <span class="subject-selector-kicker">🎯 Esempi Specifici per Materia · 5 Discipline</span>
+          <div class="subject-selector-label">Clicca su una materia per visualizzare gli esempi su K (40%), S (40%) e M (20%):</div>
         </div>
-        <div class="subject-quick-pills" role="group" aria-label="Scelta rapida materia">
-          <span class="subject-quick-label">Accesso rapido materie:</span>
+        <div class="subject-quick-pills" role="group" aria-label="Seleziona materia">
           <button type="button" class="subject-pill is-active" data-subject="narrativa" aria-pressed="true" onclick="selectSubjectExample('narrativa')">📖 Narrativa italiana</button>
           <button type="button" class="subject-pill" data-subject="grammatica" aria-pressed="false" onclick="selectSubjectExample('grammatica')">🧩 Grammatica italiana</button>
           <button type="button" class="subject-pill" data-subject="geografia" aria-pressed="false" onclick="selectSubjectExample('geografia')">🌍 Geografia</button>

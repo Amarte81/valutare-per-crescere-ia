@@ -1,30 +1,30 @@
 # Traccia Slide per il Formatore (con Note di Regia e Cosa Dire in Aula) — Incontro 2 di 5 (4 ore · 17 Slide)
 
 ## VALUTARE PER CRESCERE
-### *VerifichIAmo con l'IA (Parte I): uso pratico di Google Gemini for Education per progettare Verifiche UDL Multilivello secondo Anderson & Krathwohl (`4 × 6`) e Criterio KSM (Concetti Generali + Menù a Tendina Esempi Specifici per Narrativa italiana, Grammatica italiana, Geografia, Inglese e Matematica)*
+### *VerifichIAmo con l'IA (Parte I): uso pratico di Google Gemini for Education per progettare Verifiche UDL Multilivello secondo Anderson & Krathwohl (`4 × 6`) e Criterio KSM (Concetti Generali + Selettore Esempi Specifici per Narrativa italiana, Grammatica italiana, Geografia, Inglese e Matematica)*
 
 > [!TIP]
 > **Come usare questa Traccia durante la lezione**  
-> * Le **17 slide** proiettate in [Incontro_2_Presentazione_Aula.html](Incontro_2_Presentazione_Aula.html) sono state progettate **senza muri di testo**: la **Slide 3** isola i **concetti generali** della Matrice Anderson & Krathwohl (`4 × 6`) × Criterio KSM (con un banner ad alta visibilità di collegamento agli esempi disciplinari), mentre la **Slide 4** offre un **menù a tendina interattivo ben visibile** (affiancato da pulsanti rapidi sincronizzati) per selezionare in tempo reale gli esempi specifici di **Narrativa italiana, Grammatica italiana, Geografia, Inglese e Matematica**.  
+> * Le **17 slide** proiettate in [Incontro_2_Presentazione_Aula.html](Incontro_2_Presentazione_Aula.html) sono state progettate **senza muri di testo**: la **Slide 3** isola i **concetti generali** della Matrice Anderson & Krathwohl (`4 × 6`) × Criterio KSM (con un banner ad alta visibilità di collegamento agli esempi disciplinari), mentre la **Slide 4** offre una **barra interattiva a 5 pulsanti disciplinari ben visibile** per selezionare con 1 clic gli esempi specifici di **Narrativa italiana, Grammatica italiana, Geografia, Inglese e Matematica**.  
 > * Poiché **i corsisti guarderanno quasi esclusivamente le slide e non leggeranno la dispensa**, sotto ogni slide di questa traccia trovi il box **🎤 Cosa è importante dire a voce (Script del Formatore)** con i concetti chiave, le spiegazioni dei codici tassonomici e i passaggi esatti da mostrare a schermo in **Google Gemini for Education**.
 
 ---
 
 ## 🟢 BLOCCO 1 (`00:00 – 01:50` · 110 min / 2h nominali)
-### *Concetti Generali A&K (`4 × 6`) × KSM, Menù Esempi per Materia, Comandi Pratici di Gemini for Education, "Caccia all'Errore" e Radiografia (Fase 2A)*
+### *Concetti Generali A&K (`4 × 6`) × KSM, Selettore Esempi per Materia, Comandi Pratici di Gemini for Education, "Caccia all'Errore" e Radiografia (Fase 2A)*
 
 ---
 
 ### SLIDE 1 — Progettare Verifiche UDL con Gemini for Education
 * **Incontro 2 di 5 (4 ore)**: *VerifichIAmo con l'IA — Parte I (`4h su 10/20`)*
-* **Focus pratico**: Concetti Generali della Matrice Anderson & Krathwohl (`4 × 6`) × Criterio KSM + **Menù a tendina con esempi specifici per Narrativa italiana, Grammatica italiana, Geografia, Inglese e Matematica** (oltre a Storia, Tecnologia e Arte nel Ricettario).
+* **Focus pratico**: Concetti Generali della Matrice Anderson & Krathwohl (`4 × 6`) × Criterio KSM + **Selettore interattivo con esempi specifici per Narrativa italiana, Grammatica italiana, Geografia, Inglese e Matematica** (oltre a Storia, Tecnologia e Arte nel Ricettario).
 * **Scansione**:
-  * `00:00 – 01:50` **Blocco 1 (110')**: Concetti generali A&K × KSM, Menù esempi per materia, Comandi pratici di Gemini e **Fase 2A: Radiografia di una verifica reale (30')**
+  * `00:00 – 01:50` **Blocco 1 (110')**: Concetti generali A&K × KSM, Esempi per materia, Comandi pratici di Gemini e **Fase 2A: Radiografia di una verifica reale (30')**
   * `01:50 – 02:10` ☕ **PAUSA CENTRALE (20 min)**
   * `02:10 – 04:00` **Blocco 2 (110')**: Gemini Canvas 3 Livelli, creazione della **Skill**, **Fase 2B: Verifica UDL (55')** e Controllo Critico
 
 > 🎤 **Cosa è importante dire a voce (5 min)**:  
-> *"Nell'Incontro 1 abbiamo costruito il pacchetto di studio accessibile. Oggi entriamo subito nella progettazione pratica delle **verifiche scritte inclusive**: prima vedremo in modo pulito i **concetti generali** della Matrice Anderson & Krathwohl × KSM validi per tutte le discipline, e subito dopo selezioneremo dal **menù a tendina** gli esempi specifici per **Narrativa italiana, Grammatica italiana, Geografia, Inglese e Matematica**. L'obiettivo di queste 4 ore è duplice: fare la 'radiografia' di una nostra vecchia verifica e uscire alle 18:00 con una **Verifica UDL completa su 3 livelli paralleli** e con la nostra **Skill personalizzata** già salvata nell'account scolastico."*
+> *"Nell'Incontro 1 abbiamo costruito il pacchetto di studio accessibile. Oggi entriamo subito nella progettazione pratica delle **verifiche scritte inclusive**: prima vedremo in modo pulito i **concetti generali** della Matrice Anderson & Krathwohl × KSM validi per tutte le discipline, e subito dopo esploreremo con 1 clic gli **esempi specifici** per **Narrativa italiana, Grammatica italiana, Geografia, Inglese e Matematica**. L'obiettivo di queste 4 ore è duplice: fare la 'radiografia' di una nostra vecchia verifica e uscire alle 18:00 con una **Verifica UDL completa su 3 livelli paralleli** e con la nostra **Skill personalizzata** già salvata nell'account scolastico."*
 
 ---
 
@@ -57,12 +57,12 @@
 > *"Prima di calarci nelle singole discipline, fissiamo su questa slide i **concetti generali** che valgono per qualunque materia. Nei prompt vedrete codici come `[A1]`, `[B2]`, `[C3]`, `[C5, D4]`:  
 > – La **lettera (`A, B, C, D`)** dice a Gemini **CHE COSA** valutiamo: `A` e `B` costruiscono l'asse **K (Knowledge, 40%)**, `C` costruisce l'asse **S (Skills, 40%)**, `D` guida l'asse **M (Mindset e Metacognizione, 20%)**.  
 > – Il **numero (`1..6`)** indica il gradino cognitivo da **LOTS (`1-2`)** a **Ponte (`3-4`)** fino a **HOTS (`5-6`)**.  
-> Notate il riquadro giallo in fondo alla slide: cliccando direttamente sulla vostra materia o sul pulsante **`📚 Menù Esempi per Materia ▶`** passiamo subito agli esempi concreti!"*
+> Notate il riquadro giallo in fondo alla slide: cliccando direttamente sulla vostra materia o sul pulsante **`📚 Vai agli Esempi per Materia ▶`** passiamo subito agli esempi concreti!"*
 
 ---
 
-### SLIDE 4 — Esempi Specifici per Materia (Menù a Tendina)
-* **Barra interattiva ad alta visibilità in testa alla slide** con **menù a tendina (`#subject-examples-select`)** + pulsanti di accesso rapido sincronizzati per selezionare gli esempi specifici di **5 materie**:
+### SLIDE 4 — Esempi Specifici per Materia
+* **Barra interattiva ad alta visibilità in testa alla slide** con **5 pulsanti disciplinari** per selezionare con 1 clic gli esempi specifici di ciascuna materia:
   1. 📖 **Narrativa italiana**: righe numerate `(Cerca tra riga 4 e 9)` (`K`), tabella di confronto sequenze/personaggi (`S`), *Caccia all'errore interpretativo* + *sentence starters* (`M`) + pulsante diretto al Prompt `#03`.
   2. 🧩 **Grammatica italiana**: *Box Bussola* (`K`), frasi già divise in sintagmi con `/` (`S`), *Detective Grammaticale* su *"A Luca / piace / il latte"* (`M`) + pulsante diretto al Prompt `#04`.
   3. 🌍 **Geografia**: lettura guidata di carte ad alto contrasto e relazione fattori-clima (`K`), collegamento morfologia → economia e confronto dati in tabella (`S`), *Caccia all'errore geografico* (es. Corrente del Golfo in Norvegia) (`M`) + pulsante diretto al Prompt Geografia.
@@ -70,7 +70,7 @@
   5. 📐 **Matematica**: *Box Formulario* con triangolo ruotato (`K`), problemi reali con terne pitagoriche intere `3-4-5` e schema `Dati → Passo 1 → Passo 2` (`S`), *Caccia all'errore matematico* di chi somma i quadrati cercando un cateto (`M`) + pulsante diretto al Prompt `#08`.
 
 > 🎤 **Cosa è importante dire a voce e mostrare live (7 min)**:  
-> *"Guardate il riquadro evidenziato in alto: da questo **menù a tendina** (o dai pulsanti rapidi subito sotto) possiamo selezionare in tempo reale gli esempi specifici per **Narrativa italiana, Grammatica italiana, Geografia, Inglese e Matematica**. Mostriamone due o tre in base ai docenti presenti in aula: notate come cambiano i contenuti disciplinari, ma la colonna vertebrale `40% K / 40% S / 20% M` e il principio dello scaffolding UDL nella Versione A restino identici! Inoltre, in alto a destra di ogni scheda materia avete già il pulsante **`📋 Apri & Copia Prompt`** pronto per il laboratorio."*
+> *"Guardate il riquadro evidenziato in alto: cliccando sui **5 pulsanti delle materie** possiamo visualizzare in tempo reale gli esempi specifici per **Narrativa italiana, Grammatica italiana, Geografia, Inglese e Matematica**. Mostriamone due o tre in base ai docenti presenti in aula: notate come cambiano i contenuti disciplinari, ma la colonna vertebrale `40% K / 40% S / 20% M` e il principio dello scaffolding UDL nella Versione A restino identici! Inoltre, in alto a destra di ogni scheda materia avete già il pulsante **`📋 Apri & Copia Prompt`** pronto per il laboratorio."*
 
 ---
 

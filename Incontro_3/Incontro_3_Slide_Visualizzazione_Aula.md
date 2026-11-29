@@ -66,7 +66,7 @@ Parallelo operativo alla "Radiografia" dell'Incontro 2 in 3 mosse:
 1. **Mossa 1 — Allega la Vecchia Griglia**: usa `+` in Gemini per caricare da Drive (PDF/Docs) o da foto una griglia di dipartimento già usata a scuola.
 2. **Mossa 2 — Diagnosi**: Gemini segnala tutti gli avverbi vaghi, eventuali squilibri sulla sola memoria (`LOTS 1`) e formulazioni che penalizzano DSA/BES/NAI.
 3. **Mossa 3 — Riscrittura `40/40/20`**: trasforma la griglia in Rubrica KSM `40/40/20` con verbi osservabili e clausola PDP/PEI, pronta per **Esporta in Fogli**.
-* *In HTML: fisarmonica copiabile con il **Prompt Bonifica Griglia**.*
+* *In HTML: fisarmonica copiabile con il **Prompt Bonifica Griglia** e download diretto del contro-esempio pieno di avverbi vaghi ([PDF](Griglia_Valutazione_Avverbi_Vaghi.pdf) · [CSV](Griglia_Valutazione_Avverbi_Vaghi.csv)).*
 
 > 🎤 **Cosa è importante dire a voce e mostrare live (10 min)**:  
 > *"Molti di noi hanno già griglie di dipartimento sul Drive o in cartaceo: non dobbiamo buttarle! Proprio come ieri abbiamo fatto la 'Radiografia' di una vecchia verifica, oggi possiamo fare la **Bonifica** di una vecchia griglia caricandone la foto o il PDF con `+` e usando il prompt nella barra a fisarmonica."*

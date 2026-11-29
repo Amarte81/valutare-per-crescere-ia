@@ -5,7 +5,7 @@
 
 > [!NOTE]
 > **Come utilizzare questa dispensa**  
-> Questo documento costituisce la **parte di studio approfondito e discorsivo** dell'**Incontro 2 (Giorno 2 di 5 · 4 ore)**, dedicato alla prima parte del modulo centrale *"VerifichIAmo con l'Intelligenza Artificiale"* (`4h` su `10/20` del corso). Senza ripetere i concetti base già affrontati nell'Incontro 1, il testo approfondisce l'**applicazione operativa di Google Gemini for Education alla progettazione delle verifiche**, separando prima i **concetti generali** della matrice **Anderson & Krathwohl (`4 × 6`) × Criterio KSM** e declinandoli poi in **esempi specifici per Narrativa italiana, Grammatica italiana, Geografia, Inglese e Matematica** (selezionabili anche dal menù a tendina nella Slide 4 della presentazione d'aula, oltre a Storia, Tecnologia e Arte). Ogni **termine tecnico** è dotato di un **collegamento esterno autorevole**, e tutti gli esempi rimandano direttamente al [Ricettario dei 30 Esempi](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md). In chiusura trovate il **Glossario Tecnico Linkato** (Capitolo 6) e la **Valutazione delle Fonti secondo il Criterio KSM** (Capitolo 7).
+> Questo documento costituisce la **parte di studio approfondito e discorsivo** dell'**Incontro 2 (Giorno 2 di 5 · 4 ore)**, dedicato alla prima parte del modulo centrale *"VerifichIAmo con l'Intelligenza Artificiale"* (`4h` su `10/20` del corso). Senza ripetere i concetti base già affrontati nell'Incontro 1, il testo approfondisce l'**applicazione operativa di Google Gemini for Education alla progettazione delle verifiche**, separando prima i **concetti generali** della matrice **Anderson & Krathwohl (`4 × 6`) × Criterio KSM** e declinandoli poi in **esempi specifici per Narrativa italiana, Grammatica italiana, Geografia, Inglese e Matematica** (selezionabili anche nella Slide 4 della presentazione d'aula, oltre a Storia, Tecnologia e Arte). Ogni **termine tecnico** è dotato di un **collegamento esterno autorevole**, e tutti gli esempi rimandano direttamente al [Ricettario dei 30 Esempi](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md). In chiusura trovate il **Glossario Tecnico Linkato** (Capitolo 6) e la **Valutazione delle Fonti secondo il Criterio KSM** (Capitolo 7).
 
 ---
 
@@ -37,7 +37,7 @@ La **[Tassonomia di Anderson e Krathwohl (2001)](https://en.wikipedia.org/wiki/B
 | **M — Mindset, Metacognition & Mastery** *(Il Saper Essere e Divenire · **~20%** della prova)* | **D. Metacognitiva** *(autocorrezione, valutazione critica, scelte strategiche)* | **HOTS 5–6**:<br>`[B5, C5, D4]` Valutare<br>`[B6, C6, D6]` Creare | Individuare e correggere un errore ragionato (*Error Analysis*) o rielaborare in modo personale. | Quesiti *"Caccia all'errore"* (zero blocco del foglio bianco) + frasi-avvio guidate (*sentence starters*). |
 
 ### 2.1-bis Esempi Specifici per Materia (Narrativa italiana, Grammatica italiana, Geografia, Inglese e Matematica)
-Per permettere ai docenti delle diverse discipline di controllare immediatamente i codici generati da [Google Gemini](https://gemini.google.com/) (selezionabili anche dal **menù a tendina interattivo nella Slide 4** della presentazione d'aula), la tabella seguente traduce ciascun asse in **compiti reali di scuola media**:
+Per permettere ai docenti delle diverse discipline di controllare immediatamente i codici generati da [Google Gemini](https://gemini.google.com/) (selezionabili anche con 1 clic nella **Slide 4** della presentazione d'aula), la tabella seguente traduce ciascun asse in **compiti reali di scuola media**:
 
 | Materia | **K — Knowledge (~40% · LOTS `1–2`)** | **S — Skills (~40% · Ponte `3–4`)** | **M — Mindset (~20% · HOTS `5–6`)** |
 | :--- | :--- | :--- | :--- |
@@ -156,7 +156,7 @@ REGOLE FISSE ANTI-BARRIERA PER DSA IN INGLESE L2:
 ---
 
 ### 4.3 Gli Esempi Pronti nel Ricettario per il Laboratorio dell'Incontro 2 (con Collegamenti Diretti)
-Tutti gli esempi seguenti (inclusi i 5 modelli selezionabili dal menù a tendina della Slide 4) sono già pronti da copiare nel [Ricettario dei 30 Esempi](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md):
+Tutti gli esempi seguenti (inclusi i 5 modelli selezionabili nella Slide 4) sono già pronti da copiare nel [Ricettario dei 30 Esempi](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md):
 
 1. 📖 **[Esempio #03 — Narrativa italiana (3ª Media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-03)**: Verifica UDL a 3 livelli di comprensione e analisi di un brano narrativo con righe numerate, indicazioni `(Cerca tra riga 4 e 8)`, *Caccia all'errore interpretativo* (`[B5]`) e *sentence starters*.
 2. 🧩 **[Esempio #04 — Grammatica italiana (2ª Media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-04)**: Verifica inclusiva di Analisi Logica (Soggetto, Predicato, Oggetto, Complementi indiretti) con *Box Bussola*, frasi già segmentate in sintagmi (`/`) e l'attività HOTS *"Il Detective Grammaticale"* (`[C5, D4]`).

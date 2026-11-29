@@ -11,7 +11,7 @@ Repository ufficiale dei materiali del corso di formazione docenti sull'Intellig
   - [Traccia Slide per la Visualizzazione in Aula](Incontro_1/Incontro_1_Slide_Visualizzazione_Aula.md)
   - [Dispensa di Studio Approfondito (con Glossario e Link Esterni)](Incontro_1/Incontro_1_Dispensa_Studio_Approfondito.md)
 - **Incontro 2 di 5 (4 ore — VerifichIAmo con l'IA Parte I: LOTS → HOTS e Verifiche UDL Multilivello · `4h su 10/20`)**
-  - [Presentazione Interattiva d'Aula (HTML · 17 Slide — Slide 3 Concetti Generali + Slide 4 Menù a Tendina Esempi per Narrativa italiana, Grammatica italiana, Geografia, Inglese e Matematica)](Incontro_2/Incontro_2_Presentazione_Aula.html)
+  - [Presentazione Interattiva d'Aula (HTML · 17 Slide — Slide 3 Concetti Generali + Slide 4 Esempi Specifici per Narrativa italiana, Grammatica italiana, Geografia, Inglese e Matematica)](Incontro_2/Incontro_2_Presentazione_Aula.html)
   - [Traccia Slide per la Visualizzazione in Aula (17 Slide con Script Formatore)](Incontro_2/Incontro_2_Slide_Visualizzazione_Aula.md)
   - [Dispensa di Studio Approfondito (Concetti Generali + Esempi Specifici per Materia, Glossario e Link Esterni)](Incontro_2/Incontro_2_Dispensa_Studio_Approfondito.md)
 - **Incontro 3 di 5 (4 ore — VerifichIAmo con l'IA Parte II: Rubriche KSM `40/40/20`, Bonifica Griglie, Skill Valutazione, Classroom Template + Banca Commenti, Gemini Canvas e Doppio Registro · `4h su 10/20`)**
