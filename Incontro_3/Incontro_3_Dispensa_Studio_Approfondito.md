@@ -93,7 +93,7 @@ Quando Gemini restituisce la rubrica in formato tabellare (nella chat della veri
 
 All'interno di **[Google Classroom](https://support.google.com/edu/classroom/answer/9335069?hl=it)**, due funzioni moltiplicano la velocità di correzione:
 1. **`+ Griglia` (*Rubric*) e Template Fogli ufficiale**: la funzione *Importa da Fogli* di Classroom riconosce **esclusivamente Fogli strutturati secondo il Template ufficiale di Google Classroom**, non una tabella libera esportata da Gemini. Per importarla basta copiare i descrittori validati dei 3 criteri (`K`, `S`, `M`) e dei 4 livelli nel **Template Fogli ufficiale** (oppure inserirli in *Crea griglia*). Lo studente vede la griglia prima della consegna e riceve il riscontro cliccabile per asse.
-2. **[Banca Commenti (*Comment Bank*)](https://support.google.com/edu/classroom/answer/9048436?hl=it)**: aprendo un elaborato consegnato su Classroom (barra destra → icona *Banca commenti → `+ Aggiungi alla banca`*), il docente salva una sola volta i feedback formativi `🌟-🔍-🚀` generati da Gemini. Durante la correzione dei compiti, basta digitare `#` in un commento per richiamare e personalizzare il feedback in **1 clic**.
+2. **[Banca Commenti (*Comment Bank*)](https://support.google.com/edu/classroom/answer/9048436?hl=it)** ([▶️ Video tutorial](https://www.youtube.com/watch?v=gYC9eB7mI2I)): aprendo un elaborato consegnato su Classroom (barra destra → icona *Banca commenti → `+ Aggiungi alla banca`*), il docente salva una sola volta i feedback formativi `🌟-🔍-🚀` generati da Gemini. Durante la correzione dei compiti, basta digitare `#` in un commento per richiamare e personalizzare il feedback in **1 clic**.
 
 ---
 

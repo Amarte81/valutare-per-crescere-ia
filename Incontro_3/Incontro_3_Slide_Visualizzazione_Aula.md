@@ -103,7 +103,7 @@ Strutturata in **3 flussi passo-passo** ordinati nel tempo (*Prima della prova �
 1. **📊 Flusso 1 — Prima della prova: Portare la Rubrica in Classroom**:
    * In **Gemini** clicca **Esporta in Fogli** (archivio/stampa);
    * Nota tecnica: Classroom (`+ Griglia → Importa da Fogli`) accetta solo il suo **Template Fogli ufficiale** (ottenibile in 30" esportando una griglia vuota da Classroom), in cui incollare i 3 criteri `K 40%`, `S 40%`, `M 20%` (oppure inserirli direttamente in `Crea griglia`).
-2. **💬 Flusso 2 — In correzione: Banca Commenti (*Comment Bank*) col tasto `#`**:
+2. **💬 Flusso 2 — In correzione: Banca Commenti (*Comment Bank*) col tasto `#`** ([▶️ Video tutorial](https://www.youtube.com/watch?v=gYC9eB7mI2I)):
    * Apri un elaborato consegnato in Classroom → vista **Valutazione** → barra laterale destra → icona **Banca commenti → `+ Aggiungi alla banca`**;
    * Incolla i feedback `🌟-🔍-🚀` di Gemini: mentre correggi, seleziona un passo → `+ Commento` → digita **`#`** per applicare il feedback in **1 clic** (adattando 1 dettaglio per lo studente).
 3. **🗣️ Flusso 3 — Fine verifica (3 minuti): Scheda di Autovalutazione Studente (No Voto)**:
