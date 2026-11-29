@@ -1,4 +1,4 @@
-﻿# Ricettario dei Prompt Inclusivi — I 30 Esempi Proporzionali per la Scuola Media
+# Ricettario dei Prompt Inclusivi — I 30 Esempi Proporzionali per la Scuola Media
 
 ## VALUTARE PER CRESCERE
 ### *30 Prompt pronti all'uso per Google Gemini e Google NotebookLM — Ordinati per i 5 Incontri da 4 Ore (6 esempi per incontro)*
@@ -282,15 +282,15 @@
 * **Tema**: Rubrica di valutazione KSM per la produzione di un testo argomentativo + scheda di autovalutazione e feedback formativo.
 * **Strumento**: **Google Gemini (*Thinking*)** → *Esporta in Fogli / Griglie di Google Classroom*.
 * **Profilo Funzionale**: Equità valutativa per l'intera classe (inclusi alunni con disortografia che usano videoscrittura con correttore).
-* **Scala Cognitiva**: Matrice completa `Anderson & Krathwohl × KSM` (`K 35%`, `S 40%`, `M 25%`).
+* **Scala Cognitiva**: Matrice completa `Anderson & Krathwohl × KSM` (`K 40%`, `S 40%`, `M 20%`).
 
 ```text
 [R] Agisci come esperto di valutazione delle competenze linguistiche nella Scuola Secondaria di I grado.
 [C] Classe 3ª media — Prova di produzione di un testo argomentativo.
-[N] Costruisci una Rubrica di valutazione rigorosamente fondata sulla Tassonomia di Anderson & Krathwohl e sul Criterio KSM:
-- Asse K (Knowledge — 35%): pertinenza alla traccia, solidità delle informazioni e ricchezza dei concetti [A3, B2 -> B4];
+[N] Costruisci una Rubrica di valutazione rigorosamente fondata sulla Tassonomia di Anderson & Krathwohl e sul Criterio KSM (40/40/20):
+- Asse K (Knowledge — 40%): pertinenza alla traccia, solidità delle informazioni e ricchezza dei concetti [A3, B2 -> B4];
 - Asse S (Skills — 40%): struttura argomentativa (tesi, argomenti, antitesi, conclusione), coesione con connettivi e correttezza morfosintattica [C3 -> C5];
-- Asse M (Mindset & Metacognition — 25%): originalità del punto di vista, revisione critica dell'elaborato e consapevolezza comunicativa [D3 -> D6].
+- Asse M (Mindset & Metacognition — 20%): originalità del punto di vista, revisione critica dell'elaborato e consapevolezza comunicativa [D3 -> D6].
 [A] Nei descrittori dell'Asse S specifica che per gli studenti con PDP (disortografia) la valutazione privilegia l'efficacia comunicativa e l'organizzazione logica dei paragrafi rispetto al refuso ortografico residuo. Usa verbi osservabili in progressione LOTS -> HOTS su 4 livelli (Iniziale, Base, Intermedio, Avanzato).
 [F] Restituisci: 1) Tabella Rubrica pronta per "Esporta in Fogli"; 2) Checklist di revisione e autovalutazione in 5 punti per lo studente prima della consegna.
 ```
@@ -308,7 +308,7 @@
 [R] Agisci come docente di [Francese / Spagnolo] nella Scuola Secondaria di I grado, specializzato in glottodidattica inclusiva per alunni con DSA e valutazione formativa ("Valutare per crescere").
 [C] Classe 1ª/2ª media (livello A1) — Prova di dialogo guidato ("Presentarsi e parlare della propria famiglia / degli hobby").
 [N] A partire da una breve prova di produzione dialogica guidata (6 battute con strutture modello e tabella colori/pronuncia per DSA), genera:
-1. Una MINI-RUBRICA DI VALUTAZIONE KSM (K 35% comprensione e lessico funzionale [A1, B2]; S 40% uso delle strutture comunicative nel dialogo [C3]; M 25% autonomia nell'uso della scheda di supporto e autocorrezione [D3 -> D5]) su 4 livelli con verbi osservabili;
+1. Una MINI-RUBRICA DI VALUTAZIONE KSM (K 40% comprensione e lessico funzionale [A1, B2]; S 40% uso delle strutture comunicative nel dialogo [C3]; M 20% autonomia nell'uso della scheda di supporto e autocorrezione [D3 -> D5]) su 4 livelli con verbi osservabili;
 2. Un SET DI 3 FEEDBACK FORMATIVI (feed-forward) in italiano per 3 profili anonimi di errore tipico (es. confusione di lessico base, errore di struttura/ordine delle parole, blocco nella pronuncia/ortografia opaca), ciascuno strutturato in: Punto di forza + Punto di attenzione + Prossimo passo pratico;
 3. Una MICRO-ATTIVITÀ DI RECUPERO MIRATO da 10 minuti con box "Trucchi di Pronuncia e Ortografia" (lettere finali mute in Francese / falsi amici in Spagnolo) e frasi-modello a completamento guidato.
 [A] Specifica nei descrittori e nei feedback che per studenti con DSA/disortografia si premia l'efficacia comunicativa e l'uso corretto delle strutture di base, senza penalizzare i piccoli refusi ortografici residui.
@@ -322,15 +322,15 @@
 * **Tema**: Rubrica di valutazione KSM per una tavola di Disegno Geometrico / Proiezioni Ortogonali + procedura guidata di autoverifica.
 * **Strumento**: **Google Gemini (*Thinking*)** → *Esporta in Fogli*.
 * **Profilo Funzionale**: Valutazione equa per alunni con **disgrafia / disprassia** o difficoltà nella motricità fine (distinguere la comprensione geometrico-spaziale del disegno dalla pulizia manuale del tratto!).
-* **Scala Cognitiva**: Matrice `Anderson & Krathwohl × KSM` (`K 35%`, `S 40%`, `M 25%`).
+* **Scala Cognitiva**: Matrice `Anderson & Krathwohl × KSM` (`K 40%`, `S 40%`, `M 20%`).
 
 ```text
 [R] Agisci come docente di Tecnologia esperto in valutazione inclusiva delle prove grafiche e progettuali nella Scuola Secondaria di I grado.
 [C] Classe 1ª/2ª media — Prova grafica di Disegno Tecnico (costruzioni geometriche o proiezioni ortogonali di un solido).
-[N] Costruisci una Rubrica di valutazione basata sulla Tassonomia di Anderson & Krathwohl e sul Criterio KSM:
-- Asse K (Knowledge — 35%): comprensione delle regole geometriche e della disposizione delle viste sui piani di proiezione PO, PV, PL [B2 -> B4];
+[N] Costruisci una Rubrica di valutazione basata sulla Tassonomia di Anderson & Krathwohl e sul Criterio KSM (40/40/20):
+- Asse K (Knowledge — 40%): comprensione delle regole geometriche e della disposizione delle viste sui piani di proiezione PO, PV, PL [B2 -> B4];
 - Asse S (Skills — 40%): applicazione della procedura di costruzione, rispetto delle misure/proporzioni e uso degli strumenti (o del software CAD/GeoGebra per chi ha PDP) [C3 -> C5];
-- Asse M (Mindset & Metacognition — 25%): organizzazione dello spazio del foglio, controllo autonomo della corrispondenza tra le viste (linee di proiezione) e correzione degli errori [D3 -> D5].
+- Asse M (Mindset & Metacognition — 20%): organizzazione dello spazio del foglio, controllo autonomo della corrispondenza tra le viste (linee di proiezione) e correzione degli errori [D3 -> D5].
 [A] VINCOLO INCLUSIVO FONDAMENTALE: nei descrittori specifica chiaramente che per gli alunni con disgrafia o difficoltà grafo-motorie (PDP/PEI) NON viene penalizzata l'uniformità estetica del tratto a matita, ma si valuta la correttezza concettuale e procedurale della costruzione geometrica (anche realizzata con strumenti compensativi o digitali).
 [F] Tabella Rubrica a 4 livelli (Iniziale, Base, Intermedio, Avanzato) con codici [A-D][1-6] pronta per "Esporta in Fogli" + Checklist in 4 passi per lo studente ("Prima di consegnare la tavola controlla che...").
 ```
@@ -342,15 +342,15 @@
 * **Tema**: Rubrica di valutazione KSM per una prova pratica di Esecuzione Strumentale/Vocale o di Ascolto Musicale.
 * **Strumento**: **Google Gemini (*Thinking*)** → *Esporta in Fogli / Griglie di Classroom*.
 * **Profilo Funzionale**: Valorizzazione dell'impegno, dell'uso di spartiti facilitati (con colori/nomi delle note per DSA) e dell'ascolto reciproco nella musica d'insieme.
-* **Scala Cognitiva**: Matrice `Anderson & Krathwohl × KSM` (`K 30%`, `S 45%`, `M 25%`).
+* **Scala Cognitiva**: Matrice `Anderson & Krathwohl × KSM` (`K 40%`, `S 40%`, `M 20%`).
 
 ```text
 [R] Agisci come docente di Musica nella Scuola Secondaria di I grado esperto in valutazione formativa e inclusiva.
 [C] Classe 1ª/2ª media — Prova pratica di esecuzione musicale (individuale o in musica d'insieme).
-[N] Costruisci una Rubrica di valutazione secondo la Tassonomia di Anderson & Krathwohl e il Criterio KSM:
-- Asse K (Knowledge — 30%): lettura/comprensione della struttura del brano, della pulsazione ritmica e dei segni espressivi (anche tramite spartito facilitato con notazione colorata o tablatura) [A1, B2 -> B4];
-- Asse S (Skills — 45%): precisione ritmica e melodica nell'esecuzione, coordinazione tecnica e sincronia con la base o con il gruppo classe [C3 -> C5];
-- Asse M (Mindset & Metacognition — 25%): ascolto attivo dei compagni, capacità di riprendere l'esecuzione in caso di piccolo errore senza fermarsi e autovalutazione del proprio studio [D3 -> D6].
+[N] Costruisci una Rubrica di valutazione secondo la Tassonomia di Anderson & Krathwohl e il Criterio KSM (40/40/20):
+- Asse K (Knowledge — 40%): lettura/comprensione della struttura del brano, della pulsazione ritmica e dei segni espressivi (anche tramite spartito facilitato con notazione colorata o tablatura) [A1, B2 -> B4];
+- Asse S (Skills — 40%): precisione ritmica e melodica nell'esecuzione, coordinazione tecnica e sincronia con la base o con il gruppo classe [C3 -> C5];
+- Asse M (Mindset & Metacognition — 20%): ascolto attivo dei compagni, capacità di riprendere l'esecuzione in caso di piccolo errore senza fermarsi e autovalutazione del proprio studio [D3 -> D6].
 [A] Specifica che l'utilizzo dello spartito compensativo (note con nome/colore o parte ritmica/melodica semplificata in musica d'insieme) consente il pieno raggiungimento anche del Livello Avanzato.
 [F] Tabella a 4 livelli con codici [A-D][1-6] pronta per "Esporta in Fogli" + 3 domande di autovalutazione post-esecuzione per lo studente.
 ```
@@ -395,7 +395,7 @@ Articola la prova in 4 quesiti lungo la scala LOTS -> HOTS:
 - Q2 [B4 - Analizzare i punti di vista]: analizzare in una tabella a 3 righe le motivazioni e le conseguenze del comportamento di ciascuno dei 3 personaggi dello scenario;
 - Q3 [B5 - Valutare criticamente]: valutare quale principio (costituzionale/etico/religioso studiato) viene violato o promosso e perché il "restare spettatori passivi" ha comunque un impatto;
 - Q4 [D5, D6 - Creare e Riflettere metacognitivamente]: scrivere una proposta concreta in 3 punti per risolvere la situazione e prevenire che riaccada nella propria classe.
-[A] Genera una Versione Facilitata (con la tabella di Q2 già impostata e frasi-avvio argomentative per Q3 e Q4: "Secondo me il silenzio in questo caso provoca...", "Una regola che proporrei alla mia classe è...") e una Versione Standard, accompagnate da una mini-griglia KSM (K 30%, S 40%, M 30%).
+[A] Genera una Versione Facilitata (con la tabella di Q2 già impostata e frasi-avvio argomentative per Q3 e Q4: "Secondo me il silenzio in questo caso provoca...", "Una regola che proporrei alla mia classe è...") e una Versione Standard, accompagnate da una mini-griglia KSM (40% K, 40% S, 20% M).
 [F] Documento completo pronto per "Esporta in Documenti".
 ```
 
