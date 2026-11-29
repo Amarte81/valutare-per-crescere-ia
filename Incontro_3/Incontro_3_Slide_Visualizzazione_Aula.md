@@ -5,7 +5,7 @@
 
 > [!TIP]
 > **Come usare questa Traccia durante la lezione**  
-> * Le **17 slide** proiettate in [Incontro_3_Presentazione_Aula.html](Incontro_3_Presentazione_Aula.html) sono allineate **1:1** a questa traccia (stessa struttura di 17 slide degli Incontri 1 e 2, con **Timer integrati** su Slide 10, 11 e 16, **selezione a bottoni** per gli esempi disciplinari su Slide 6, **fisarmoniche copiabili** per tutti i prompt e **popup modali** per i 6 esempi del Ricettario su Slide 9).  
+> * Le **17 slide** proiettate in [Incontro_3_Presentazione_Aula.html](Incontro_3_Presentazione_Aula.html) sono allineate **1:1** a questa traccia (stessa struttura di 17 slide degli Incontri 1 e 2, con **Timer integrati** su Slide 11, 12 e 16, **selezione a bottoni** per gli esempi disciplinari su Slide 6, **fisarmoniche copiabili** per tutti i prompt e **popup modali** per i 6 esempi del Ricettario su Slide 10).  
 > * I pesi del Criterio KSM sono unificati ai valori dell'Incontro 2: **`40% K / 40% S / 20% M`**.  
 > * Sotto ogni slide trovi il box **🎤 Cosa è importante dire a voce (Script del Formatore)** con i concetti chiave e i passaggi esatti da mostrare a schermo.
 
@@ -98,7 +98,24 @@ Due strategie operative su Google Gemini:
 
 ---
 
-### SLIDE 8 — Come Portare Rubrica, Feedback e Autovalutazione in Classe (3 Momenti Operativi)
+### SLIDE 8 — Il Metodo Feed-Forward: Cos'è, Perché Funziona e i 3 Passi (`🌟 Glow → 🔍 Grow → 🚀 Feed-Forward`)
+* **🧭 Cos'è il *Feed-Forward*** (Modello **Hattie & Timperley — *Visible Learning***): mentre il feedback tradizionale guarda solo al passato (*"Hai sbagliato qui"*), il **Feed-Forward** guarda al **passo successivo**, trasformando l'errore in un'indicazione concreta su *cosa fare subito* per migliorare.
+* **🧠 Perché funziona davvero**:
+  1. **Riduce ansia e blocco**: apre valorizzando ciò che è riuscito (cruciale per BES/DSA);
+  2. **Valuta la strategia, mai la persona**: attiva la mentalità di crescita (*Growth Mindset*);
+  3. **È subito azionabile**: 1 micro-compito da 5–10' consolida subito la correzione (tra i fattori a più alto effetto nelle meta-analisi di Hattie).
+* **I 3 Passi operativi**:
+  1. **🌟 Punto di Forza (*Glow*)**: riconosce ciò che lo studente ha impostato o capito bene → *protegge autostima*.
+  2. **🔍 Punto d'Attenzione (*Grow*)**: spiega *dove* e *perché* è avvenuto l'inciampo → *focus sul metodo*.
+  3. **🚀 Prossimo Passo (*Feed-Forward*)**: propone subito **1 micro-esercizio guidato da 5–10'** → *trasforma l'errore in crescita*.
+* 🔒 **Micro-regola operativa in correzione**: incolla in Gemini solo il passaggio errato trascritto senza nome, mai foto riconoscibili di compiti.
+
+> 🎤 **Cosa è importante dire a voce (10 min)**:  
+> *"Prima di vedere nella prossima slide come caricare i commenti nella Banca Commenti di Classroom, chiariamo **che cosa** ci mettiamo dentro e **perché funziona**: un feedback che dice solo 'Hai sbagliato il passaggio 2' guarda al passato e spesso blocca il ragazzo. Il **Feed-Forward** invece apre con ciò che ha funzionato (`🌟`), spiega il perché dell'inciampo sul metodo (`🔍`) e chiude con una micro-azione immediata da 5–10 minuti (`🚀`). È uno dei fattori con l'impatto più alto sull'apprendimento secondo le meta-analisi di Hattie!"*
+
+---
+
+### SLIDE 9 — Come Portare Rubrica, Feedback e Autovalutazione in Classe (3 Momenti Operativi)
 Strutturata in **3 flussi passo-passo** ordinati nel tempo (*Prima della prova · In correzione · Ultimi 3 minuti*), ciascuno con una **Guida Passo-Passo** apribile in popup nella presentazione HTML:
 1. **📊 Flusso 1 — Prima della prova: Portare la Rubrica in Classroom**:
    * In **Gemini** clicca **Esporta in Fogli** (archivio/stampa);
@@ -111,11 +128,11 @@ Strutturata in **3 flussi passo-passo** ordinati nel tempo (*Prima della prova �
    * 4 domande in 1ª persona (`K` cosa ho capito, `S` dove mi sono bloccato, `M` quali aiuti mi sono serviti, `M` prossimo passo) — *scheda già pronta e copiabile nel popup della slide*.
 
 > 🎤 **Cosa è importante dire a voce e mostrare live (10 min)**:  
-> *"Questa slide risponde a tre domande praticissime: **prima** della prova come metto la rubrica in Classroom senza errori di formato? **Durante** la correzione come applico i feedback di Gemini senza riscriverli 25 volte? E **negli ultimi 3 minuti** della verifica come attivo il ragazzo con l'autovalutazione? Clicchiamo sui pulsanti `🔍 Guida Passo-Passo` sotto ciascuna card: nella terza trovate già la Mini-Scheda Studente pronta da copiare in fondo alle vostre verifiche!"*
+> *"Questa slide risponde a tre domande praticissime: **prima** della prova come metto la rubrica in Classroom senza errori di formato? **Durante** la correzione come applico i feedback `🌟-🔍-🚀` appena visti senza riscriverli 25 volte? E **negli ultimi 3 minuti** della verifica come attivo il ragazzo con l'autovalutazione? Clicchiamo sui pulsanti `🔍 Guida Passo-Passo` sotto ciascuna card: nella terza trovate già la Mini-Scheda Studente pronta da copiare in fondo alle vostre verifiche!"*
 
 ---
 
-### SLIDE 9 — 6 Modelli Pronti nel Ricettario (Incontro 3 · Popup Copiabili in HTML)
+### SLIDE 10 — 6 Modelli Pronti nel Ricettario (Incontro 3 · Popup Copiabili in HTML)
 I 6 esempi specifici dell'Incontro 3 nel [Ricettario dei 30 Esempi](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md) (in HTML apribili direttamente in popup copiabile):
 1. **[#05 Italiano (3ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-05)** · Rubrica KSM Testo Argomentativo (tutela disortografia) + checklist.
 2. **[#20 2ª Lingua Fr/Sp (1ª–2ª)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-20)** · Dialogo guidato, Mini-Rubrica KSM e Feedback DSA.
@@ -129,7 +146,7 @@ I 6 esempi specifici dell'Incontro 3 nel [Ricettario dei 30 Esempi](../Materiali
 
 ---
 
-### SLIDE 10 — 🛠️ LAVORO PRATICO 3 · FASE 3A (`01:10 – 01:50` · 40 minuti · 3 Micro-Step)
+### SLIDE 11 — 🛠️ LAVORO PRATICO 3 · FASE 3A (`01:10 – 01:50` · 40 minuti · 3 Micro-Step)
 ### *Genera (o Bonifica) la Rubrica KSM `40/40/20` e l'Autovalutazione*
 1. **Step 3A.1 (`15'`) — Genera / Bonifica & Esporta**: aggiorna (o crea la gemella) la tua **Skill**, lancia il **Prompt 3A** (o il *Prompt Bonifica* di Slide 5) in *Thinking* e clicca **Esporta in Fogli**.
 2. **Step 3A.2 (`15'`) — Audit Docimologico (+ Opzione Classroom)**: elimina ogni avverbio vago, verifica i pesi **`40/40/20`** e la clausola PDP/PEI *(opzionale: copia nel Template Classroom)*.
@@ -140,25 +157,13 @@ I 6 esempi specifici dell'Incontro 3 nel [Ricettario dei 30 Esempi](../Materiali
 
 ---
 
-## ☕ SLIDE 11 — PAUSA CENTRALE (`01:50 – 02:10` · 20 minuti)
-> 🎤 **Nota di Regia**: Avviare il **Timer integrato da `20:00`** sulla Slide 11. Al rientro (`02:10`): Formula *Feed-Forward*, introduzione e demo su **Gemini Canvas**, Doppio Registro Studente/Famiglia e Fase 3B.
+## ☕ SLIDE 12 — PAUSA CENTRALE (`01:50 – 02:10` · 20 minuti)
+> 🎤 **Nota di Regia**: Avviare il **Timer integrato da `20:00`** sulla Slide 12. Al rientro (`02:10`): introduzione e demo su **Gemini Canvas**, Doppio Registro Studente/Famiglia e Fase 3B.
 
 ---
 
 ## 🔵 BLOCCO 2 (`02:10 – 04:00` · 110 min / 2h nominali)
-### *Feed-Forward, Gemini Canvas, Doppio Registro Famiglie, Banca Commenti e Fase 3B (45')*
-
----
-
-### SLIDE 12 — La Formula del Feed-Forward in 3 Passi (`🌟 Glow → 🔍 Grow → 🚀 Feed-Forward`)
-Modello **Hattie & Timperley** tradotto in 3 righe operative:
-1. **🌟 Punto di Forza (*Glow*)**: riconosce ciò che lo studente ha impostato o capito bene → *protegge autostima e motivazione*.
-2. **🔍 Punto d'Attenzione (*Grow*)**: spiega *dove* e *perché* è avvenuto l'inciampo → *valuta il procedimento, mai la persona*.
-3. **🚀 Prossimo Passo (*Feed-Forward*)**: propone subito **1 micro-esercizio guidato da 5–10 minuti** → *trasforma l'errore in crescita*.
-* 🔒 **Micro-regola operativa in correzione**: incolla in Gemini solo il passaggio errato trascritto senza nome, mai foto riconoscibili di compiti.
-
-> 🎤 **Cosa è importante dire a voce (10 min)**:  
-> *"Un feedback che dice solo 'Hai sbagliato il passaggio 2' guarda al passato; un **Feed-Forward** guarda al passo successivo. Ricordate la micro-regola operativa in correzione: trascriviamo solo la frase o l'errore in 1 riga senza alcun nome."*
+### *Gemini Canvas, Demo Calibrazione, Doppio Registro Famiglie e Fase 3B (45')*
 
 ---
 
