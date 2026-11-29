@@ -1,154 +1,220 @@
-# Slide per la Visualizzazione in Aula — Incontro 3 di 5 (4 ore)
+# Traccia Slide per il Formatore (con Note di Regia e Cosa Dire in Aula) — Incontro 3 di 5 (4 ore · 17 Slide)
 
 ## VALUTARE PER CRESCERE
-### *VerifichIAmo con l'IA (Parte II): Rubriche di Valutazione KSM × Anderson & Krathwohl, Autovalutazione Studente e Feedback Formativi (*Feed-Forward*) con Google Gemini*
+### *VerifichIAmo con l'IA (Parte II): Rubriche di Valutazione KSM (`40/40/20`), Bonifica Griglie, Skill Valutazione, Classroom (Template & Banca Commenti), Gemini Canvas e Doppio Registro Studente/Famiglia*
 
 > [!TIP]
-> **Guida per il Formatore in Laboratorio (Scansione 4 ore = 240 min)**  
-> * L'**Incontro 3 (4h)** completa la seconda parte del modulo centrale **"VerifichIAmo con l'Intelligenza Artificiale"** (`4h` su `10/20` del corso).  
-> * **Scansione ergonomica delle 4 ore**:
->   * `00:00 – 01:50` **Blocco 1 (110 min · 2h nominali)**: Dal voto al *Valutare per crescere*, progettazione con Gemini della **Rubrica KSM × Anderson & Krathwohl**, traduzione in **Scheda di Autovalutazione Studente**, esportazione in **Google Fogli / Griglie di Classroom** e **Lavoro Pratico 3 — Fase 3A (40')**.
->   * `01:50 – 02:10` ☕ **PAUSA CENTRALE (20 min)**.
->   * `02:10 – 04:00` **Blocco 2 (110 min · 2h nominali)**: Dal feedback retrospettivo al **Feed-Forward (`🌟 Glow → 🔍 Grow → 🚀 Next Step`)**, generazione di micro-attività di recupero mirato, **Lavoro Pratico 3 — Fase 3B (45')** e deontologia del feedback (*Human-in-the-Loop*).  
-> * Per la proiezione interattiva in aula apri [Incontro_3_Presentazione_Aula.html](Incontro_3_Presentazione_Aula.html) (con animazioni, diagrammi SVG e mockup d'interfaccia).
+> **Come usare questa Traccia durante la lezione**  
+> * Le **17 slide** proiettate in [Incontro_3_Presentazione_Aula.html](Incontro_3_Presentazione_Aula.html) sono allineate **1:1** a questa traccia (stessa struttura di 17 slide degli Incontri 1 e 2, con **Timer integrati** su Slide 10, 11 e 16, **selezione a bottoni** per gli esempi disciplinari su Slide 6, **fisarmoniche copiabili** per tutti i prompt e **popup modali** per i 6 esempi del Ricettario su Slide 9).  
+> * I pesi del Criterio KSM sono unificati ai valori dell'Incontro 2: **`40% K / 40% S / 20% M`**.  
+> * Sotto ogni slide trovi il box **🎤 Cosa è importante dire a voce (Script del Formatore)** con i concetti chiave e i passaggi esatti da mostrare a schermo.
 
 ---
 
 ## 🟢 BLOCCO 1 (`00:00 – 01:50` · 110 min / 2h nominali)
-### *Rubriche KSM × Anderson & Krathwohl, Autovalutazione Studente, Google Classroom e Fase 3A (40')*
+### *Verbi Osservabili (`40/40/20`), Bonifica Griglie, Esempi a Bottoni, Skill Valutazione, Classroom (Template & Banca Commenti) e Fase 3A (40')*
 
 ---
 
 ### SLIDE 1 — Benvenuti all'Incontro 3 di 5 (4 ore)
-* **Titolo**: **VerifichIAmo con l'IA — Parte II (`4h su 10/20`)**
-* **Obiettivi operativi di oggi**:
-  1. Costruire con **Google Gemini (*Thinking*)** la **Rubrica di Valutazione KSM × Anderson & Krathwohl** per la verifica creata nell'Incontro 2.
-  2. Tradurre la rubrica in una **Scheda di Autovalutazione in linguaggio studente** (11–14 anni) ed esportarla in **Google Fogli / Griglie di Classroom** (*Fase 3A*).
-  3. Generare con Gemini una **Banca di Feedback Formativi (*Feed-Forward*)** e **Micro-Attività di Recupero Mirato** su profili d'errore anonimi (*Fase 3B*).
+* **Titolo**: **Rubriche KSM (`40/40/20`), Autovalutazione e Feedback** (*VerifichIAmo con l'IA — Parte II · `4h su 10/20`*)
+* **Cosa costruiamo oggi** (ripartendo dalla Verifica UDL e dalla **Skill** dell'Incontro 2):
+  1. **Bonifica di una vecchia griglia** e creazione della **Rubrica KSM `40/40/20`** + **Skill Valutazione** (*Fase 3A*).
+  2. **Workflow reale su Google Classroom** (Template Fogli ufficiale + Banca Commenti) e **Autovalutazione Studente**.
+  3. **Feedback *Feed-Forward* calibrati in Gemini Canvas**, **Doppio Registro (Studente / Famiglia)** e **1 Micro-Recupero** stampabile (*Fase 3B*).
 * **Scansione**: `00:00–01:50` Blocco 1 (`110'`) → `01:50–02:10` ☕ **Pausa Centrale (`20'`)** → `02:10–04:00` Blocco 2 (`110'`).
+
+> 🎤 **Cosa è importante dire a voce (5 min)**:  
+> *"Nell'Incontro 2 abbiamo progettato la verifica UDL a 3 livelli con pesi **`40% K / 40% S / 20% M`** e salvato la nostra Skill disciplinare. Oggi chiudiamo il ciclo valutativo: bonifichiamo una vecchia griglia o creiamo da zero la Rubrica KSM su misura, impariamo sia a modificare la nostra Skill sia a crearne una gemella per la valutazione, risolviamo il passaggio reale su Google Classroom (Template Fogli + Banca Commenti) e nel Blocco 2 usiamo **Gemini Canvas** per calibrare i feedback per studenti e famiglie."*
 
 ---
 
 ### SLIDE 2 — Dal Voto Solitario a "Valutare per Crescere"
-Perché un voto numerico da solo (`6`, `7`, `5`) non basta per far crescere uno studente di scuola media?
-* Non dice **che cosa** ha funzionato (conoscenze `K`? procedure `S`? ragionamento critico `M`?).
-* È esposto a distorsioni involontarie (**Effetto Alone**, penalizzazione del tratto grafico/ortografico in alunni con **disgrafia/disortografia**).
-* Non indica **quale azione compiere domani** per migliorare (*Feed-Forward*).
+* **❌ Voto Solitario (`5 ½`, `6`)**: non spiega dove si trova l'inciampo (`K`, `S` o `M`?), espone a **Effetto Alone** (penalizzare calligrafia o refusi in disgrafia/disortografia) ed **Effetto Pigmalione**, e non indica cosa fare domani.
+* **✅ Rubrica KSM + Autovalutazione + *Feed-Forward***: criteri trasparenti prima della prova (*Assessment for Learning*), separazione tra processo cognitivo e ostacoli strumentali, autovalutazione (*Assessment as Learning*) e recupero guidato.
+
+> 🎤 **Cosa è importante dire a voce (7 min)**:  
+> *"Con il D.Lgs. 62/2017 sappiamo che il voto in decimi alla scuola media è solo la sintesi finale. La rubrica trasparente protegge prima di tutto noi docenti dall'**Effetto Alone** — evitando che una pagina disordinata o un refuso abbassino il giudizio sul ragionamento — e dice allo studente, prima ancora del compito, che cosa osserveremo."*
 
 ---
 
-### SLIDE 3 — Cosa Sbaglia l'IA se Chiediamo una Griglia Senza Metodo?
-Confronto live su Gemini:
-* ❌ **Prompt Ingenuo**: *"Creami una griglia di valutazione per questa verifica."*
-  * Usa **avverbi quantitativi vaghi**: *"Conosce in modo insufficiente / sufficiente / buono / ottimo"* (inutili per capire cosa migliorare!).
-  * Valuta solo la memoria (`LOTS 1`) e dimentica l'equità per chi usa strumenti compensativi (PDP/PEI).
-* ✅ **Prompt KSM × Anderson & Krathwohl**:
-  * 3 Assi bilanciati (**K 35% · S 40% · M 25%**);
-  * Codici della matrice `4 × 6` (`[A-D][1-6]`);
-  * **Verbi d'azione osservabili** che salgono da **LOTS (Livelli 1–2)** a **HOTS (Livelli 3–4)**.
+### SLIDE 3 — L'Errore Tipico delle Griglie IA: Avverbi Vaghi vs Verbi Osservabili & Pesi `40/40/20`
+* **❌ Griglia Generica dell'IA**: differenzia i 4 livelli solo con avverbi vaghi (*"scarso / sufficiente / buono / ottimo"*).
+* **✅ Descrittori KSM con Verbi Osservabili**: ogni livello parte da un verbo osservabile lungo `LOTS → HOTS` (*Individua → Spiega → Confronta → Argomenta*) mantenendo i codici `[A-D][1-6]` del Giorno 2.
+* **⚖️ Standard KSM Unificato (Valori Incontro 2 → Incontro 3)**: **`40% K / 40% S / 20% M`**.
+
+> 🎤 **Cosa è importante dire a voce (8 min)**:  
+> *"Sappiamo già dall'Incontro 1 e 2 come strutturare un prompt `R-C-N-A-F` e come leggere la matrice `4 × 6`. Sulle griglie l'errore più frequente dell'IA è cambiare solo un aggettivo ('scarso/sufficiente/buono/ottimo'). Oggi glielo vietiamo: vogliamo solo **verbi osservabili** e manteniamo lo stesso identico standard **`40% K / 40% S / 20% M`** della verifica del Giorno 2."*
 
 ---
 
-### SLIDE 4 — I 3 Pilastri del Criterio KSM nella Rubrica
-* 📘 **K — Knowledge (Il Sapere · 30–35%)**: Conoscenze Fattuali (`A`) e Concettuali (`B`) → *Capire concetti e relazioni causa-effetto (anche con mappe/glossari)*.
-* ⚙️ **S — Skills (Il Saper Fare · 40–45%)**: Conoscenze Procedurali (`C`) → *Applicare regole, risolvere problemi step-by-step, usare tabelle/strumenti*.
-* 🧠 **M — Mindset, Metacognition & Mastery (Il Saper Essere e Divenire · 20–25%)**: Conoscenza Metacognitiva (`D`) → *Individuare e correggere l'errore ("Caccia all'errore"), autonomia e autovalutazione*.
+### SLIDE 4 — Come Salgono i 4 Livelli (`LOTS → HOTS`) & Clausola d'Equità
+1. **Livello 1 — Iniziale (`Voto 4–5 / D`)**: **LOTS parziale** `[A1, C1, D1]` — individua dati isolati o esegue passaggi solo se guidato passo-passo.
+2. **Livello 2 — Base (`Voto 6 / C`)**: **LOTS consolidato** `[B2, C3, D2]` — comprende i nuclei ed esegue procedure note (anche con supporti).
+3. **Livello 3 — Intermedio (`Voto 7–8 / B`)**: **Ponte `LOTS → HOTS`** `[B4, C4, D4]` — analizza, confronta e corregge l'errore in autonomia.
+4. **Livello 4 — Avanzato (`Voto 9–10 / A`)**: **HOTS + Mastery** `[B6, C6, D6]` — argomenta criticamente, propone strategie e rielabora in modo personale.
+
+> ⚖️ **Clausola d'Equità PDP/PEI**: valutare il *processo cognitivo* e non l'ostacolo strumentale (tratto grafico in disgrafia, refusi ortografici in disortografia). L'uso legittimo di mappe, formulari, spartiti facilitati o videoscrittura consente il pieno raggiungimento anche del **Livello 4 Avanzato (`9–10`)**.
+
+> 🎤 **Cosa è importante dire a voce (8 min)**:  
+> *"Invece di cambiare aggettivo, saliamo lungo i processi cognitivi: LOTS nei Livelli 1–2, Ponte nel Livello 3, HOTS nel Livello 4. E fissiamo qui una volta per tutte la **Clausola d'Equità**: nei descrittori va esplicitato cosa valutiamo e cosa non penalizziamo per chi ha PDP/PEI."*
 
 ---
 
-### SLIDE 5 — La Scala Qualitativa dei 4 Livelli (Vietati gli Avverbi Vaghi!)
-Come progrediscono i descrittori nella nostra Rubrica KSM:
-1. **Livello 1 — Iniziale (Voto 4–5 / D)**: presidio parziale dei processi **LOTS** (`[A1–B1, C1, D1]`) anche con supporto guidato.
-2. **Livello 2 — Base (Voto 6 / C)**: presidio consolidato dei processi **LOTS** (`1. Ricordare`, `2. Comprendere`, `3. Applicare esecutivo`) anche tramite strumenti compensativi.
-3. **Livello 3 — Intermedio (Voto 7–8 / B)**: ponte **LOTS → HOTS** (`3. Applicare implementativo`, `4. Analizzare`) con buona autonomia.
-4. **Livello 4 — Avanzato (Voto 9–10 / A)**: padronanza **HOTS** (`5. Valutare`, `6. Creare`) e consapevolezza metacognitiva (`[B5–B6, C5–C6, D5–D6]`).
+### SLIDE 5 — "Bonifica" di una Vecchia Griglia Reale con Gemini Multimodale
+Parallelo operativo alla "Radiografia" dell'Incontro 2 in 3 mosse:
+1. **Mossa 1 — Allega la Vecchia Griglia**: usa `+` in Gemini per caricare da Drive (PDF/Docs) o da foto una griglia di dipartimento già usata a scuola.
+2. **Mossa 2 — Diagnosi**: Gemini segnala tutti gli avverbi vaghi, eventuali squilibri sulla sola memoria (`LOTS 1`) e formulazioni che penalizzano DSA/BES/NAI.
+3. **Mossa 3 — Riscrittura `40/40/20`**: trasforma la griglia in Rubrica KSM `40/40/20` con verbi osservabili e clausola PDP/PEI, pronta per **Esporta in Fogli**.
+* *In HTML: fisarmonica copiabile con il **Prompt Bonifica Griglia**.*
 
-> ⚖️ **Clausola d'Equità PDP/PEI**: l'uso legittimo degli strumenti compensativi e dello *scaffolding* della Versione Facilitata consente il pieno raggiungimento anche del **Livello 4 Avanzato**!
-
----
-
-### SLIDE 6 — Flusso Visuale: Da Gemini a Google Fogli e Griglie di Google Classroom
-1. In **Google Gemini**, sotto la tabella della Rubrica KSM, clicca sul pulsante **"Esporta in Fogli"**.
-2. Apri **Google Classroom → Lavori del corso → Crea Compito**.
-3. Clicca su **`+ Griglia`** (*Rubric*) in basso a destra → **Crea griglia / Importa da Fogli**: gli studenti vedranno i criteri `K, S, M` prima della prova e riceveranno il feedback cliccabile per livello!
+> 🎤 **Cosa è importante dire a voce e mostrare live (10 min)**:  
+> *"Molti di noi hanno già griglie di dipartimento sul Drive o in cartaceo: non dobbiamo buttarle! Proprio come ieri abbiamo fatto la 'Radiografia' di una vecchia verifica, oggi possiamo fare la **Bonifica** di una vecchia griglia caricandone la foto o il PDF con `+` e usando il prompt nella barra a fisarmonica."*
 
 ---
 
-### SLIDE 7 — Dalla Rubrica Docente alla Scheda di Autovalutazione Studente (11–14 anni)
-Con un solo prompt aggiuntivo, Gemini traduce la rubrica tecnica in **4 domande metacognitive in prima persona** per l'alunno:
-1. *"Che cosa ho capito e spiegato bene in questa prova?"* (`Asse K`)
-2. *"Quale procedimento o esercizio mi è riuscito meglio e dove mi sono bloccato?"* (`Asse S`)
-3. *"Come mi hanno aiutato gli schemi, la banca parole o i suggerimenti?"* (`Asse M — Strategie`)
-4. *"Qual è la singola cosa che voglio ripassare o provare a fare diversamente la prossima volta?"* (`Asse M — Crescita`)
+### SLIDE 6 — Esempi Specifici per Materia: Rubriche KSM & *Feed-Forward* (Selezione a Bottoni)
+Barra interattiva ad alta visibilità **senza menù a tendina**, con **6 bottoni cliccabili** (`👆 Clicca su uno dei 6 pulsanti qui sotto per cambiare disciplina:`):
+1. **📖 Narrativa & Scrittura**: descrittore Asse S (`[C4]`, tutela disortografia) + feedback `🌟-🔍-🚀` sui connettivi + popup `#05`.
+2. **🧩 Grammatica**: descrittore Asse M (`[C5, D4]`, *Detective Grammaticale*) + feedback sul verbo *piacere*.
+3. **🌍 Geografia**: descrittore Asse K (`[A1, B2]`, lettura carta + *Guida in 3 mosse*) + feedback sulla Corrente del Golfo.
+4. **🇬🇧 Inglese (e 2ª Lingua)**: descrittore Asse S (`[C3–C4]`, *Past Simple* senza penalizzare refusi di spelling DSA) + feedback su `didn't went` + popup `#20`.
+5. **📐 Matematica**: descrittore Asse S (`[C3]`, schema `Dati → Passo 1 → Passo 2` + *Box Formulario*) + feedback sulla sottrazione dei quadrati nel cateto.
+6. **⚙️🎵 Prove Pratiche (Tec/Mus/Ed.Fis)**: descrittore Asse S (`[C5]`, proiezioni CAD/strumenti compensativi o spartito a note colorate fino al Livello 4) + feedback sulle linee di proiezione + popup `#26`.
+
+> 🎤 **Cosa è importante dire a voce (10 min)**:  
+> *"Qui in alto trovate **6 bottoni gialli/blu molto chiari**: cliccando direttamente sulla vostra materia vediamo subito un confronto reale **Prima → Dopo** su un descrittore di rubrica e su un commento di feedback. Esploriamone 2 o 3 insieme in base alle discipline presenti in aula."*
 
 ---
 
-### SLIDE 8 — I 6 Esempi Pronti per l'Incontro 3 nel Ricettario (Clicca per Aprire il Prompt)
-Nel [Ricettario dei 30 Esempi](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md) trovate 6 modelli specifici per l'Incontro 3:
-1. **[Esempio #05 — Italiano (3ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-05)**: Rubrica KSM per testo argomentativo (con tutela disortografia/PDP) + checklist di autovalutazione.
-2. **[Esempio #20 — 2ª Lingua Fr/Sp (1ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-20)**: Dialogo guidato, trucchi di pronuncia/ortografia e feedback formativo per DSA.
-3. **[Esempio #23 — Tecnologia / Disegno (1ª–2ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-23)**: Rubrica KSM per tavola di disegno geometrico equa per alunni con **disgrafia** + checklist pre-consegna.
-4. **[Esempio #26 — Musica (1ª–2ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-26)**: Rubrica KSM (`K 30%, S 45%, M 25%`) per esecuzione musicale con spartito compensativo (note colorate).
-5. **[Esempio #28 — Educazione Fisica (2ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-28)**: Scheda di Autovalutazione Metacognitiva motoria (Asse `M`: Fair Play, gestione dell'errore, ruolo collaborativo).
-6. **[Esempio #30 — IRC / Ed. Civica (2ª–3ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-30)**: Micro-scenario etico di Cittadinanza Digitale con Rubrica KSM focalizzata su `HOTS 4–5` e Asse `M`.
+### SLIDE 7 — La Tua Skill per la Valutazione: Modificarla o Creare la Gemella?
+Due strategie operative su Google Gemini:
+* **✏️ Opzione 1 — Modificare la Skill del Giorno 2**: `Menu → Skill → ⋮ → Modifica` → aggiungere in fondo alle *Istruzioni* il blocco *"Modalità Rubrica & Feedback"* e allegare in **Conoscenze (`+`)** la griglia KSM d'istituto → **Salva**.
+* **👯 Opzione 2 — Creare una Skill Gemella Dedicata** (`+ Nuova Skill → Valutatore KSM — [Materia]`): tiene separata la progettazione delle verifiche dalla correzione/feedback, con pesi fissi `40/40/20`, divieto di avverbi vaghi, equità PDP/PEI e formula `🌟-🔍-🚀`.
+* *In HTML: fisarmonica copiabile con le **Istruzioni Permanenti Skill Valutazione**.*
+
+> 🎤 **Cosa è importante dire a voce e mostrare live (10 min)**:  
+> *"Ieri avete costruito la vostra Skill disciplinare. Oggi vi mostro entrambe le strade: se preferite un solo assistente 'tuttofare', cliccate sui tre puntini `⋮ → Modifica` e incollate in coda il blocco sulla valutazione; se invece preferite tenere ordinata la sidebar con un assistente per creare verifiche e uno per valutare e scrivere feedback, cliccate `+ Nuova Skill` e create la **Skill Gemella** in 60 secondi!"*
 
 ---
 
-### SLIDE 9 — 🛠️ LAVORO PRATICO 3 · FASE 3A (`01:10 – 01:50` · 40 minuti)
-### *Genera la tua Rubrica KSM in Google Fogli e la Scheda di Autovalutazione*
-1. Apri la chat di Gemini della tua verifica dell'Incontro 2 e incolla il **Prompt Template 3A** (dalla [Scheda del Lavoro Pratico 3](../Materiali_Trasversali/02_Schede_Operative_5_Lavori_Pratici.md)).
-2. Verifica i 5 requisiti: Assi `K, S, M`, codici `[A-D][1-6]`, verbi osservabili `LOTS → HOTS`, zero avverbi vaghi e tutela degli strumenti compensativi.
-3. Clicca su **"Esporta in Fogli"** per la Rubrica e su **"Esporta in Documenti"** per la Scheda di Autovalutazione, salvando tutto in Drive → `03_Incontro3_Rubrica_KSM_e_Feedback`.
+### SLIDE 8 — Google Classroom Reale (`Template Fogli` & `Banca Commenti`) + Autovalutazione Studente
+1. **📊 Griglia Classroom (`Template Ufficiale`)**: *Esporta in Fogli* da Gemini è perfetto per archivio e stampa; per **`+ Griglia → Importa da Fogli`** in Classroom occorre copiare i 3 criteri validati nel **Template Fogli ufficiale** di Classroom.
+2. **💬 Banca Commenti (*Comment Bank*)**: aprendo un compito consegnato in Classroom → barra destra → **Banca commenti → `+ Aggiungi alla banca`** si salvano i feedback `🌟-🔍-🚀` generati da Gemini; correggendo basta digitare `#` per applicarli con **1 clic**.
+3. **🗣️ Autovalutazione Studente (`3 min`)**: le 4 domande metacognitive in prima persona (`K`, `S`, `M Strategie`, `M Crescita`) da allegare in fondo alla verifica.
+
+> 🎤 **Cosa è importante dire a voce e mostrare live (10 min)**:  
+> *"Due trucchi reali di Google Classroom che vi fanno risparmiare ore: primo, ricordate che Classroom importa da Fogli solo se usate il suo Template ufficiale; secondo, usate la **Banca Commenti** — vi basta copiare una volta i 3 feedback generati oggi da Gemini e, mentre correggete i compiti della classe, digitate `#` e li inserite in un secondo!"*
 
 ---
 
-## ☕ PAUSA CENTRALE (`01:50 – 02:10` · 20 minuti)
-*Pausa di 20 minuti! Al rientro (`02:10`): Gemini per il Feedback Formativo (Feed-Forward), Micro-Recupero mirato e Fase 3B del Lavoro Pratico 3.*
+### SLIDE 9 — 6 Modelli Pronti nel Ricettario (Incontro 3 · Popup Copiabili in HTML)
+I 6 esempi specifici dell'Incontro 3 nel [Ricettario dei 30 Esempi](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md) (in HTML apribili direttamente in popup copiabile):
+1. **[#05 Italiano (3ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-05)** · Rubrica KSM Testo Argomentativo (tutela disortografia) + checklist.
+2. **[#20 2ª Lingua Fr/Sp (1ª–2ª)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-20)** · Dialogo guidato, Mini-Rubrica KSM e Feedback DSA.
+3. **[#23 Tecnologia (1ª–2ª)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-23)** · Rubrica KSM Disegno Tecnico (equa per disgrafia).
+4. **[#26 Musica (1ª–2ª)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-26)** · Rubrica KSM esecuzione con spartito compensativo.
+5. **[#28 Ed. Fisica (2ª)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-28)** · Quesiti situazionali + Autovalutazione Motoria (Asse M).
+6. **[#30 IRC / Ed. Civica (2ª–3ª)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-30)** · Micro-Scenario Cittadinanza Digitale + Rubrica KSM.
+
+> 🎤 **Cosa è importante dire a voce (2 min)**:  
+> *"Qui avete tutti e 6 i prompt del Ricettario pronti in popup copiabile: se insegnate una di queste discipline potete partire direttamente da qui per la Fase 3A."*
+
+---
+
+### SLIDE 10 — 🛠️ LAVORO PRATICO 3 · FASE 3A (`01:10 – 01:50` · 40 minuti · 3 Micro-Step)
+### *Genera (o Bonifica) la Rubrica KSM `40/40/20` e l'Autovalutazione*
+1. **Step 3A.1 (`15'`) — Genera / Bonifica & Esporta**: aggiorna (o crea la gemella) la tua **Skill**, lancia il **Prompt 3A** (o il *Prompt Bonifica* di Slide 5) in *Thinking* e clicca **Esporta in Fogli**.
+2. **Step 3A.2 (`15'`) — Audit Docimologico (+ Opzione Classroom)**: elimina ogni avverbio vago, verifica i pesi **`40/40/20`** e la clausola PDP/PEI *(opzionale: copia nel Template Classroom)*.
+3. **Step 3A.3 (`10'`) — Autovalutazione Studente**: valida le 4 domande in prima persona (11–14 anni) e salva in Drive → `03_Incontro3_Rubrica_KSM_e_Feedback`.
+
+> 🎤 **Cosa è importante dire a voce (avviando il Timer da 40:00)**:  
+> *"Avete 40 minuti in 3 micro-step: potete generare la rubrica della verifica fatta ieri con il **Prompt 3A** oppure bonificare una vostra vecchia griglia con il prompt della Slide 5. Nei 15 minuti centrali controllate bene che non sia rimasto nessun avverbio vago e che i pesi siano `40/40/20`."*
+
+---
+
+## ☕ SLIDE 11 — PAUSA CENTRALE (`01:50 – 02:10` · 20 minuti)
+> 🎤 **Nota di Regia**: Avviare il **Timer integrato da `20:00`** sulla Slide 11. Al rientro (`02:10`): Formula *Feed-Forward*, introduzione e demo su **Gemini Canvas**, Doppio Registro Studente/Famiglia e Fase 3B.
 
 ---
 
 ## 🔵 BLOCCO 2 (`02:10 – 04:00` · 110 min / 2h nominali)
-### *Feedback Formativo (Feed-Forward), Micro-Recupero Mirato e Fase 3B (45')*
+### *Feed-Forward, Gemini Canvas, Doppio Registro Famiglie, Banca Commenti e Fase 3B (45')*
 
 ---
 
-### SLIDE 10 — L'Anatomia del Feedback che Fa Crescere: `🌟 Glow → 🔍 Grow → 🚀 Feed-Forward`
-Come istruiamo Gemini per trasformare un errore in un trampolino di apprendimento:
-1. **🌟 Punto di forza (*Glow*)**: *"Hai impostato correttamente lo schema e individuato i dati..."* → protegge l'autostima e riduce l'ansia!
-2. **🔍 Punto di attenzione (*Grow*)**: *"Nel passaggio 2 hai sommato invece di sottrarre perché..."* → spiega il *perché* dell'inciampo, senza giudicare la persona.
-3. **🚀 Il tuo prossimo passo (*Feed-Forward*)**: *"Prova ora questo singolo esercizio guidato di 5 minuti usando la regola del box..."* → azione immediata di miglioramento!
+### SLIDE 12 — La Formula del Feed-Forward in 3 Passi (`🌟 Glow → 🔍 Grow → 🚀 Feed-Forward`)
+Modello **Hattie & Timperley** tradotto in 3 righe operative:
+1. **🌟 Punto di Forza (*Glow*)**: riconosce ciò che lo studente ha impostato o capito bene → *protegge autostima e motivazione*.
+2. **🔍 Punto d'Attenzione (*Grow*)**: spiega *dove* e *perché* è avvenuto l'inciampo → *valuta il procedimento, mai la persona*.
+3. **🚀 Prossimo Passo (*Feed-Forward*)**: propone subito **1 micro-esercizio guidato da 5–10 minuti** → *trasforma l'errore in crescita*.
+* 🔒 **Micro-regola operativa in correzione**: incolla in Gemini solo il passaggio errato trascritto senza nome, mai foto riconoscibili di compiti.
+
+> 🎤 **Cosa è importante dire a voce (10 min)**:  
+> *"Un feedback che dice solo 'Hai sbagliato il passaggio 2' guarda al passato; un **Feed-Forward** guarda al passo successivo. Ricordate la micro-regola operativa in correzione: trascriviamo solo la frase o l'errore in 1 riga senza alcun nome."*
 
 ---
 
-### SLIDE 11 — Demo Live: Da 3 Profili d'Errore Anonimi al Kit di Recupero Mirato
-* **Regola GDPR**: non incolliamo mai il nome dell'alunno in Gemini! Descriviamo **3 profili tipici di inciampo** sulla nostra verifica:
-  * *Profilo 1 (Inciampo su Asse K)*: confusione tra due concetti/termini chiave;
-  * *Profilo 2 (Inciampo su Asse S)*: regola capita ma errore procedurale nell'esercizio o nella tabella;
-  * *Profilo 3 (Inciampo su Asse M)*: esercizio standard svolto ma blocco nell'argomentare la *"Caccia all'errore"*.
-* Gemini genera per ciascun profilo il **commento formativo pronto da incollare su Classroom/Registro** + **1 micro-esercizio di recupero da 10 minuti con *scaffolding***!
+### SLIDE 13 — Cos'è `Gemini Canvas` e Perché Conviene per Rubriche e Feedback?
+* **Cos'è**: uno spazio di lavoro a **due pannelli affiancati** — a sinistra la chat con Gemini, a destra il **documento vivo** su cui puoi lavorare direttamente col mouse.
+* **I 4 vantaggi concreti nella valutazione**:
+  1. **Modifica chirurgica**: evidenzi **1 sola frase** col mouse e chiedi di cambiarla senza rigenerare (e rovinare) il resto del feedback.
+  2. **Tono & Lunghezza in 1 clic**: pulsanti rapidi in basso a destra per rendere il testo più breve, più caldo o più semplice.
+  3. **Controllo visivo immediato**: vedi subito la scheda finale impaginata come la leggerà lo studente.
+  4. **1 Clic → Google Documenti**: esportazione pulita pronta per impostare `Lexend 12 pt` e stampare.
+
+> 🎤 **Cosa è importante dire a voce (10 min)**:  
+> *"Prima di fare la demo, fermiamoci 5 minuti su **Gemini Canvas**: molti usano ancora solo la chat lineare e quando non gli piace una frase riscrivono tutto il prompt da capo. In Canvas invece il testo sta a destra come su un foglio di Google Documenti: evidenziate una riga sola, scrivete 'Rendi questa frase più calda per un ragazzino di 11 anni' e Gemini corregge solo quella riga!"*
 
 ---
 
-### SLIDE 12 — 🛠️ LAVORO PRATICO 3 · FASE 3B (`02:50 – 03:35` · 45 minuti)
-### *Crea la tua Banca di Feedback Formativi e le 3 Micro-Attività di Recupero*
-* **🟢 BINARIO BASE ("Pronti Via")**:
-  1. Incolla in Gemini il **Prompt Template 3B** (dalla [Scheda Lavoro Pratico 3](../Materiali_Trasversali/02_Schede_Operative_5_Lavori_Pratici.md)).
-  2. Ottieni i 3 commenti formativi (`🌟 - 🔍 - 🚀`) e i 3 mini-esercizi di recupero mirato per la tua verifica.
-  3. Esporta in **Google Documenti** e salva in `03_Incontro3_Rubrica_KSM_e_Feedback`.
-* **🔵 BINARIO APPROFONDIMENTO**:
-  1. Incolla in Gemini un **vero errore anonimo ricorrente** dei tuoi studenti (es. un'equazione con errore di segno, una frase in inglese con *didn't went*, un disegno tecnico con linee di proiezione mancanti) e fai generare una scheda di recupero passo-passo in **Gemini Canvas**.
-  2. Prova a importare la tua Rubrica KSM da Google Fogli dentro un compito di prova su **Google Classroom (`+ Griglia`)**.
+### SLIDE 14 — Demo Live in Canvas: Dal Compito Anonimo al Feedback Calibrato
+* **Input anonimo di partenza**: trascrivere in 2 righe 1 risposta errata reale (es. in 2ª media su Pitagora, lo studente somma i quadrati cercando un cateto).
+* **2 Calibrazioni rapide in Canvas**:
+  * **🟢 Variante 1 — Incoraggiante (1ª media / bassa autostima)**: apre sul passo riuscito, elimina il linguaggio burocratico, aggiunge 1 micro-trucco visivo.
+  * **🌍 Variante 2 — Easy-to-Read / Italiano L2 (NAI · A2)**: frasi sotto le 12 parole, forma attiva, verbi al presente, parole chiave in grassetto.
+* *In HTML: fisarmonica copiabile con il **Prompt Calibrazione Canvas**.*
+
+> 🎤 **Cosa è importante dire a voce e mostrare live (10 min)**:  
+> *"Guardate dal vivo sullo schermo: incolliamo l'errore anonimo in **Canvas** con il prompt nella barra blu. Otteniamo le due varianti affiancate, poi evidenziamo col mouse una frase e la accorciamo al volo con il cursore di lunghezza di Canvas!"*
 
 ---
 
-### SLIDE 13 — Deontologia del Feedback (*Human-in-the-Loop*) e Chiusura Incontro 3 (`03:35 – 04:00` · 25 min)
-* **3 Regole d'Oro del Docente Validatore**:
-  1. **Mai voti automatici ciechi**: l'IA prepara la bozza del feedback, il docente valida e firma il giudizio educativo.
-  2. **100% Anonimo**: solo il testo dell'errore o il profilo funzionale entra nel prompt.
-  3. **Valutare il compito, mai la persona (*Growth Mindset*)**: il feedback mostra sempre che l'errore è superabile con la giusta strategia.
-* **Checklist di fine Incontro 3**:
-  - [x] Foglio Google con **Rubrica KSM × Anderson & Krathwohl** salvato in `03_Incontro3_Rubrica_KSM_e_Feedback`;
-  - [x] Documento Google con **Scheda di Autovalutazione Studente** + **3 Feedback Formativi e Micro-Recupero**;
-  - [ ] 🔒 **Effettuare il LOGOUT dal browser del laboratorio!**
+### SLIDE 15 — Doppio Registro del Feedback: Studente vs Famiglia / Registro Elettronico
+* **Nuovi concetti operativi introdotti**:
+  * **Registro comunicativo differenziato**: allo studente serve un'azione breve e operativa sul compito; alla famiglia (sul Registro Elettronico o ai colloqui) serve capire *i progressi osservati* e *una strategia serena per aiutare a casa senza conflitti*.
+  * **Mediazione linguistica bilingue (NAI)**: tradurre la nota famiglia in italiano + lingua della famiglia in linguaggio semplice e cordiale favorisce l'alleanza educativa.
+* **Confronto pratico sullo stesso errore**:
+  * **🎒 Registro 1 (Studente)**: diretto ("tu"), max 3 righe (`🌟-🔍-🚀`), leggibile anche come nota audio per DSA.
+  * **🏠 Registro 2 (Famiglia / Registro Elettronico)**: professionale, costruttivo, mai colpevolizzante + 1 consiglio pratico per casa (es. usare Mappa/Audio NotebookLM) + opzione bilingue NAI.
+* *In HTML: fisarmonica copiabile con il **Prompt Doppio Registro**.*
 
-> 🚀 **Nell'Incontro 4 di 5 (4 ore — Area 1 + Area 2)**: passeremo ai **Quiz Strutturati e Digitali**! Nel Blocco 1 (**Area 1**) genereremo con Gemini una **Banca di 10–12 quesiti inclusivi LOTS → HOTS** esportata in 1 clic su **Google Fogli**; nel Blocco 2 (**Area 2**) la trasformeremo in un **Google Modulo Quiz con feedback automatico e percorsi ramificati** (più **Wordwall / Quizizz**)!
+> 🎤 **Cosa è importante dire a voce (10 min)**:  
+> *"Un tema spesso trascurato è la differenza di **registro comunicativo**: se scriviamo sul Registro Elettronico 'Non ha studiato', generiamo tensione a casa senza dare strumenti ai genitori. Con il **Prompt Doppio Registro**, dallo stesso errore anonimo otteniamo in 5 secondi sia le 3 righe per il ragazzo sia una nota serena e collaborativa per la famiglia — e per le famiglie NAI possiamo aggiungere subito la versione bilingue!"*
+
+---
+
+### SLIDE 16 — 🛠️ LAVORO PRATICO 3 · FASE 3B (`02:50 – 03:35` · 45 minuti · 3 Micro-Step)
+### *Calibra i 3 Feedback K/S/M e Crea 1 Micro-Recupero Pronto da Stampare*
+1. **Step 3B.1 (`10'`) — Calibra in Canvas (+ Famiglia)**: scrivi 1 errore reale anonimo in **Canvas**, calibra il tono `🌟-🔍-🚀` e *(opzionale)* genera la nota per il Registro Elettronico.
+2. **Step 3B.2 (`20'`) — 3 Profili `K / S / M` → Banca Commenti**: lancia il **Prompt Template 3B** per ottenere i 3 commenti pronti da salvare nella **Banca Commenti** di Classroom.
+3. **Step 3B.3 (`15'`) — 1 Sola Micro-Attività di Recupero Stampabile**: scegli 1 solo profilo (il più frequente), genera **1 scheda da 10 minuti** con esempio svolto + *scaffolding*, esportala in Documenti (`Lexend 12 pt`) in `03_Incontro3_Rubrica_KSM_e_Feedback`.
+
+> 🎤 **Cosa è importante dire a voce (avviando il Timer da 45:00)**:  
+> *"Nel laboratorio della Fase 3B provate tutti **Gemini Canvas** nello Step 1 per calibrare il tono su un vostro errore reale, poi nello Step 2 create i 3 feedback pronti per la **Banca Commenti** di Classroom e nello Step 3 producete **1 sola** micro-scheda di recupero da 10 minuti pronta da stampare in `Lexend 12 pt`!"*
+
+---
+
+### SLIDE 17 — Deontologia *Human-in-the-Loop*, Checklist Finale & Ponte Incontro 4 (`03:35 – 04:00` · 25 min)
+* **2 Regole Deontologiche sulla Valutazione con l'IA**:
+  1. **Mai voti automatici ciechi (`AI Act UE 2024/1689`)**: l'IA prepara la bozza di griglia e commento; il giudizio educativo resta sempre del docente.
+  2. ***Growth Mindset* (Mentalità di crescita)**: il feedback valuta sempre la *strategia* usata nel compito, mai l'intelligenza o il valore del ragazzo.
+* **Checklist di fine Incontro 3 (`03_Incontro3_Rubrica_KSM_e_Feedback`)**:
+  - [x] Foglio Google con **Rubrica KSM `40/40/20`** validata;
+  - [x] Documento Google con **Autovalutazione Studente + 3 Feedback `K/S/M` + 1 Micro-Recupero** (+ Skill aggiornata/gemella);
+  - [ ] 🔒 **Effettuare il LOGOUT dal PC del laboratorio!**
+
+> 🚀 **Nell'Incontro 4 di 5 (4 ore — Area 1 + Area 2)**: passeremo ai **Quiz Strutturati e Digitali**! Nel Blocco 1 (**Area 1**) genereremo una **Banca di 10 quesiti inclusivi LOTS → HOTS** esportata su **Google Fogli**; nel Blocco 2 (**Area 2**) costruiremo un **Google Modulo Quiz con feedback automatico e percorsi ramificati** (più **Wordwall / Quizizz**)!
+
+> 🎤 **Cosa è importante dire a voce in chiusura (25 min tra debriefing e checklist)**:  
+> *"Leggiamo insieme 2 o 3 feedback (e una nota per la famiglia) prodotti in aula per verificarne il tono educativo. Prima di lasciare il laboratorio, verificate i file nella cartella 03 e fate logout da Chrome."*

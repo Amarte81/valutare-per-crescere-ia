@@ -212,11 +212,11 @@ Impagina in modo pulito pronto per "Esporta in Documenti".
 
 ### Fase 3A (Blocco 1 · `40 min` · 3 Micro-Step) — Rubrica KSM, Audit Descrittori e Autovalutazione
 
-* **Step 3A.1 — Genera la Rubrica KSM con Gemini ed Esporta in Fogli (`15 min`)**:
-  1. Nella stessa chat della tua verifica (o incollando il testo della verifica del Lavoro 2), esegui su **Google Gemini (*Thinking*)** il **Prompt Template 3A** qui sotto.
+* **Step 3A.1 — Genera (o Bonifica) la Rubrica KSM `40/40/20` ed Esporta in Fogli (`15 min`)**:
+  1. Aggiorna la tua **Skill** dell'Incontro 2 (oppure crea la **Skill Gemella** dedicata alla valutazione) e lancia su **Google Gemini (*Thinking*)** il **Prompt Template 3A** qui sotto (in alternativa, allega una tua vecchia griglia da Drive/foto con `+` e usa il *Prompt Bonifica Griglia* della Slide 5).
   2. Clicca sotto la tabella su **"Esporta in Fogli"** e salva il Foglio Google in `03_Incontro3_Rubrica_KSM_e_Feedback`.
 * **Step 3A.2 — Audit Docimologico dei Descrittori + Opzione Template Classroom (`15 min`)**:
-  1. Controlla la tabella nel Foglio Google rispetto allo **Standard Obbligatorio** qui sotto: elimina qualsiasi avverbio vago (*"poco / abbastanza / molto"*), verifica che i pesi sommino a `100%` (`K 35% + S 40% + M 25%`) e che l'uso degli strumenti compensativi (PDP/PEI) non penalizzi il voto.
+  1. Controlla la tabella nel Foglio Google rispetto allo **Standard Obbligatorio** qui sotto: elimina qualsiasi avverbio vago (*"poco / abbastanza / molto"*), verifica che i pesi siano **`K 40% + S 40% + M 20%`** (stessi valori dell'Incontro 2) e che l'uso degli strumenti compensativi (PDP/PEI) non penalizzi il voto.
   2. *(Nota tecnica importante per Google Classroom)*: la tabella libera esportata da Gemini è perfetta come archivio docimologico e stampa, ma **Google Classroom importa solo Fogli strutturati secondo il proprio template ufficiale** (`Griglia → Importa da Fogli`). Chi desidera importarla subito in Classroom copia i descrittori validati nel **Template Fogli ufficiale di Classroom** fornito dal formatore in Drive.
 * **Step 3A.3 — Mini-Scheda di Autovalutazione Studente (`10 min`)**:
   1. Controlla la Mini-Scheda generata in prima persona per ragazzi di 11–14 anni (*"Valutare per crescere"*) e salvala nel Documento della verifica.
@@ -224,40 +224,40 @@ Impagina in modo pulito pronto per "Esporta in Documenti".
 ```text
 [R - RUOLO] Agisci come esperto di valutazione formativa e docimologia nella Scuola Secondaria di Primo Grado.
 [C - CLASSE] Classe [1ª / 2ª / 3ª] media.
-[N - NUCLEI E MODELLO KSM] Costruisci la Griglia/Rubrica di valutazione per la verifica su [ARGOMENTO] (prodotta nel Lavoro 2), basandoti obbligatoriamente sulla Tassonomia di Anderson & Krathwohl (matrice 4x6: Conoscenze A Fattuale, B Concettuale, C Procedurale, D Metacognitiva x Processi 1. Ricordare, 2. Comprendere, 3. Applicare, 4. Analizzare, 5. Valutare, 6. Creare) e sul Criterio KSM:
-- Asse K (Knowledge — Conoscenze A e B — peso 35%)
+[N - NUCLEI E MODELLO KSM] Costruisci la Griglia/Rubrica di valutazione per la verifica su [ARGOMENTO] (prodotta nel Lavoro 2), basandoti obbligatoriamente sulla Tassonomia di Anderson & Krathwohl (matrice 4x6: Conoscenze A-D x Processi 1-6) e sul Criterio KSM con i pesi standard dell'Incontro 2:
+- Asse K (Knowledge — Conoscenze A e B — peso 40%)
 - Asse S (Skills — Abilità procedurali C — peso 40%)
-- Asse M (Mindset, Metacognition & Mastery — Metacognizione D, individuazione dell'errore e autonomia — peso 25%)
-[A - ACCESSIBILITÀ ED EQUITÀ] I descrittori devono valutare il raggiungimento del processo cognitivo anche attraverso l'uso legittimo degli strumenti compensativi e dello scaffolding presenti nella Versione Facilitata (prove equipollenti). Non usare avverbi vaghi ("poco, abbastanza, molto"), ma verbi d'azione osservabili che progrediscono da LOTS (Livelli 1-2) a HOTS (Livelli 3-4).
+- Asse M (Mindset, Metacognition & Mastery — Metacognizione D, individuazione dell'errore e autonomia — peso 20%)
+[A - ACCESSIBILITÀ ED EQUITÀ] I descrittori devono valutare il raggiungimento del processo cognitivo anche attraverso l'uso legittimo degli strumenti compensativi e dello scaffolding presenti nella Versione Facilitata (prove equipollenti, fino al Livello 4 Avanzato). Non usare avverbi vaghi ("poco, abbastanza, molto"), ma verbi d'azione osservabili che progrediscono da LOTS (Livelli 1-2) a HOTS (Livelli 3-4).
 [F - FORMATO DI OUTPUT] Restituisci:
 1. TABELLA RUBRICA DOCENTE (Colonne: Asse KSM e Peso % | Indicatore e Codice [A-D][1-6] | Livello 1 Iniziale (Voto 4-5) | Livello 2 Base (Voto 6) | Livello 3 Intermedio (Voto 7-8) | Livello 4 Avanzato (Voto 9-10));
 2. MINI-SCHEDA DI AUTOVALUTAZIONE PER LO STUDENTE ("Valutare per crescere"): 4 domande brevi in prima persona ("Che cosa ho capito bene...", "Dove ho trovato difficoltà...", "Come ho usato gli aiuti/schemi...", "Il mio prossimo passo per migliorare...") per riflettere sulla prova.
 ```
 
-#### Standard Obbligatorio di Controllo della tua Griglia KSM
+#### Standard Obbligatorio di Controllo della tua Griglia KSM (`40/40/20`)
 
 | Asse KSM e Peso | Indicatore e Codice Tassonomico `[A-D][1-6]` | Livello 1: Iniziale *(LOTS parziale — Voto 4–5 / D)* | Livello 2: Base *(LOTS consolidato — Voto 6 / C)* | Livello 3: Intermedio *(Ponte LOTS → HOTS — Voto 7–8 / B)* | Livello 4: Avanzato *(HOTS + Mastery — Voto 9–10 / A)* |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **K — Knowledge** *(Il Sapere — Peso 35%)* | **K1. Padronanza dei nuclei fattuali e concettuali** `[A1, B2 → B4]` | **[A1–B1 parziale]** Individua solo alcuni termini o dati isolati anche con il supporto della banca parole; fatica a collegare i concetti di base. | **[A1–B2]** Riconosce correttamente i termini chiave e spiega le relazioni essenziali dell'argomento (anche avvalendosi di glossario o mappe). | **[B2–B4]** Spiega in modo organico concetti e relazioni causa-effetto; confronta e distingue gli elementi principali con lessico appropriato. | **[B4–B6]** Padroneggia in modo completo il quadro concettuale; confronta criticamente i fenomeni e stabilisce collegamenti originali. |
+| **K — Knowledge** *(Il Sapere — Peso 40%)* | **K1. Padronanza dei nuclei fattuali e concettuali** `[A1, B2 → B4]` | **[A1–B1 parziale]** Individua solo alcuni termini o dati isolati anche con il supporto della banca parole; fatica a collegare i concetti di base. | **[A1–B2]** Riconosce correttamente i termini chiave e spiega le relazioni essenziali dell'argomento (anche avvalendosi di glossario o mappe). | **[B2–B4]** Spiega in modo organico concetti e relazioni causa-effetto; confronta e distingue gli elementi principali con lessico appropriato. | **[B4–B6]** Padroneggia in modo completo il quadro concettuale; confronta criticamente i fenomeni e stabilisce collegamenti originali. |
 | **S — Skills** *(Il Saper Fare — Peso 40%)* | **S1. Applicazione di procedure e analisi di dati/testi** `[C3 → C5]` | **[C1–C3 guidato]** Esegue i passaggi procedurali in modo incompleto o meccanico; necessita di guida costante per utilizzare tabelle o schemi. | **[C3 esecutivo]** Applica correttamente la procedura standard o completa la tabella guidata nei casi familiari, giungendo a un risultato globalmente corretto. | **[C3–C4]** Implementa procedure e organizza i dati con sicurezza; scompone il problema nei passaggi chiave in modo autonomo ed efficace. | **[C4–C6]** Seleziona e adatta con precisione il metodo risolutivo anche in quesiti complessi o non familiari, giustificando i passaggi svolti. |
-| **M — Mindset, Metacognition & Mastery** *(Il Saper Essere e Divenire — Peso 25%)* | **M1. Analisi critica dell'errore (*Caccia all'errore*) e autovalutazione** `[D2 → D6]` | **[D1–D2 passivo]** Non individua l'errore nel caso proposto anche con il suggerimento guidato; compila l'autovalutazione in modo superficiale. | **[D2–D3 base]** Individua il punto in cui si trova l'errore grazie allo *scaffolding* e completa la riflessione guidata sul proprio lavoro. | **[D4–D5]** Riconosce e corregge l'errore spiegandone il motivo; autovaluta con consapevolezza i propri punti di forza e gli aspetti da rivedere. | **[D5–D6]** Argomenta in modo rigoroso la natura dell'errore proponendo una strategia alternativa; elabora un piano lucido di miglioramento personale. |
+| **M — Mindset, Metacognition & Mastery** *(Il Saper Essere e Divenire — Peso 20%)* | **M1. Analisi critica dell'errore (*Caccia all'errore*) e autovalutazione** `[D2 → D6]` | **[D1–D2 passivo]** Non individua l'errore nel caso proposto anche con il suggerimento guidato; compila l'autovalutazione in modo superficiale. | **[D2–D3 base]** Individua il punto in cui si trova l'errore grazie allo *scaffolding* e completa la riflessione guidata sul proprio lavoro. | **[D4–D5]** Riconosce e corregge l'errore spiegandone il motivo; autovaluta con consapevolezza i propri punti di forza e gli aspetti da rivedere. | **[D5–D6]** Argomenta in modo rigoroso la natura dell'errore proponendo una strategia alternativa; elabora un piano lucido di miglioramento personale. |
 
 ---
 
-### Fase 3B (Blocco 2 · `45 min` · 3 Micro-Step) — Calibrazione del Feedback Formativo (*Feed-Forward*) e Micro-Recupero
+### Fase 3B (Blocco 2 · `45 min` · 3 Micro-Step) — Calibrazione in `Gemini Canvas`, Banca Commenti e 1 Micro-Recupero
 
-* **Step 3B.1 — Calibrazione del Tono su 1 Errore Reale (`10 min`)**:
+* **Step 3B.1 — Calibrazione del Tono in `Gemini Canvas` su 1 Errore Reale (+ Opzione Nota Famiglia · `10 min`)**:
   1. Scrivi in 2 righe (100% anonimo!) **un errore tipico reale** che incontri ogni anno nella tua classe sull'argomento della verifica.
-  2. Chiedi a Gemini un feedback in 3 righe (*🌟 Punto di forza · 🔍 Punto di attenzione · 🚀 Prossimo passo*) e verifica che il tono sia davvero caldo, chiaro e incoraggiante per un ragazzo di 11–14 anni (non burocratico né giudicante).
-* **Step 3B.2 — Estensione ai 3 Profili Tipici K / S / M (`20 min`)**:
-  1. Incolla il **Prompt Template 3B** qui sotto per ottenere il set completo dei 3 feedback pronti all'uso per i 3 assi KSM.
+  2. Attiva **Gemini Canvas**, genera un feedback in 3 righe (*🌟 Punto di forza · 🔍 Punto di attenzione · 🚀 Prossimo passo*) e calibralo col mouse per renderlo caldo e chiaro (11–14 anni). *(Opzionale: genera sullo stesso errore la nota collaborativa per la famiglia/Registro Elettronico con il Prompt Doppio Registro)*.
+* **Step 3B.2 — Estensione ai 3 Profili Tipici `K / S / M` per la Banca Commenti Classroom (`20 min`)**:
+  1. Incolla il **Prompt Template 3B** qui sotto per ottenere il set completo dei 3 feedback pronti da salvare nella **Banca Commenti** (*Comment Bank*) di Google Classroom.
 * **Step 3B.3 — 1 Sola Micro-Attività di Recupero Mirato ma Pronta da Stampare (`15 min`)**:
   1. Tra i 3 profili, scegli **l'inciampo più frequente nella tua classe** e chiedi a Gemini di trasformarlo in **1 sola Micro-Attività di Recupero da 10 minuti** (con esempio svolto + *scaffolding*), esportala in **Google Documenti** in font **Lexend `12 pt`** e salvala in `03_Incontro3_Rubrica_KSM_e_Feedback`.
 
 ```text
 [R - RUOLO] Agisci come docente esperto in valutazione formativa ("Valutare per crescere") nella Scuola Secondaria di Primo Grado.
 [C - CLASSE] Classe [1ª / 2ª / 3ª] media — Verifica su [ARGOMENTO].
-[N - FEEDBACK E RECUPERO] A partire dalla verifica, dalla Rubrica KSM e dal tono calibrato sopra, genera 3 Feedback Formativi (100% anonimi) per 3 profili tipici:
+[N - FEEDBACK E RECUPERO] A partire dalla verifica, dalla Rubrica KSM (40/40/20) e dal tono calibrato sopra, genera 3 Feedback Formativi (100% anonimi) pronti per la Banca Commenti di Classroom:
 - Profilo 1 (Asse K): studente che confonde i termini chiave o le relazioni di base;
 - Profilo 2 (Asse S): studente che ha capito la regola ma si blocca nell'applicazione procedurale o nella lettura della tabella;
 - Profilo 3 (Asse M): studente che risolve gli esercizi standard ma non riesce ad argomentare la "Caccia all'errore".
@@ -380,6 +380,6 @@ Incrociando esclusivamente la dispensa e il video YouTube caricati in questo tac
 | :---: | :--- | :--- | :---: |
 | **1** | `01_Incontro1_Studio_Accessibile` *(Lavoro 1)* | Testo *Easy-to-Read* (frasi brevi, font *Lexend*, parole chiave in grassetto, glossario) + **Mappa Mentale / Audio Overview** di NotebookLM. | `[ ]` |
 | **2** | `02_Incontro2_Verifica_UDL_Multilivello` *(Lavoro 2)* | 3 versioni parallele (A Facilitata, B Standard, C Potenziamento) bilanciate **LOTS → HOTS** con almeno 1 quesito **HOTS (*"Caccia all'errore"*)** dotato di *scaffolding*. | `[ ]` |
-| **3** | `03_Incontro3_Rubrica_KSM_e_Feedback` *(Lavoro 3)* | Rubrica strutturata sui 3 assi **K (35%), S (40%), M (25%)** con codici `[A-D][1-6]`, verbi osservabili, scheda di autovalutazione studente e feedback *feed-forward* + 1 micro-recupero. | `[ ]` |
+| **3** | `03_Incontro3_Rubrica_KSM_e_Feedback` *(Lavoro 3)* | Rubrica strutturata sui 3 assi **K (40%), S (40%), M (20%)** con codici `[A-D][1-6]`, verbi osservabili, scheda di autovalutazione studente e feedback *feed-forward* + 1 micro-recupero. | `[ ]` |
 | **4** | `04_Incontro4_Banca_Quesiti_e_Quiz_Digitale` *(Lavoro 4)* | Banca di 10 quesiti in Google Fogli (distrattori validati) + Mini-Modulo Pilota ramificato e collaudato in coppia "lato studente". | `[ ]` |
 | **5** | `05_Incontro5_Verifica_Multimodale_e_Kit_Finale` *(Lavoro 5)* | Verifica integrata a video/materiali in crescendo **LOTS → HOTS** + simulazione Classroom + pieno rispetto del **GDPR** (zero nomi o dati clinici in tutti i 5 lavori). | `[ ]` |

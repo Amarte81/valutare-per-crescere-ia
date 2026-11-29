@@ -58,17 +58,17 @@ Per ciascun incontro sono evidenziati:
 
 ---
 
-### Incontro 3 — Lavoro Pratico 3 (*Rubrica KSM, Autovalutazione e Feedback*)
-* **Attuale**: Fase 3A (`40'`) genera rubrica + autovalutazione + esporta in Fogli (dichiarato pronto per Classroom); Fase 3B (`45'`) simula 3 profili + 3 feedback + 3 micro-attività.
-* **Proposta progressiva**:
+### Incontro 3 — Lavoro Pratico 3 (*Rubrica KSM `40/40/20`, Autovalutazione e Feedback*)
+* **Stato**: ✅ **Applicato e allineato agli Incontri 1 e 2** (17 slide, pesi KSM unificati `40% K / 40% S / 20% M`).
+* **Struttura a micro-step implementata**:
   * **Fase 3A (`40'`)**:
-    * *Step 3A.1 (`15'`)*: genera la Rubrica KSM (K 35%, S 40%, M 25%) con Gemini ed **Esporta in Fogli**.
-    * *Step 3A.2 (`15'`)*: **Audit dei descrittori** (elimina eventuali avverbi vaghi *"poco/abbastanza"*, verifica la tutela degli strumenti compensativi) + *opzionale*: copia i descrittori nel **Template Fogli ufficiale di Google Classroom** fornito dal formatore.
-    * *Step 3A.3 (`10'`)*: genera la **Mini-Scheda di Autovalutazione Studente** in prima persona.
+    * *Step 3A.1 (`15'`)*: aggiorna (o crea la gemella) la **Skill** dell'Incontro 2 e genera la Rubrica KSM `40/40/20` (oppure esegue la **Bonifica** di una vecchia griglia reale da Drive/foto) ed **Esporta in Fogli**.
+    * *Step 3A.2 (`15'`)*: **Audit dei descrittori** (elimina avverbi vaghi *"poco/abbastanza"*, verifica pesi `40/40/20` e clausola PDP/PEI) + *opzionale*: copia i descrittori nel **Template Fogli ufficiale di Google Classroom**.
+    * *Step 3A.3 (`10'`)*: valida la **Mini-Scheda di Autovalutazione Studente** in prima persona.
   * **Fase 3B (`45'`)**:
-    * *Step 3B.1 (`10'` — Calibrazione reale)*: descrivi **1 errore reale frequente** della tua materia (anonimo) e genera il primo feedback *feed-forward*, regolando il tono per ragazzi di 11–14 anni.
-    * *Step 3B.2 (`20'` — Kit 3 profili)*: estendi la generazione ai 3 profili tipici (Asse K, Asse S, Asse M).
-    * *Step 3B.3 (`15'` — Recupero pronto all'uso)*: scegli il profilo più frequente nella tua classe e genera **1 sola Micro-Attività di Recupero da 10'** curata, impaginata in *Lexend* e salvata in `03_Incontro3_Rubrica_KSM_e_Feedback`.
+    * *Step 3B.1 (`10'` — Calibrazione reale in `Gemini Canvas`)*: descrive **1 errore reale frequente** (anonimo) in **Gemini Canvas**, calibra il tono `🌟-🔍-🚀` per ragazzi di 11–14 anni e *(opzionale)* genera la nota collaborativa per la famiglia/Registro Elettronico (**Doppio Registro**).
+    * *Step 3B.2 (`20'` — Kit 3 profili per Banca Commenti)*: estende la generazione ai 3 profili tipici (`K`, `S`, `M`) pronti per la **Banca Commenti (*Comment Bank*)** di Google Classroom.
+    * *Step 3B.3 (`15'` — Recupero pronto all'uso)*: sceglie il profilo più frequente nella propria classe e genera **1 sola Micro-Attività di Recupero da 10'** curata, impaginata in *Lexend 12 pt* e salvata in `03_Incontro3_Rubrica_KSM_e_Feedback`.
 
 ---
 

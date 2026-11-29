@@ -1,327 +1,169 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VALUTARE PER CRESCERE — Incontro 3 (Presentazione d'Aula PC & Animazioni)</title>
+  <title>VALUTARE PER CRESCERE — Incontro 3 di 5 (4 ore · Presentazione d'Aula)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lexend:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/presentazione.css" />
   <style>
-    :root {
-      --scale: 0.85;
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --text: #0f172a;
-      --muted: #334155;
-      --border: #cbd5e1;
-      --blue: #0369a1;
-      --blue-bg: #e0f2fe;
-      --green: #15803d;
-      --green-bg: #dcfce7;
-      --amber: #b45309;
-      --amber-bg: #fef3c7;
-      --purple: #6d28d9;
-      --purple-bg: #f3e8ff;
-      --red: #b91c1c;
-      --red-bg: #fee2e2;
-      --bar-bg: #0f172a;
-      --bar-text: #ffffff;
-    }
-    body.dark {
-      --bg: #0b1120;
-      --surface: #1e293b;
-      --text: #ffffff;
-      --muted: #e2e8f0;
-      --border: #475569;
-      --blue: #38bdf8;
-      --blue-bg: #0c4a6e;
-      --green: #4ade80;
-      --green-bg: #14532d;
-      --amber: #fbbf24;
-      --amber-bg: #78350f;
-      --purple: #c084fc;
-      --purple-bg: #4c1d95;
-      --red: #f87171;
-      --red-bg: #7f1d1d;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Atkinson Hyperlegible', 'Lexend', system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      height: 100vh;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      line-height: 1.42;
-    }
-    header {
-      background: var(--bar-bg);
-      color: var(--bar-text);
-      padding: 0.5rem 1.2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      flex-shrink: 0;
-    }
-    .brand { display: flex; align-items: center; gap: 0.65rem; font-weight: 700; font-size: 1rem; }
-    .pill {
-      padding: 0.25rem 0.75rem;
-      border-radius: 999px;
-      font-size: 0.88rem;
-      font-weight: 700;
-      background: #1e293b;
-      color: #38bdf8;
-      border: 2px solid #38bdf8;
-    }
-    .pill.b1 { color: #4ade80; border-color: #4ade80; }
-    .pill.b2 { color: #38bdf8; border-color: #38bdf8; }
-    .pill.pausa { color: #fbbf24; border-color: #fbbf24; }
-    .controls { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
-    .controls button, .controls select {
-      font-family: inherit;
-      background: #1e293b;
-      color: #ffffff;
-      border: 2px solid #475569;
-      padding: 0.45rem 0.85rem;
-      border-radius: 0.55rem;
-      cursor: pointer;
-      font-size: 0.95rem;
-      font-weight: 700;
-      min-height: 40px;
-    }
-    .controls button:hover, .controls select:hover { background: #334155; border-color: #38bdf8; }
-    .nav-touch { background: #0284c7 !important; border-color: #38bdf8 !important; padding: 0.45rem 1.15rem !important; font-size: 1.05rem !important; }
-    #progress-container { width: 100%; height: 6px; background: #1e293b; flex-shrink: 0; }
-    #progress-bar { height: 100%; background: #0284c7; width: 6%; transition: width 0.25s ease; }
-
-    main {
-      flex: 1;
-      overflow-y: auto;
-      padding: 1.4rem 2.2rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .slide { display: none; width: 100%; max-width: 1320px; margin: auto; animation: slideIn 0.3s ease; }
-    @keyframes slideIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
-    .kicker {
-      font-family: 'Lexend', sans-serif;
-      font-size: calc(1.05rem * var(--scale));
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--blue);
-      margin-bottom: 0.35rem;
-    }
-    h1 {
-      font-family: 'Lexend', sans-serif;
-      font-size: calc(2.6rem * var(--scale));
-      font-weight: 800;
-      color: var(--text);
-      line-height: 1.18;
-      margin-bottom: 1.1rem;
-      border-bottom: 4px solid var(--blue);
-      padding-bottom: 0.55rem;
-    }
-    h2 {
-      font-family: 'Lexend', sans-serif;
-      font-size: calc(1.62rem * var(--scale));
-      font-weight: 700;
-      margin-bottom: 0.65rem;
-      color: var(--blue);
-    }
-    p, li { font-size: calc(1.52rem * var(--scale)); color: var(--text); }
-    ul, ol { padding-left: 1.6rem; display: flex; flex-direction: column; gap: 0.7rem; }
-    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.35rem; margin-top: 0.8rem; }
-    .card {
-      background: var(--surface);
-      border: 3px solid var(--border);
-      border-radius: 1rem;
-      padding: 1.3rem 1.55rem;
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.07);
-    }
-    .card.blue { border-left: 10px solid var(--blue); }
-    .card.green { border-left: 10px solid var(--green); }
-    .card.amber { border-left: 10px solid var(--amber); }
-    .card.purple { border-left: 10px solid var(--purple); }
-    .card.red { border-left: 10px solid var(--red); }
-    .card.green h2 { color: var(--green); }
-    .card.amber h2 { color: var(--amber); }
-    .card.purple h2 { color: var(--purple); }
-    .card.red h2 { color: var(--red); }
-
-    .callout {
-      margin-top: 1rem;
-      padding: 0.95rem 1.35rem;
-      border-radius: 0.85rem;
-      background: var(--blue-bg);
-      border: 3px solid var(--blue);
-      font-size: calc(1.42rem * var(--scale));
-      font-weight: 700;
-    }
-    .callout.green { background: var(--green-bg); border-color: var(--green); }
-    .callout.amber { background: var(--amber-bg); border-color: var(--amber); }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 0.75rem;
-      background: var(--surface);
-      border: 3px solid var(--border);
-      border-radius: 0.85rem;
-      overflow: hidden;
-    }
-    th, td {
-      padding: 0.8rem 1.1rem;
-      text-align: left;
-      border-bottom: 2px solid var(--border);
-      font-size: calc(1.36rem * var(--scale));
-    }
-    th { background: var(--blue); color: #ffffff; font-family: 'Lexend', sans-serif; font-weight: 700; }
-    code {
-      font-family: 'Atkinson Hyperlegible', monospace;
-      font-weight: 700;
-      background: var(--blue-bg);
-      color: var(--blue);
-      padding: 0.1rem 0.4rem;
-      border-radius: 0.35rem;
-    }
-    a { color: var(--blue); font-weight: 700; text-decoration: underline; }
-    .big-copy-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      margin-top: 0.95rem;
-      padding: 0.85rem 1.55rem;
-      font-family: 'Lexend', sans-serif;
-      font-size: calc(1.28rem * var(--scale));
-      font-weight: 700;
-      background: var(--blue);
-      color: #ffffff;
-      border: none;
-      border-radius: 0.75rem;
-      cursor: pointer;
-    }
-    .hidden-prompt { display: none; }
-    .pause-box {
-      text-align: center;
-      padding: 3rem 2rem;
-      background: var(--amber-bg);
-      border: 6px solid var(--amber);
-      border-radius: 1.5rem;
-    }
-    .pause-box h1 { border: none; font-size: calc(3.5rem * var(--scale)); color: var(--amber); margin-bottom: 0.8rem; }
-
-    /* Visual Animations & Mockups */
     .ksm-bar-wrap {
       display: flex;
       width: 100%;
-      height: 64px;
-      border-radius: 1rem;
+      height: 50px;
+      border-radius: 0.75rem;
       overflow: hidden;
-      border: 3px solid var(--border);
-      margin: 1rem 0;
+      border: 2px solid var(--border);
+      margin: 0.75rem 0;
       font-family: 'Lexend', sans-serif;
-      font-weight: 800;
-      font-size: calc(1.35rem * var(--scale));
-      color: #ffffff;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #020617;
     }
     .ksm-seg {
       display: flex;
       align-items: center;
       justify-content: center;
-      animation: growWidth 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      animation: growWidth 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
       transform-origin: left;
     }
     @keyframes growWidth { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-
     .stairs {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 0.85rem;
       align-items: end;
-      margin-top: 1rem;
+      margin-top: 0.8rem;
     }
     .step-box {
       border-radius: 0.85rem;
-      padding: 1rem;
-      color: #ffffff;
-      font-weight: 700;
-      animation: riseUp 0.6s ease backwards;
+      padding: 0.95rem 1rem;
+      color: #f8fafc;
+      border: 2px solid rgba(255,255,255,0.12);
     }
-    .step-1 { background: #64748b; min-height: 155px; animation-delay: 0.05s; }
-    .step-2 { background: #0284c7; min-height: 195px; animation-delay: 0.18s; }
-    .step-3 { background: #15803d; min-height: 235px; animation-delay: 0.31s; }
-    .step-4 { background: #6d28d9; min-height: 275px; animation-delay: 0.44s; }
-    @keyframes riseUp { from { opacity: 0; transform: translateY(25px); } to { opacity: 1; transform: translateY(0); } }
-
-    .ui-mockup {
-      background: var(--surface);
-      border: 3px solid var(--border);
-      border-radius: 1rem;
-      overflow: hidden;
-      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-    }
-    .ui-top {
-      background: #1e293b;
-      color: #ffffff;
-      padding: 0.55rem 1rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 1rem;
-      font-weight: 700;
-    }
-    .dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
-    .pulse-btn {
+    .step-box.l1 { background: #334155; min-height: 155px; border-top: 5px solid #94a3b8; }
+    .step-box.l2 { background: #0c4a6e; min-height: 185px; border-top: 5px solid #38bdf8; }
+    .step-box.l3 { background: #14532d; min-height: 215px; border-top: 5px solid #4ade80; }
+    .step-box.l4 { background: #3b0764; min-height: 245px; border-top: 5px solid #c084fc; }
+    .step-lvl { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.9; font-weight: 700; }
+    .step-title { font-family: 'Lexend', sans-serif; font-size: 1.2rem; font-weight: 700; margin: 0.25rem 0 0.4rem; }
+    .step-desc { font-size: 0.95rem; line-height: 1.4; color: #e2e8f0; }
+    .pulse-pill {
       display: inline-flex;
       align-items: center;
       gap: 0.4rem;
       background: #15803d;
       color: #ffffff;
-      padding: 0.5rem 1rem;
-      border-radius: 0.55rem;
-      font-weight: 800;
-      animation: pulseGlow 1.6s infinite;
+      padding: 0.38rem 0.85rem;
+      border-radius: 0.5rem;
+      font-weight: 700;
+      font-size: 0.94rem;
+      margin: 0.25rem 0;
     }
-    @keyframes pulseGlow {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(21, 128, 61, 0.55); transform: scale(1); }
-      50% { box-shadow: 0 0 0 12px rgba(21, 128, 61, 0); transform: scale(1.03); }
+    .ex-btn {
+      margin-top: 0.4rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: rgba(56, 189, 248, 0.14);
+      color: #7dd3fc;
+      border: 1.5px solid #38bdf8;
+      border-radius: 0.45rem;
+      padding: 0.35rem 0.72rem;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
     }
-    .ff-flow {
+    .ex-btn:hover { background: #38bdf8; color: #020617; }
+    .subject-btn-bar {
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.16), rgba(56, 189, 248, 0.12));
+      border: 2px solid var(--accent-amber);
+      border-radius: 0.85rem;
+      padding: 0.75rem 1rem;
+      margin-bottom: 0.85rem;
+    }
+    .subject-btn-bar-label {
+      font-family: 'Lexend', sans-serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #fde047;
+      margin-bottom: 0.55rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    .subject-btn-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .subject-btn-grid .subject-pill {
+      padding: 0.5rem 0.95rem;
+      font-size: 0.95rem;
+      border-width: 2px;
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+    .subject-btn-grid .subject-pill:hover {
+      transform: translateY(-1px);
+    }
+    .subject-btn-grid .subject-pill.is-active {
+      background: #fbbf24;
+      color: #020617;
+      border-color: #fef08a;
+      box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.28);
+    }
+    .canvas-mock {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.1rem;
-      margin-top: 1rem;
+      grid-template-columns: 0.9fr 1.35fr;
+      gap: 0.9rem;
+      margin-top: 0.7rem;
     }
-    .ff-card {
-      border-radius: 1rem;
-      padding: 1.25rem;
-      border: 3px solid var(--border);
-      background: var(--surface);
-      animation: riseUp 0.55s ease backwards;
+    .canvas-pane {
+      background: #020617;
+      border: 2px solid var(--border);
+      border-radius: 0.8rem;
+      padding: 0.9rem 1.05rem;
+    }
+    .canvas-pane.active-doc {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.18);
+    }
+    .canvas-pane-head {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.45rem;
+    }
+    .canvas-highlight {
+      background: rgba(56, 189, 248, 0.2);
+      border-bottom: 2px solid #38bdf8;
+      padding: 0.1rem 0.3rem;
+      border-radius: 0.25rem;
+    }
+    @media (max-width: 900px) {
+      .stairs { grid-template-columns: 1fr 1fr; }
+      .canvas-mock { grid-template-columns: 1fr; }
     }
   </style>
 </head>
-<body class="dark">
+<body>
   <header>
     <div class="brand">
-      <span>📺 LIM · Incontro 3 di 5 (4h)</span>
-      <span id="block-badge" class="pill b1">Blocco 1 · 00:00–01:50</span>
+      <span>🎓 VALUTARE PER CRESCERE · Incontro 3 di 5 (4h)</span>
+      <span id="block-badge" class="badge b1">Blocco 1 · 00:00–01:50</span>
     </div>
     <div class="controls">
-      <button onclick="changeScale(-0.1)" title="Riduci testo">A−</button>
-      <button onclick="resetScale()" title="Ripristina testo">100%</button>
-      <button onclick="changeScale(0.1)" title="Ingrandisci testo">A+</button>
-      <button id="theme-btn" onclick="toggleTheme()" title="Cambia contrasto Chiaro/Scuro">☀️ Chiaro (LIM)</button>
-      <button class="nav-touch" onclick="prevSlide()">◀ Prec</button>
-      <select id="slide-select" onchange="jumpToSlide(this.value)" aria-label="Vai alla slide"></select>
-      <span id="counter" class="pill">1 / 14</span>
-      <button class="nav-touch" onclick="nextSlide()">Succ ▶</button>
-      <button onclick="toggleFullScreen()">⛶</button>
+      <button id="prev-btn" onclick="prevSlide()" title="Slide precedente (Freccia Sinistra)">◀ Prec</button>
+      <select id="slide-select" onchange="jumpToSlide(this.value)" aria-label="Seleziona slide"></select>
+      <span id="counter" class="badge">Slide 1 / 17</span>
+      <button id="next-btn" onclick="nextSlide()" title="Slide successiva (Freccia Destra / Spazio)">Succ ▶</button>
+      <button onclick="toggleFullScreen()" title="Schermo intero">⛶ Schermo Intero</button>
     </div>
   </header>
   <div id="progress-container"><div id="progress-bar"></div></div>
@@ -329,396 +171,856 @@
   <main>
     <!-- SLIDE 1 -->
     <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="1. Incontro 3: Rubriche KSM e Feedback">
-      <div class="kicker">Incontro 3 di 5 (4 ore) · VerifichIAmo con l'IA — Parte II (4h su 10/20)</div>
-      <h1>Rubriche KSM, Autovalutazione e Feedback</h1>
+      <div class="slide-header">
+        <div class="slide-kicker">Incontro 3 di 5 (4 ore) · VerifichIAmo con l'Intelligenza Artificiale (Parte II · 4h su 10/20)</div>
+        <h1>Rubriche KSM (40/40/20), Autovalutazione e Feedback</h1>
+        <p style="color:var(--accent); font-size:1.18rem; margin-top:0.3rem;">Ripartiamo dalla Verifica UDL e dalla Skill dell'Incontro 2 per chiudere il ciclo valutativo</p>
+      </div>
       <div class="grid-2">
-        <div class="card green">
-          <h2>🎯 Cosa costruiamo oggi</h2>
+        <div class="card highlight-green">
+          <h2>🎯 Cosa Costruiamo Oggi in Laboratorio</h2>
           <ul>
-            <li><strong>Rubrica KSM × Anderson & Krathwohl</strong> esportata in Google Fogli / Classroom (<em>Fase 3A</em>).</li>
-            <li><strong>Scheda di Autovalutazione</strong> in linguaggio studente (<em>Fase 3A</em>).</li>
-            <li><strong>Feedback Formativi (<em>Feed-Forward</em>)</strong> e Micro-Recupero (<em>Fase 3B</em>).</li>
+            <li><strong>Bonifica di una vecchia griglia</strong> e creazione della <strong>Rubrica KSM <code>40/40/20</code></strong> + <strong>Skill Valutazione</strong> (<em>Fase 3A</em>).</li>
+            <li><strong>Workflow reale su Google Classroom</strong> (Template Fogli ufficiale + Banca Commenti) e <strong>Autovalutazione Studente</strong>.</li>
+            <li><strong>Feedback <em>Feed-Forward</em> calibrati in Gemini Canvas</strong>, <strong>Doppio Registro (Studente / Famiglia)</strong> e <strong>1 Micro-Recupero</strong> stampabile (<em>Fase 3B</em>).</li>
           </ul>
         </div>
-        <div class="card amber">
+        <div class="card highlight-amber">
           <h2>⏱️ Scansione delle 4 Ore</h2>
-          <ul>
-            <li><strong><code>00:00 – 01:50</code></strong> · Blocco 1 (110' · Rubriche KSM)</li>
-            <li><strong><code>01:50 – 02:10</code></strong> · ☕ <strong>PAUSA (20')</strong></li>
-            <li><strong><code>02:10 – 04:00</code></strong> · Blocco 2 (110' · Feedback)</li>
-          </ul>
+          <table>
+            <tr><th>Orario</th><th>Attività</th></tr>
+            <tr><td><code>00:00 – 01:50</code></td><td>🟢 <strong>Blocco 1 (110')</strong> · Verbi osservabili, Bonifica griglia, Esempi a bottoni, Skill Valutazione, Classroom e <strong>Fase 3A (40')</strong></td></tr>
+            <tr><td><code>01:50 – 02:10</code></td><td>☕ <strong>PAUSA CENTRALE (20 min)</strong></td></tr>
+            <tr><td><code>02:10 – 04:00</code></td><td>🔵 <strong>Blocco 2 (110')</strong> · Feed-Forward, <strong>Gemini Canvas</strong>, Doppio Registro Famiglie, <strong>Fase 3B (45')</strong> e Deontologia</td></tr>
+          </table>
         </div>
       </div>
     </section>
 
     <!-- SLIDE 2 -->
-    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="2. Dal Voto a Valutare per Crescere">
-      <div class="kicker">Docimologia & Inclusione · D.Lgs. 62/2017</div>
-      <h1>Perché il Solo Voto Numerico Non Basta?</h1>
+    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="2. Dal Voto Solitario a Valutare per Crescere">
+      <div class="slide-header">
+        <div class="slide-kicker">Docimologia &amp; Valutazione Formativa · D.Lgs. 62/2017</div>
+        <h1>Perché il Solo Voto Numerico Non Basta?</h1>
+      </div>
       <div class="grid-2">
-        <div class="card red">
+        <div class="card highlight-red">
           <h2>❌ Voto Solitario (es. "5 ½" o "6")</h2>
           <ul>
-            <li>Non spiega <strong>dove</strong> si trova l'inciampo.</li>
-            <li>Rischio <strong>Effetto Alone</strong> (penalizzare calligrafia o disortografia nei DSA!).</li>
-            <li>Non indica <strong>cosa fare domani</strong> per crescere.</li>
+            <li>Non spiega <strong>dove</strong> si trova l'inciampo (concetto <code>K</code>, procedura <code>S</code> o metacognizione <code>M</code>?).</li>
+            <li>Espone a bias del valutatore: <strong>Effetto Alone</strong> (es. penalizzare calligrafia o refusi in disgrafia/disortografia) ed <strong>Effetto Pigmalione</strong>.</li>
+            <li>Fotografa il passato, ma non dice <strong>cosa fare domani</strong> per migliorare.</li>
           </ul>
         </div>
-        <div class="card green">
-          <h2>✅ Rubrica KSM + Feed-Forward</h2>
+        <div class="card highlight-green">
+          <h2>✅ Rubrica KSM + Autovalutazione + Feed-Forward</h2>
           <ul>
-            <li>Distingue <strong>Sapere (K)</strong>, <strong>Saper Fare (S)</strong> e <strong>Autonomia/Metacognizione (M)</strong>.</li>
-            <li>Rende trasparenti i criteri <strong>prima</strong> della prova.</li>
-            <li>Attiva l'<strong>autovalutazione</strong> del ragazzo.</li>
+            <li>Rende trasparenti i criteri <strong>prima</strong> della prova (<em>Assessment for Learning</em>).</li>
+            <li>Separa chiaramente il processo cognitivo dalle difficoltà strumentali.</li>
+            <li>Attiva l'<strong>autovalutazione</strong> del ragazzo (<em>Assessment as Learning</em>) e guida il recupero.</li>
           </ul>
         </div>
+      </div>
+      <div class="trainer-note">
+        🔄 <strong>Filo rosso del Kit:</strong> Verifica UDL (Giorno 2) → Rubrica KSM <code>40/40/20</code> → Autovalutazione Studente → Feedback <em>Feed-Forward</em> in Canvas → 1 Micro-Recupero mirato.
       </div>
     </section>
 
     <!-- SLIDE 3 -->
-    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="3. Errore delle Griglie Generiche IA">
-      <div class="kicker">Confronto Live su Google Gemini</div>
-      <h1>Cosa Sbaglia l'IA con un Prompt Generico?</h1>
+    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="3. Avverbi Vaghi vs Verbi Osservabili & Pesi 40/40/20">
+      <div class="slide-header">
+        <div class="slide-kicker">Confronto Live su Gemini · Stessi Valori KSM dell'Incontro 2</div>
+        <h1>L'Errore Tipico delle Griglie IA: Avverbi Vaghi vs Verbi Osservabili</h1>
+      </div>
       <div class="grid-2">
-        <div class="card red">
+        <div class="card highlight-red">
           <h2>❌ Griglia Generica dell'IA</h2>
-          <p>Differenzia i livelli solo con <strong>avverbi vaghi</strong>:</p>
-          <p style="margin-top:0.6rem; font-style:italic;">"Conosce gli argomenti in modo <strong>scarso / sufficiente / buono / ottimo</strong>."</p>
-          <p style="margin-top:0.6rem;">👉 <strong>Inutile!</strong> Lo studente non capisce cosa deve fare per passare da 6 a 8.</p>
+          <p>Differenzia i 4 livelli cambiando solo aggettivi o avverbi vaghi:</p>
+          <p style="margin-top:0.5rem; font-style:italic; color:#fca5a5;">"Conosce l'argomento in modo <strong>scarso / sufficiente / buono / ottimo</strong>."</p>
+          <p style="margin-top:0.5rem;">👉 <strong>Inutile!</strong> Lo studente non capisce cosa fare per passare da 6 a 8.</p>
         </div>
-        <div class="card green">
-          <h2>✅ Rubrica KSM × Anderson & Krathwohl</h2>
+        <div class="card highlight-green">
+          <h2>✅ Descrittori KSM con Verbi Osservabili</h2>
           <ul>
-            <li>Ogni descrittore inizia con un <strong>verbo d'azione osservabile</strong> (<em>Individua, Spiega, Confronta, Argomenta</em>).</li>
-            <li>I 4 livelli salgono lungo la scala <strong>LOTS → HOTS</strong>.</li>
-            <li>Tutela l'uso degli <strong>strumenti compensativi</strong>.</li>
+            <li>Ogni livello inizia con un <strong>verbo osservabile</strong> lungo <code>LOTS → HOTS</code> (<em>Individua → Spiega → Confronta → Argomenta</em>).</li>
+            <li>Mantiene i codici <code>[A-D][1-6]</code> già impostati nella verifica del Giorno 2.</li>
           </ul>
         </div>
       </div>
-    </section>
-
-    <!-- SLIDE 4 (ANIMAZIONE BARRA KSM) -->
-    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="4. Visualizzazione Animata: I 3 Assi KSM">
-      <div class="kicker">Ponderazione Standard della Rubrica · Bilanciamento Olistico</div>
-      <h1>I 3 Pilastri del Criterio KSM nella Griglia</h1>
-      <div class="ksm-bar-wrap" role="img" aria-label="Barra di bilanciamento KSM: K 35%, S 40%, M 25%">
-        <div class="ksm-seg" style="width:35%; background:#0284c7;">📘 K · Knowledge (35%)</div>
-        <div class="ksm-seg" style="width:40%; background:#15803d;">⚙️ S · Skills (40%)</div>
-        <div class="ksm-seg" style="width:25%; background:#6d28d9;">🧠 M · Mindset (25%)</div>
+      <div class="card highlight-blue" style="margin-top:0.85rem; padding:0.9rem 1.2rem;">
+        <h2 style="font-size:1.1rem; margin-bottom:0.35rem;">⚖️ Standard KSM Unificato (Valori Incontro 2 → Incontro 3)</h2>
+        <div class="ksm-bar-wrap" role="img" aria-label="Pesi standard unificati: K 40%, S 40%, M 20%">
+          <div class="ksm-seg" style="width:40%; background:#4ade80;">K · Knowledge (40%)</div>
+          <div class="ksm-seg" style="width:40%; background:#38bdf8;">S · Skills (40%)</div>
+          <div class="ksm-seg" style="width:20%; background:#c084fc;">M · Mindset (20%)</div>
+        </div>
+        <p style="font-size:0.96rem; color:var(--muted);"><strong>Standard unico del corso:</strong> <code>40% K / 40% S / 20% M</code> — esattamente coerente con i 6 quesiti della Verifica UDL progettata nell'Incontro 2.</p>
       </div>
-      <table>
-        <thead>
-          <tr><th>Asse KSM</th><th>Codici A&K</th><th>Cosa Valuta nella Verifica</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><strong>📘 K — Knowledge (35%)</strong></td><td><code>[A1, B2 → B4]</code></td><td>Comprensione di concetti e relazioni (anche con mappe/glossari).</td></tr>
-          <tr><td><strong>⚙️ S — Skills (40%)</strong></td><td><code>[C3 → C5]</code></td><td>Applicazione di procedure, calcoli, tabelle o struttura del testo.</td></tr>
-          <tr><td><strong>🧠 M — Mindset & Metacogn. (25%)</strong></td><td><code>[D2 → D6]</code></td><td><strong>"Caccia all'errore"</strong>, autonomia e autovalutazione consapevole.</td></tr>
-        </tbody>
-      </table>
     </section>
 
-    <!-- SLIDE 5 (SCALA ANIMATA 4 LIVELLI) -->
-    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="5. Animazione: Scala dei 4 Livelli (LOTS -> HOTS)">
-      <div class="kicker">Progressione Qualitativa dei Descrittori</div>
-      <h1>Come Salgono i 4 Livelli nella Rubrica KSM</h1>
+    <!-- SLIDE 4 -->
+    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="4. Scala 4 Livelli (LOTS->HOTS) & Clausola d'Equità">
+      <div class="slide-header">
+        <div class="slide-kicker">Progressione Qualitativa dei Descrittori · Unica Regola d'Equità</div>
+        <h1>Come Salgono i 4 Livelli nella Rubrica KSM</h1>
+      </div>
       <div class="stairs">
-        <div class="step-box step-1">
-          <div style="font-size:1.1rem; opacity:0.9;">LIVELLO 1 · Voto 4–5</div>
-          <div style="font-size:1.45rem; margin:0.3rem 0;">Iniziale (D)</div>
-          <div style="font-size:1.15rem; font-weight:400;"><strong>LOTS parziale</strong> <code>[A1, C1, D1]</code>: individua dati isolati solo se guidato passo-passo.</div>
+        <div class="step-box l1">
+          <div class="step-lvl">Livello 1 · Voto 4–5 (D)</div>
+          <div class="step-title">Iniziale</div>
+          <div class="step-desc"><strong>LOTS parziale</strong> <code>[A1, C1, D1]</code>: individua dati isolati o esegue passaggi solo se guidato passo-passo.</div>
         </div>
-        <div class="step-box step-2">
-          <div style="font-size:1.1rem; opacity:0.9;">LIVELLO 2 · Voto 6</div>
-          <div style="font-size:1.45rem; margin:0.3rem 0;">Base (C)</div>
-          <div style="font-size:1.15rem; font-weight:400;"><strong>LOTS consolidato</strong> <code>[B2, C3, D2]</code>: comprende i nuclei ed esegue procedure note (anche con supporti).</div>
+        <div class="step-box l2">
+          <div class="step-lvl">Livello 2 · Voto 6 (C)</div>
+          <div class="step-title">Base</div>
+          <div class="step-desc"><strong>LOTS consolidato</strong> <code>[B2, C3, D2]</code>: comprende i nuclei ed esegue procedure note (anche con supporti).</div>
         </div>
-        <div class="step-box step-3">
-          <div style="font-size:1.1rem; opacity:0.9;">LIVELLO 3 · Voto 7–8</div>
-          <div style="font-size:1.45rem; margin:0.3rem 0;">Intermedio (B)</div>
-          <div style="font-size:1.15rem; font-weight:400;"><strong>Ponte LOTS → HOTS</strong> <code>[B4, C4, D4]</code>: analizza, confronta e corregge l'errore in autonomia.</div>
+        <div class="step-box l3">
+          <div class="step-lvl">Livello 3 · Voto 7–8 (B)</div>
+          <div class="step-title">Intermedio</div>
+          <div class="step-desc"><strong>Ponte LOTS → HOTS</strong> <code>[B4, C4, D4]</code>: analizza, confronta e corregge l'errore in autonomia.</div>
         </div>
-        <div class="step-box step-4">
-          <div style="font-size:1.1rem; opacity:0.9;">LIVELLO 4 · Voto 9–10</div>
-          <div style="font-size:1.45rem; margin:0.3rem 0;">Avanzato (A)</div>
-          <div style="font-size:1.15rem; font-weight:400;"><strong>HOTS + Mastery</strong> <code>[B6, C6, D6]</code>: argomenta criticamente e rielabora in modo originale.</div>
+        <div class="step-box l4">
+          <div class="step-lvl">Livello 4 · Voto 9–10 (A)</div>
+          <div class="step-title">Avanzato</div>
+          <div class="step-desc"><strong>HOTS + Mastery</strong> <code>[B6, C6, D6]</code>: argomenta criticamente, propone strategie e rielabora in modo personale.</div>
         </div>
       </div>
-      <div class="callout green">⚖️ <strong>Equità PDP/PEI:</strong> usare gli strumenti compensativi (mappe, formulario, spartito facilitato) permette di raggiungere anche il <strong>Livello 4 Avanzato</strong>!</div>
-    </section>
-
-    <!-- SLIDE 6 (SCREENSHOT / MOCKUP INTERFACCIA GEMINI -> FOGLI -> CLASSROOM) -->
-    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="6. Schermata: Da Gemini a Google Classroom">
-      <div class="kicker">Visualizzazione Interfaccia · Zero Copia-Incolla Manuale</div>
-      <h1>Dal Pulsante di Gemini alle Griglie di Classroom</h1>
-      <div class="grid-2">
-        <div class="ui-mockup">
-          <div class="ui-top">
-            <span class="dot" style="background:#ef4444;"></span>
-            <span class="dot" style="background:#f59e0b;"></span>
-            <span class="dot" style="background:#22c55e;"></span>
-            <span>Schermata 1 · Google Gemini (sotto la Tabella Rubrica)</span>
-          </div>
-          <div style="padding:1.2rem;">
-            <div style="background:var(--blue-bg); padding:0.75rem; border-radius:0.5rem; font-size:1.15rem; margin-bottom:1rem;">
-              <strong>Tabella Rubrica KSM generata</strong> (3 righe × 6 colonne)
-            </div>
-            <p style="margin-bottom:0.8rem;">In basso a destra sotto la tabella clicca su:</p>
-            <div class="pulse-btn">📊 Esporta in Fogli</div>
-          </div>
-        </div>
-
-        <div class="ui-mockup">
-          <div class="ui-top">
-            <span class="dot" style="background:#ef4444;"></span>
-            <span class="dot" style="background:#f59e0b;"></span>
-            <span class="dot" style="background:#22c55e;"></span>
-            <span>Schermata 2 · Google Classroom (Compito)</span>
-          </div>
-          <div style="padding:1.2rem;">
-            <p style="margin-bottom:0.8rem;">Nella colonna destra del Compito in Classroom clicca su:</p>
-            <div class="pulse-btn" style="background:#0284c7;">➕ Griglia (Rubric) ▾</div>
-            <ul style="margin-top:0.9rem; font-size:1.25rem;">
-              <li><strong>Importa da Fogli</strong> (oppure <em>Crea griglia</em>)</li>
-              <li>Lo studente vede i livelli <strong>prima e dopo</strong> la consegna!</li>
-            </ul>
-          </div>
-        </div>
+      <div class="trainer-note" style="border-color:var(--green); color:#bbf7d0;">
+        ⚖️ <strong>Clausola d'Equità PDP/PEI (da scrivere nei descrittori):</strong> valutare il <em>processo cognitivo</em> e non l'ostacolo strumentale (tratto grafico in disgrafia, refusi ortografici in disortografia). L'uso legittimo di mappe, formulari, spartiti facilitati o videoscrittura consente il pieno raggiungimento anche del <strong>Livello 4 Avanzato (9–10)</strong>.
       </div>
     </section>
 
-    <!-- SLIDE 7 -->
-    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="7. I 6 Esempi Pronti (Incontro 3)">
-      <div class="kicker">Ricettario dei 30 Esempi · Clicca per Aprire il Prompt</div>
-      <h1>6 Modelli Pronti per il Laboratorio dell'Incontro 3</h1>
+    <!-- SLIDE 5 (PROPOSTA B: BONIFICA VECCHIA GRIGLIA REALE) -->
+    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="5. Bonifica di una Vecchia Griglia Reale (Multimodale)">
+      <div class="slide-header">
+        <div class="slide-kicker">Parallelo alla "Radiografia" del Giorno 2 · Gemini Multimodale + Thinking</div>
+        <h1>"Bonifica" di una Vecchia Griglia di Dipartimento in 3 Mosse</h1>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card step-green">
+          <div class="step-card-top"><span class="step-num">Mossa 1</span><span class="step-time">Carica</span></div>
+          <h2>Allega la Vecchia Griglia</h2>
+          <p>Usa <code>+</code> in Gemini per caricare da Drive (PDF/Docs) o da <strong>foto</strong> una griglia di valutazione che usi già a scuola.</p>
+        </div>
+        <div class="step-card step-blue">
+          <div class="step-card-top"><span class="step-num">Mossa 2</span><span class="step-time">Diagnosi</span></div>
+          <h2>Individua le Criticità</h2>
+          <p>Gemini evidenzia <strong>avverbi vaghi</strong> (<em>poco/abbastanza/molto</em>), squilibri sulla sola memoria e <strong>penalizzazioni strumentali</strong> per DSA/BES.</p>
+        </div>
+        <div class="step-card step-purple">
+          <div class="step-card-top"><span class="step-num">Mossa 3</span><span class="step-time">Riscrittura</span></div>
+          <h2>Trasforma in KSM 40/40/20</h2>
+          <p>Ottieni subito la versione "bonificata" su 4 livelli <code>LOTS → HOTS</code> con verbi osservabili, clausola PDP/PEI ed <strong>Esporta in Fogli</strong>.</p>
+        </div>
+      </div>
+      <details class="prompt-accordion">
+        <summary>
+          <span>📋 Prompt di "Bonifica" di una Vecchia Griglia Reale (Clicca per copiare)</span>
+          <span class="accordion-hint"></span>
+        </summary>
+        <div class="prompt-box"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt Bonifica Griglia</button>Analizza questa griglia di valutazione che uso nella Scuola Secondaria di I grado (classe [1ª / 2ª / 3ª], materia [MATERIA]).
+1. DIAGNOSI RAPIDA: segnalami in 3 punti elenco (a) tutti gli avverbi o aggettivi vaghi presenti ("scarso, sufficiente, buono, ottimo, poco, abbastanza, molto"); (b) se valuta quasi solo memoria (LOTS 1) trascurando ragionamento e metacognizione; (c) eventuali formulazioni che penalizzano ingiustamente studenti con DSA/BES/NAI (es. calligrafia, ortografia, velocità).
+2. RISCRITTURA BONIFICATA: trasforma questa stessa griglia in una Rubrica KSM × Anderson & Krathwohl bilanciata esattamente su 40% K (Knowledge [A1, B2->B4]) / 40% S (Skills [C3->C5]) / 20% M (Mindset & Metacognition [D2->D6]), su 4 livelli (Iniziale 4-5, Base 6, Intermedio 7-8, Avanzato 9-10) usando ESCLUSIVAMENTE verbi d'azione osservabili in progressione LOTS -> HOTS e inserendo la clausola di equità per strumenti compensativi PDP/PEI fino al Livello 4.
+Restituisci la nuova griglia come tabella pronta per "Esporta in Fogli".</div>
+      </details>
+    </section>
+
+    <!-- SLIDE 6 (PROPOSTA C: ESEMPI DISCIPLINARI CON BOTTONI CHIARI, SENZA MENÙ A TENDINA) -->
+    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="6. Esempi Disciplinari di Rubriche KSM & Feedback">
+      <div class="slide-header" style="margin-bottom:0.55rem; padding-bottom:0.45rem;">
+        <div class="slide-kicker">Dalla Teoria alla Tua Materia · Descrittore Prima→Dopo + Feedback Reale</div>
+        <h1>Esempi Specifici per Materia: Rubriche KSM &amp; Feed-Forward</h1>
+      </div>
+
+      <div class="subject-btn-bar">
+        <div class="subject-btn-bar-label">👆 Clicca su uno dei 6 pulsanti qui sotto per cambiare disciplina:</div>
+        <div class="subject-btn-grid" role="group" aria-label="Seleziona disciplina per gli esempi di rubrica e feedback">
+          <button type="button" class="subject-pill is-active" data-subject="narrativa" aria-pressed="true" onclick="selectSubjectExample('narrativa')">📖 Narrativa &amp; Scrittura</button>
+          <button type="button" class="subject-pill" data-subject="grammatica" aria-pressed="false" onclick="selectSubjectExample('grammatica')">🧩 Grammatica</button>
+          <button type="button" class="subject-pill" data-subject="geografia" aria-pressed="false" onclick="selectSubjectExample('geografia')">🌍 Geografia</button>
+          <button type="button" class="subject-pill" data-subject="inglese" aria-pressed="false" onclick="selectSubjectExample('inglese')">🇬🇧 Inglese</button>
+          <button type="button" class="subject-pill" data-subject="matematica" aria-pressed="false" onclick="selectSubjectExample('matematica')">📐 Matematica</button>
+          <button type="button" class="subject-pill" data-subject="pratiche" aria-pressed="false" onclick="selectSubjectExample('pratiche')">⚙️🎵 Prove Pratiche (Tec/Mus/Ed.Fis)</button>
+        </div>
+      </div>
+
+      <!-- Pannello 1: Narrativa & Scrittura -->
+      <div class="subject-panel is-active" data-subject="narrativa">
+        <div class="subject-panel-head">
+          <div class="subject-panel-title">📖 Narrativa &amp; Scrittura <span>· Testo Argomentativo / Comprensione · Pesi 40% K / 40% S / 20% M</span></div>
+          <button type="button" class="ex-btn" style="margin-top:0;" onclick="openStepModal('modal-ex-05', this)">📋 Apri &amp; Copia Prompt #05</button>
+        </div>
+        <table>
+          <thead><tr><th style="width:24%;">Elemento</th><th>❌ Prima (Vago / Iniquo)</th><th>✅ Dopo (Osservabile · KSM &amp; Equo)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Descrittore Asse S (Liv. 3 · Voto 7–8)</strong></td><td><em>"Scrive in modo abbastanza corretto e ordinato, con pochi errori."</em></td><td><strong>[C4]</strong> Organizza il testo in tesi, 2 argomenti e conclusione usando connettivi appropriati <em>(per PDP/disortografia: si valuta la tenuta logica, non il refuso ortografico)</em>.</td></tr>
+            <tr><td><strong>Feedback <code>🌟-🔍-🚀</code></strong></td><td><em>"Tema sufficiente ma confuso nella parte centrale. Più attenzione!"</em></td><td><strong>🌟</strong> Tesi chiara fin dall'introduzione. <strong>🔍</strong> Nel paragrafo 2 mancano i connettivi di collegamento. <strong>🚀</strong> Inserisci 2 parole-ponte dal box (<em>"Inoltre", "Tuttavia"</em>) e rileggi ad alta voce.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Pannello 2: Grammatica -->
+      <div class="subject-panel" data-subject="grammatica">
+        <div class="subject-panel-head">
+          <div class="subject-panel-title">🧩 Grammatica Italiana <span>· Analisi Logica &amp; Detective Grammaticale · Pesi 40% K / 40% S / 20% M</span></div>
+          <button type="button" class="ex-btn" style="margin-top:0;" onclick="openStepModal('modal-ex-05', this)">📋 Apri Prompt Italiano #05</button>
+        </div>
+        <table>
+          <thead><tr><th style="width:24%;">Elemento</th><th>❌ Prima (Vago / Iniquo)</th><th>✅ Dopo (Osservabile · KSM &amp; Equo)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Descrittore Asse M (Liv. 3 · Voto 7–8)</strong></td><td><em>"Sa trovare gli errori in modo discreto."</em></td><td><strong>[C5, D4]</strong> Individua l'errore di analisi del soggetto nel <em>Detective Grammaticale</em> (es. <em>"A Luca piace il latte"</em>) e ne spiega il motivo partendo dal verbo (anche con <em>Box Bussola</em>).</td></tr>
+            <tr><td><strong>Feedback <code>🌟-🔍-🚀</code></strong></td><td><em>"Hai sbagliato di nuovo il soggetto, ripassa la regola."</em></td><td><strong>🌟</strong> Hai riconosciuto correttamente tutti i predicati verbali. <strong>🔍</strong> Con il verbo <em>piacere</em> hai scelto la prima parola come soggetto. <strong>🚀</strong> Chiediti <em>"Che cosa piace?"</em> su queste 3 frasi guidate.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Pannello 3: Geografia -->
+      <div class="subject-panel" data-subject="geografia">
+        <div class="subject-panel-head">
+          <div class="subject-panel-title">🌍 Geografia <span>· Carte Tematiche, Climi &amp; Economia · Pesi 40% K / 40% S / 20% M</span></div>
+          <button type="button" class="ex-btn" style="margin-top:0;" onclick="openStepModal('modal-ex-30', this)">📋 Apri Prompt Scenario #30</button>
+        </div>
+        <table>
+          <thead><tr><th style="width:24%;">Elemento</th><th>❌ Prima (Vago / Iniquo)</th><th>✅ Dopo (Osservabile · KSM &amp; Equo)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Descrittore Asse K (Liv. 2 · Voto 6)</strong></td><td><em>"Conosce in modo sufficiente le regioni europee."</em></td><td><strong>[A1, B2]</strong> Individua sulla carta le fasce climatiche principali e spiega almeno 1 legame tra latitudine/correnti e clima (anche usando la <em>Guida in 3 mosse</em>).</td></tr>
+            <tr><td><strong>Feedback <code>🌟-🔍-🚀</code></strong></td><td><em>"Non ricordi il clima della Norvegia, studia di più."</em></td><td><strong>🌟</strong> Hai letto correttamente la legenda delle temperature. <strong>🔍</strong> Hai considerato solo la latitudine dimenticando la Corrente del Golfo. <strong>🚀</strong> Segui la freccia rossa sulla carta e completa 2 frasi causa→effetto.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Pannello 4: Inglese -->
+      <div class="subject-panel" data-subject="inglese">
+        <div class="subject-panel-head">
+          <div class="subject-panel-title">🇬🇧 Inglese (e 2ª Lingua) <span>· Past Simple &amp; Dialogo Guidato · Pesi 40% K / 40% S / 20% M</span></div>
+          <button type="button" class="ex-btn" style="margin-top:0;" onclick="openStepModal('modal-ex-20', this)">📋 Apri &amp; Copia Prompt #20</button>
+        </div>
+        <table>
+          <thead><tr><th style="width:24%;">Elemento</th><th>❌ Prima (Vago / Iniquo)</th><th>✅ Dopo (Osservabile · KSM &amp; Equo)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Descrittore Asse S (Liv. 3 · Voto 7–8)</strong></td><td><em>"Usa i verbi al passato in modo buono senza errori di scrittura."</em></td><td><strong>[C3–C4]</strong> Costruisce frasi affermative e negative al <em>Past Simple</em> (<code>didn't + forma base</code>) in contesto comunicativo <em>(per DSA: si valuta la struttura, mai il refuso di spelling)</em>.</td></tr>
+            <tr><td><strong>Feedback <code>🌟-🔍-🚀</code></strong></td><td><em>"Errore grave: non si scrive didn't went!"</em></td><td><strong>🌟</strong> Hai scelto subito l'ausiliare <code>didn't</code> per la frase negativa. <strong>🔍</strong> Dopo <code>didn't</code> il verbo torna alla forma base (non al passato). <strong>🚀</strong> Correggi queste 3 frasi da <em>Grammar Detective</em> usando la Word Bank.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Pannello 5: Matematica -->
+      <div class="subject-panel" data-subject="matematica">
+        <div class="subject-panel-head">
+          <div class="subject-panel-title">📐 Matematica <span>· Teorema di Pitagora &amp; Problemi · Pesi 40% K / 40% S / 20% M</span></div>
+          <button type="button" class="ex-btn" style="margin-top:0;" onclick="openStepModal('modal-ex-23', this)">📋 Apri Prompt STEM #23</button>
+        </div>
+        <table>
+          <thead><tr><th style="width:24%;">Elemento</th><th>❌ Prima (Vago / Iniquo)</th><th>✅ Dopo (Osservabile · KSM &amp; Equo)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Descrittore Asse S (Liv. 2 · Voto 6)</strong></td><td><em>"Applica le formule in modo sufficiente."</em></td><td><strong>[C3]</strong> Imposta correttamente i dati e calcola ipotenusa o cateto in problemi familiari seguendo lo schema <code>Dati → Passo 1 → Passo 2</code> (anche con <em>Box Formulario</em> e calcolatrice).</td></tr>
+            <tr><td><strong>Feedback <code>🌟-🔍-🚀</code></strong></td><td><em>"Risultato sbagliato, hai fatto confusione con le formule."</em></td><td><strong>🌟</strong> Hai identificato bene cateti e ipotenusa sul disegno ruotato. <strong>🔍</strong> Per trovare il cateto hai sommato i quadrati invece di sottrarli. <strong>🚀</strong> Riprova 1 problema sulla terna <code>3-4-5</code> verificando che il cateto sia minore dell'ipotenusa.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Pannello 6: Prove Pratiche -->
+      <div class="subject-panel" data-subject="pratiche">
+        <div class="subject-panel-head">
+          <div class="subject-panel-title">⚙️🎵 Prove Pratiche <span>· Tecnologia, Musica, Ed. Fisica · Standard 40/40/20 (adattabile se pratico)</span></div>
+          <button type="button" class="ex-btn" style="margin-top:0;" onclick="openStepModal('modal-ex-26', this)">📋 Apri Prompt Musica #26</button>
+        </div>
+        <table>
+          <thead><tr><th style="width:24%;">Elemento</th><th>❌ Prima (Vago / Iniquo)</th><th>✅ Dopo (Osservabile · KSM &amp; Equo)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Descrittore Asse S (Liv. 4 · Voto 9–10)</strong></td><td><em>"Disegna con tratto impeccabile / Suona a memoria senza spartito."</em></td><td><strong>[C5]</strong> Realizza proiezioni geometricamente corrette (anche con software CAD/strumenti compensativi per disgrafia) o esegue il brano a tempo (anche con spartito a note colorate).</td></tr>
+            <tr><td><strong>Feedback <code>🌟-🔍-🚀</code></strong></td><td><em>"Tavola sporca / Ti sei fermato durante il brano."</em></td><td><strong>🌟</strong> Le viste su PO e PV corrispondono con precisione. <strong>🔍</strong> Manca una linea di proiezione verso il PL. <strong>🚀</strong> Usa la checklist in 4 punti prima della consegna e ripassa solo le 2 linee mancanti.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SLIDE 7 (PROPOSTA A: MODIFICARE SKILL ESISTENTE O CREARE SKILL GEMELLA PER VALUTAZIONE) -->
+    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="7. Evolvere la Skill: Modificarla o Creare la Gemella">
+      <div class="slide-header">
+        <div class="slide-kicker">Continuità Diretta con l'Incontro 2 · Due Strategie Operative su Google Gemini</div>
+        <h1>La Tua Skill per la Valutazione: Modificarla o Creare la Gemella?</h1>
+      </div>
       <div class="grid-2">
-        <div class="card blue">
-          <ul>
-            <li>📘 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-05" target="_blank">#05 Italiano (3ª) ↗</a> · Rubrica KSM Testo Argomentativo</li>
-            <li>🇫🇷 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-20" target="_blank">#20 2ª Lingua (1ª) ↗</a> · Supporto e Feedback DSA</li>
-            <li>⚙️ <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-23" target="_blank">#23 Tecnologia (1ª–2ª) ↗</a> · Rubrica Disegno (Disgrafia)</li>
+        <div class="card highlight-blue">
+          <h2>✏️ Opzione 1 — Modificare la Skill del Giorno 2</h2>
+          <p style="margin-bottom:0.45rem;">Ideale se vuoi <strong>un solo assistente</strong> che fa sia verifiche sia rubriche/feedback:</p>
+          <ol>
+            <li>Menu a sinistra → <strong>Skill</strong> → clicca i <code>⋮</code> sulla tua Skill del Giorno 2 → <strong>Modifica</strong>.</li>
+            <li>In fondo al campo <strong>Istruzioni</strong> aggiungi il blocco <em>"Quando ti chiedo una Rubrica o un Feedback..."</em>.</li>
+            <li>In <strong>Conoscenze (+)</strong> allega da Drive la <strong>griglia KSM d'istituto</strong> → <strong>Salva</strong>.</li>
+          </ol>
+        </div>
+        <div class="card highlight-green">
+          <h2>👯 Opzione 2 — Creare una Skill Gemella Dedicata</h2>
+          <p style="margin-bottom:0.45rem;">Ideale per tenere pulita la chat di correzione (es. <code>Valutatore KSM — [Materia]</code>):</p>
+          <ol>
+            <li>Menu a sinistra → <strong>Skill → + Nuova Skill</strong>.</li>
+            <li>Incolla nelle <strong>Istruzioni</strong> il blocco qui sotto (pesi <code>40/40/20</code>, zero avverbi vaghi, equità PDP/PEI, formula <code>🌟-🔍-🚀</code>).</li>
+            <li>Allega in <strong>Conoscenze</strong> lo Standard KSM → <strong>Salva</strong>!</li>
+          </ol>
+        </div>
+      </div>
+      <details class="prompt-accordion" style="margin-top:0.7rem;">
+        <summary>
+          <span>📋 Istruzioni Permanenti da Aggiungere alla Skill (o Incollare nella Skill Gemella)</span>
+          <span class="accordion-hint"></span>
+        </summary>
+        <div class="prompt-box"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Istruzioni Skill Valutazione</button>MODALITÀ RUBRICA KSM & FEEDBACK FORMATIVO (Scuola Secondaria di I grado):
+1. Quando ti chiedo una RUBRICA DI VALUTAZIONE (o di bonificare una griglia allegata), usa sempre la Matrice Anderson & Krathwohl [A-D][1-6] e il Criterio KSM con pesi fissi 40% K (Knowledge) / 40% S (Skills) / 20% M (Mindset & Metacognition) su 4 livelli (Iniziale 4-5, Base 6, Intermedio 7-8, Avanzato 9-10).
+2. DIVIETO ASSOLUTO di avverbi vaghi ("scarso, sufficiente, buono, ottimo, poco, abbastanza, molto"): inizia ogni descrittore con un verbo osservabile in progressione LOTS -> HOTS e inserisci la clausola di equità per strumenti compensativi PDP/PEI fino al Livello 4.
+3. Restituisci sempre la rubrica in tabella pronta per "Esporta in Fogli" seguita dalla Mini-Scheda di Autovalutazione in 4 domande in prima persona (11-14 anni).
+4. Quando ti sottopongo un errore anonimo di verifica, genera un Feedback Formativo in max 3 righe con struttura: 🌟 Punto di forza (Glow) | 🔍 Punto d'attenzione (Grow) | 🚀 Prossimo passo (Feed-Forward), valutando sempre la strategia e mai la persona.</div>
+      </details>
+    </section>
+
+    <!-- SLIDE 8 (PROPOSTA D: WORKFLOW REALE CLASSROOM TEMPLATE + BANCA COMMENTI + AUTOVALUTAZIONE) -->
+    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="8. Classroom Reale (Template & Banca Commenti) + Autovalutazione">
+      <div class="slide-header">
+        <div class="slide-kicker">Workflow Reale su Google Workspace · Zero Intoppi in Classe</div>
+        <h1>Google Classroom (Template &amp; Banca Commenti) + Autovalutazione</h1>
+      </div>
+      <div class="grid-3">
+        <div class="card highlight-blue">
+          <h2>📊 1. Griglia Classroom (Template Ufficiale)</h2>
+          <p>In Gemini clicca <span class="pulse-pill">Esporta in Fogli</span> per archivio e stampa.</p>
+          <p style="margin-top:0.45rem;">⚠️ <strong>Nota reale:</strong> in Classroom (<code>+ Griglia → Importa da Fogli</code>) funziona <strong>solo il Template Fogli ufficiale</strong> di Classroom → incolla lì i 3 criteri K, S, M validati!</p>
+        </div>
+        <div class="card highlight-green">
+          <h2>💬 2. Banca Commenti (<em>Comment Bank</em>)</h2>
+          <p>Apri un compito consegnato in Classroom → barra destra → icona <strong>Banca commenti</strong> → <strong>+ Aggiungi alla banca</strong>.</p>
+          <p style="margin-top:0.45rem;">Incolla i feedback <code>🌟-🔍-🚀</code> di Gemini: correggendo, ti basterà digitare <code>#</code> per applicarli in <strong>1 clic</strong>!</p>
+        </div>
+        <div class="card highlight-purple">
+          <h2>🗣️ 3. Autovalutazione Studente (3 min)</h2>
+          <p>Allega in fondo alla verifica le <strong>4 domande in prima persona</strong> (11–14 anni):</p>
+          <ul style="margin-top:0.35rem; font-size:0.9rem;">
+            <li><em>Cosa ho capito bene?</em> (<code>K</code>)</li>
+            <li><em>Dove mi sono bloccato?</em> (<code>S</code>)</li>
+            <li><em>Come ho usato gli aiuti?</em> (<code>M</code>)</li>
+            <li><em>Il mio prossimo passo?</em> (<code>M</code>)</li>
           </ul>
         </div>
-        <div class="card green">
+      </div>
+    </section>
+
+    <!-- SLIDE 9 (6 MODELLI PRONTI NEL RICETTARIO) -->
+    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="9. 6 Modelli Pronti nel Ricettario (Incontro 3)">
+      <div class="slide-header">
+        <div class="slide-kicker">Ricettario dei 30 Esempi · Clicca per Aprire e Copiare il Prompt</div>
+        <h1>6 Modelli Pronti per il Laboratorio dell'Incontro 3</h1>
+      </div>
+      <div class="grid-2">
+        <div class="card highlight-blue">
+          <h2>📘 Area Linguistica &amp; Tecnica</h2>
           <ul>
-            <li>🎵 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-26" target="_blank">#26 Musica (1ª–2ª) ↗</a> · Rubrica KSM Spartito Facilitato</li>
-            <li>🏃 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-28" target="_blank">#28 Ed. Fisica (2ª) ↗</a> · Autovalutazione Motoria (Asse M)</li>
-            <li>🤝 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-30" target="_blank">#30 IRC / Ed. Civica ↗</a> · Scenario Etico + Rubrica KSM</li>
+            <li>
+              <strong>#05 Italiano (3ª media)</strong> · Rubrica KSM Testo Argomentativo (tutela disortografia) + checklist.<br/>
+              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-05', this)">📋 Apri &amp; Copia Prompt #05</button>
+            </li>
+            <li>
+              <strong>#20 2ª Lingua Fr/Sp (1ª–2ª)</strong> · Dialogo guidato, Mini-Rubrica KSM e Feedback DSA.<br/>
+              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-20', this)">📋 Apri &amp; Copia Prompt #20</button>
+            </li>
+            <li>
+              <strong>#23 Tecnologia (1ª–2ª)</strong> · Rubrica KSM Disegno Tecnico (equa per disgrafia).<br/>
+              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-23', this)">📋 Apri &amp; Copia Prompt #23</button>
+            </li>
+          </ul>
+        </div>
+        <div class="card highlight-green">
+          <h2>🎵 Area Pratica, Motoria &amp; Civica</h2>
+          <ul>
+            <li>
+              <strong>#26 Musica (1ª–2ª)</strong> · Rubrica KSM Esecuzione con spartito facilitato.<br/>
+              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-26', this)">📋 Apri &amp; Copia Prompt #26</button>
+            </li>
+            <li>
+              <strong>#28 Ed. Fisica (2ª)</strong> · Quesiti situazionali + Autovalutazione Motoria (Asse M).<br/>
+              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-28', this)">📋 Apri &amp; Copia Prompt #28</button>
+            </li>
+            <li>
+              <strong>#30 IRC / Ed. Civica (2ª–3ª)</strong> · Micro-Scenario Cittadinanza Digitale + Rubrica KSM.<br/>
+              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-30', this)">📋 Apri &amp; Copia Prompt #30</button>
+            </li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- SLIDE 8 -->
-    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="8. Lavoro 3 - Fase 3A (Rubrica KSM)">
-      <div class="kicker">🛠️ LAVORO PRATICO 3 · FASE 3A (40 Minuti · Prima della Pausa)</div>
-      <h1>Genera la Rubrica KSM e l'Autovalutazione</h1>
-      <div class="card blue">
-        <ol>
-          <li>Apri la chat Gemini della tua verifica dell'Incontro 2 (modalità <strong>Thinking</strong>).</li>
-          <li>Copia e incolla il <strong>Prompt Template 3A</strong> col pulsante qui sotto.</li>
-          <li>Clicca su <strong>"Esporta in Fogli"</strong> sotto la Rubrica e salva la Scheda di Autovalutazione in <code>03_Incontro3_Rubrica_KSM_e_Feedback</code>.</li>
-        </ol>
-        <button class="big-copy-btn" onclick="copyHiddenPrompt('p3a', this)">📋 Copia Prompt Template 3A (Rubrica KSM + Autovalutazione)</button>
-        <pre id="p3a" class="hidden-prompt">[R - RUOLO] Agisci come esperto di valutazione formativa e docimologia nella Scuola Secondaria di Primo Grado.
+    <!-- SLIDE 10 (FASE 3A) -->
+    <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="10. LAVORO 3 · Fase 3A: Rubrica KSM 40/40/20 e Autovalutazione (40')">
+      <div class="slide-header">
+        <div class="slide-kicker">🛠️ LAVORO PRATICO 3 · FASE 3A (<code>01:10 – 01:50</code> · 40 Minuti · 3 Micro-Step)</div>
+        <h1>Genera (o Bonifica) la Rubrica KSM 40/40/20 e l'Autovalutazione</h1>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card step-green">
+          <div class="step-card-top"><span class="step-num">Step 3A.1</span><span class="step-time">15 min</span></div>
+          <h2>Genera / Bonifica &amp; Esporta</h2>
+          <p>Aggiorna (o crea la gemella) la tua <strong>Skill</strong>, lancia il <strong>Prompt 3A</strong> (o il <em>Prompt Bonifica</em> di Slide 5) in <em>Thinking</em> e clicca <strong>Esporta in Fogli</strong>.</p>
+        </div>
+        <div class="step-card step-blue">
+          <div class="step-card-top"><span class="step-num">Step 3A.2</span><span class="step-time">15 min</span></div>
+          <h2>Audit Descrittori (+ Classroom)</h2>
+          <p>Elimina ogni avverbio vago, verifica i pesi <code>40/40/20</code> e la clausola PDP/PEI. <em>Opzionale:</em> copia nel Template Classroom.</p>
+        </div>
+        <div class="step-card step-purple">
+          <div class="step-card-top"><span class="step-num">Step 3A.3</span><span class="step-time">10 min</span></div>
+          <h2>Autovalutazione Studente</h2>
+          <p>Valida le 4 domande in prima persona (11–14 anni) e salva tutto in Drive → <code>03_Incontro3_Rubrica_KSM_e_Feedback</code>.</p>
+        </div>
+      </div>
+      <details class="prompt-accordion">
+        <summary>
+          <span>📋 Prompt Template 3A — Rubrica KSM (40/40/20) + Autovalutazione (Clicca per copiare)</span>
+          <span class="accordion-hint"></span>
+        </summary>
+        <div class="prompt-box"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt 3A</button>[R - RUOLO] Agisci come esperto di valutazione formativa e docimologia nella Scuola Secondaria di Primo Grado.
 [C - CLASSE] Classe [1ª / 2ª / 3ª] media.
-[N - NUCLEI E MODELLO KSM] Costruisci la Griglia/Rubrica di valutazione per la verifica su [ARGOMENTO] (prodotta nel Lavoro 2), basandoti obbligatoriamente sulla Tassonomia di Anderson & Krathwohl (matrice 4x6: Conoscenze A Fattuale, B Concettuale, C Procedurale, D Metacognitiva x Processi 1. Ricordare, 2. Comprendere, 3. Applicare, 4. Analizzare, 5. Valutare, 6. Creare) e sul Criterio KSM:
-- Asse K (Knowledge — Conoscenze A e B — peso 35%)
+[N - NUCLEI E MODELLO KSM] Costruisci la Griglia/Rubrica di valutazione per la verifica su [ARGOMENTO] (prodotta nel Lavoro 2), basandoti obbligatoriamente sulla Tassonomia di Anderson & Krathwohl (matrice 4x6: Conoscenze A-D x Processi 1-6) e sul Criterio KSM con i pesi standard dell'Incontro 2:
+- Asse K (Knowledge — Conoscenze A e B — peso 40%)
 - Asse S (Skills — Abilità procedurali C — peso 40%)
-- Asse M (Mindset, Metacognition & Mastery — Metacognizione D, individuazione dell'errore e autonomia — peso 25%)
-[A - ACCESSIBILITÀ ED EQUITÀ] I descrittori devono valutare il raggiungimento del processo cognitivo anche attraverso l'uso legittimo degli strumenti compensativi e dello scaffolding presenti nella Versione Facilitata (prove equipollenti). Non usare avverbi vaghi ("poco, abbastanza, molto"), ma verbi d'azione osservabili che progrediscono da LOTS (Livelli 1-2) a HOTS (Livelli 3-4).
+- Asse M (Mindset, Metacognition & Mastery — Metacognizione D, individuazione dell'errore e autonomia — peso 20%)
+[A - ACCESSIBILITÀ ED EQUITÀ] I descrittori devono valutare il raggiungimento del processo cognitivo anche attraverso l'uso legittimo degli strumenti compensativi e dello scaffolding della Versione Facilitata (prove equipollenti, fino al Livello 4 Avanzato). Non usare avverbi vaghi ("poco, abbastanza, molto"), ma verbi d'azione osservabili che progrediscono da LOTS (Livelli 1-2) a HOTS (Livelli 3-4).
 [F - FORMATO DI OUTPUT] Restituisci:
 1. TABELLA RUBRICA DOCENTE (Colonne: Asse KSM e Peso % | Indicatore e Codice [A-D][1-6] | Livello 1 Iniziale (Voto 4-5) | Livello 2 Base (Voto 6) | Livello 3 Intermedio (Voto 7-8) | Livello 4 Avanzato (Voto 9-10));
-2. MINI-SCHEDA DI AUTOVALUTAZIONE PER LO STUDENTE ("Valutare per crescere"): 4 domande brevi in prima persona ("Che cosa ho capito bene...", "Dove ho trovato difficoltà...", "Come ho usato gli aiuti/schemi...", "Il mio prossimo passo per migliorare...") per riflettere sulla prova.</pre>
+2. MINI-SCHEDA DI AUTOVALUTAZIONE PER LO STUDENTE ("Valutare per crescere"): 4 domande brevi in prima persona ("Che cosa ho capito bene...", "Dove ho trovato difficoltà...", "Come ho usato gli aiuti/schemi...", "Il mio prossimo passo per migliorare...").</div>
+      </details>
+      <div class="timer-widget" data-minutes="40" data-label="Timer Laboratorio Fase 3A"></div>
+    </section>
+
+    <!-- SLIDE 11 (PAUSA CENTRALE) -->
+    <section class="slide" data-block="Pausa Centrale · 01:50–02:10" data-badge="pausa" data-title="11. PAUSA CENTRALE (20 minuti)">
+      <div class="card highlight-amber" style="text-align:center; padding:2.6rem 2rem; margin-top:1.5rem;">
+        <div class="slide-kicker">Stacco Ergonomico di Metà Pomeriggio · 01:50 – 02:10</div>
+        <h1 style="font-size:3rem; margin:1rem 0;"><span class="coffee-float">☕</span> PAUSA CENTRALE — 20 Minuti</h1>
+        <p style="font-size:1.3rem; color:var(--muted);">Pausa caffè e movimento!<br/>Al rientro (<code>02:10</code>): <strong>Feed-Forward, Gemini Canvas, Doppio Registro Famiglie e Fase 3B!</strong></p>
+        <div class="timer-widget" data-minutes="20" data-label="Countdown Pausa Centrale" style="max-width:560px; margin:1.6rem auto 0;"></div>
       </div>
     </section>
 
-    <!-- SLIDE 9 (PAUSA CENTRALE) -->
-    <section class="slide" data-block="Pausa Centrale · 01:50–02:10" data-badge="pausa" data-title="9. PAUSA CENTRALE (20 min)">
-      <div class="pause-box">
-        <div class="kicker" style="color:var(--amber);">01:50 – 02:10 · Metà Pomeriggio</div>
-        <h1>☕ PAUSA — 20 Minuti</h1>
-        <p style="font-size:calc(1.7rem * var(--scale)); font-weight:700;">Al rientro: <strong>Feedback Formativo (Feed-Forward)</strong>, Micro-Recupero mirato e <strong>Fase 3B</strong>!</p>
+    <!-- SLIDE 12 (FEED-FORWARD) -->
+    <section class="slide" data-block="Blocco 2 · 02:10–04:00" data-badge="b2" data-title="12. Il Feedback che Fa Crescere: Glow -> Grow -> Feed-Forward">
+      <div class="slide-header">
+        <div class="slide-kicker">Blocco 2 (<code>02:10 – 04:00</code>) · Modello Hattie &amp; Timperley</div>
+        <h1>La Formula del Feed-Forward in 3 Passi</h1>
       </div>
-    </section>
-
-    <!-- SLIDE 10 (ANIMAZIONE FEED-FORWARD 3 PASSI) -->
-    <section class="slide" data-block="Blocco 2 · 02:10–04:00" data-badge="b2" data-title="10. Schema Animato: Il Feedback che Fa Crescere">
-      <div class="kicker">Blocco 2 (`02:10 – 04:00`) · Modello Hattie & Timperley</div>
-      <h1>La Formula del Feed-Forward in 3 Passi</h1>
-      <div class="ff-flow">
-        <div class="ff-card" style="border-top:10px solid var(--green); animation-delay:0.05s;">
-          <h2 style="color:var(--green);">1. 🌟 Punto di Forza (Glow)</h2>
-          <p>Riconosce ciò che lo studente ha impostato o capito bene.</p>
-          <p style="margin-top:0.6rem; font-weight:700; color:var(--green);">👉 Protegge autostima e motivazione!</p>
+      <div class="grid-3">
+        <div class="card highlight-green">
+          <h2>1. 🌟 Punto di Forza (<em>Glow</em>)</h2>
+          <p>Riconosce subito ciò che lo studente ha impostato o capito bene.</p>
+          <p style="margin-top:0.5rem; color:#86efac; font-weight:700;">👉 Protegge autostima e motivazione.</p>
         </div>
-        <div class="ff-card" style="border-top:10px solid var(--amber); animation-delay:0.2s;">
-          <h2 style="color:var(--amber);">2. 🔍 Punto d'Attenzione (Grow)</h2>
-          <p>Spiega con parole semplici dove e perché è avvenuto l'inciampo.</p>
-          <p style="margin-top:0.6rem; font-weight:700; color:var(--amber);">👉 Valuta il procedimento, mai la persona!</p>
+        <div class="card highlight-amber">
+          <h2>2. 🔍 Punto d'Attenzione (<em>Grow</em>)</h2>
+          <p>Spiega con parole semplici <em>dove</em> e <em>perché</em> è avvenuto l'inciampo.</p>
+          <p style="margin-top:0.5rem; color:#fde68a; font-weight:700;">👉 Valuta il procedimento, mai la persona.</p>
         </div>
-        <div class="ff-card" style="border-top:10px solid var(--purple); animation-delay:0.35s;">
-          <h2 style="color:var(--purple);">3. 🚀 Prossimo Passo (Feed-Forward)</h2>
-          <p>Offre subito <strong>1 micro-esercizio guidato da 5–10 minuti</strong> per superare l'ostacolo.</p>
-          <p style="margin-top:0.6rem; font-weight:700; color:var(--purple);">👉 Trasforma l'errore in crescita!</p>
+        <div class="card highlight-purple">
+          <h2>3. 🚀 Prossimo Passo (<em>Feed-Forward</em>)</h2>
+          <p>Propone subito <strong>1 micro-esercizio guidato da 5–10 minuti</strong> per superare l'ostacolo.</p>
+          <p style="margin-top:0.5rem; color:#e9d5ff; font-weight:700;">👉 Trasforma l'errore in crescita.</p>
+        </div>
+      </div>
+      <div class="trainer-note">
+        🔒 <strong>Micro-regola operativa in correzione:</strong> incolla in Gemini <em>solo la frase o il passaggio errato trascritto senza nome</em> (es. <code>"Uno studente ha scritto 'didn't went'..."</code>). Mai foto di compiti con nome o dati riconoscibili.
+      </div>
+    </section>
+
+    <!-- SLIDE 13 (PROPOSTA E - PARTE 1: INTRODUZIONE A GEMINI CANVAS E I SUOI VANTAGGI) -->
+    <section class="slide" data-block="Blocco 2 · 02:10–04:00" data-badge="b2" data-title="13. Gemini Canvas: Cos'è e 4 Vantaggi per la Valutazione">
+      <div class="slide-header">
+        <div class="slide-kicker">Prima della Demo · Capire lo Strumento Prima di Usarlo</div>
+        <h1>Cos'è Gemini Canvas e Perché Conviene per Rubriche e Feedback?</h1>
+      </div>
+      <div class="canvas-mock">
+        <div class="canvas-pane">
+          <div class="canvas-pane-head">💬 Sinistra · Chat con Gemini</div>
+          <p style="font-size:0.95rem; color:var(--muted);">Qui dai le istruzioni brevi o selezioni una frase a destra per chiedere una modifica mirata:</p>
+          <p style="margin-top:0.55rem; font-size:0.92rem; background:#0f172a; padding:0.5rem 0.65rem; border-radius:0.45rem; border:1px solid var(--border);"><em>"Rendi solo la riga evidenziata più incoraggiante per una 1ª media e in livello A2."</em></p>
+        </div>
+        <div class="canvas-pane active-doc">
+          <div class="canvas-pane-head">📝 Destra · Documento Vivo (Canvas)</div>
+          <p style="font-size:0.95rem;"><strong>🌟 Punto di forza:</strong> Hai individuato bene i dati del problema.</p>
+          <p style="font-size:0.95rem; margin-top:0.35rem;"><strong>🔍 Punto d'attenzione:</strong> <span class="canvas-highlight">Nel passaggio 2 hai sommato i quadrati invece di sottrarli.</span></p>
+          <p style="font-size:0.95rem; margin-top:0.35rem;"><strong>🚀 Prossimo passo:</strong> Prova l'esercizio guidato sulla terna 3-4-5.</p>
+        </div>
+      </div>
+      <div class="steps-grid" style="grid-template-columns:repeat(4, 1fr); margin-top:0.75rem;">
+        <div class="step-card step-green">
+          <div class="step-card-top"><span class="step-num">Vantaggio 1</span></div>
+          <h2>Modifica Chirurgica</h2>
+          <p>Evidenzi <strong>1 sola frase</strong> col mouse senza rigenerare (e rovinare) il resto del feedback.</p>
+        </div>
+        <div class="step-card step-blue">
+          <div class="step-card-top"><span class="step-num">Vantaggio 2</span></div>
+          <h2>Tono &amp; Lunghezza</h2>
+          <p>Pulsanti rapidi in basso a destra per rendere il testo <strong>più breve, più caldo o più semplice</strong>.</p>
+        </div>
+        <div class="step-card step-amber">
+          <div class="step-card-top"><span class="step-num">Vantaggio 3</span></div>
+          <h2>Controllo Visivo</h2>
+          <p>Vedi subito la scheda finale impaginata come la leggerà lo studente, pronta per la stampa.</p>
+        </div>
+        <div class="step-card step-purple">
+          <div class="step-card-top"><span class="step-num">Vantaggio 4</span></div>
+          <h2>1 Clic → Documenti</h2>
+          <p>Quando il tono ti convince, clicchi <strong>Esporta in Documenti</strong> e formatti in <code>Lexend 12 pt</code>.</p>
         </div>
       </div>
     </section>
 
-    <!-- SLIDE 11 -->
-    <section class="slide" data-block="Blocco 2 · 02:10–04:00" data-badge="b2" data-title="11. Demo: 3 Profili d'Errore Anonimi">
-      <div class="kicker">100% Conforme al GDPR · Zero Nomi</div>
-      <h1>Simulare 3 Profili d'Inciampo con Gemini</h1>
-      <div class="card blue">
-        <ul>
-          <li><strong>Profilo 1 (Inciampo su Asse K)</strong>: confonde due termini o concetti di base.</li>
-          <li><strong>Profilo 2 (Inciampo su Asse S)</strong>: ha capito la regola ma sbaglia il passaggio procedurale o la tabella.</li>
-          <li><strong>Profilo 3 (Inciampo su Asse M)</strong>: svolge gli esercizi standard ma si blocca nella <em>"Caccia all'errore"</em>.</li>
-        </ul>
+    <!-- SLIDE 14 (PROPOSTA E - PARTE 2: DEMO LIVE IN CANVAS DAL COMPITO ANONIMO AL FEEDBACK CALIBRATO) -->
+    <section class="slide" data-block="Blocco 2 · 02:10–04:00" data-badge="b2" data-title="14. Demo Canvas: Dal Compito Anonimo al Feedback Calibrato">
+      <div class="slide-header">
+        <div class="slide-kicker">Demo Live in Gemini Canvas · Calibrazione del Tono in 1 Clic</div>
+        <h1>Dal Compito Anonimo al Feedback Calibrato in Canvas</h1>
       </div>
-      <div class="callout green">💡 Gemini genera in 10 secondi una <strong>banca di commenti formativi pronti da incollare su Classroom o sul Registro Elettronico</strong> + le 3 schede di recupero!</div>
+      <div class="grid-2">
+        <div class="card highlight-blue">
+          <h2>📝 Input Anonimo di Partenza</h2>
+          <p>Trascrivi (o incolla senza nome) <strong>1 breve risposta reale errata</strong> della tua classe:</p>
+          <p style="margin-top:0.5rem; background:#020617; padding:0.6rem 0.8rem; border-radius:0.5rem; border:1px solid var(--border); font-size:0.95rem;"><em>Esempio: "In una verifica di 2ª media su Pitagora, lo studente trova correttamente cateto 6 e ipotenusa 10, ma poi scrive c = √(10² + 6²)."</em></p>
+        </div>
+        <div class="card highlight-green">
+          <h2>🎛️ 2 Calibrazioni Rapide in Canvas</h2>
+          <ul>
+            <li><strong>🟢 Variante 1 — Incoraggiante (1ª media / bassa autostima):</strong> apre valorizzando il passo già riuscito, elimina termini tecnici freddi e offre 1 micro-trucco visivo.</li>
+            <li><strong>🌍 Variante 2 — Easy-to-Read / Italiano L2 (NAI · A2):</strong> frasi max 12 parole, forma attiva, verbi al presente, parole chiave in grassetto.</li>
+          </ul>
+        </div>
+      </div>
+      <details class="prompt-accordion" style="margin-top:0.7rem;">
+        <summary>
+          <span>📋 Prompt per Calibrare 1 Errore Reale Anonimo in Gemini Canvas (Clicca per copiare)</span>
+          <span class="accordion-hint"></span>
+        </summary>
+        <div class="prompt-box"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt Calibrazione Canvas</button>Attiva la modalità Canvas. Ti descrivo in forma 100% anonima un errore reale ricorrente in una verifica di classe [1ª / 2ª / 3ª] media ([MATERIA]):
+"[DESCRIVI QUI IN 2 RIGHE L'ERRORE ANONIMO]"
+Genera nel documento Canvas due versioni del Feedback Formativo (max 3 righe ciascuna, struttura 🌟 Punto di forza / 🔍 Punto d'attenzione / 🚀 Prossimo passo):
+1. VERSIONE INCORAGGIANTE (tono caldo, empatico, adatto a uno studente di 11-13 anni con ansia da prestazione);
+2. VERSIONE EASY-TO-READ / ITALIANO L2 (livello A2 per alunno NAI: frasi sotto le 12 parole, verbi al presente, parole chiave in grassetto).</div>
+      </details>
     </section>
 
-    <!-- SLIDE 12 -->
-    <section class="slide" data-block="Blocco 2 · 02:10–04:00" data-badge="b2" data-title="12. Lavoro 3 - Fase 3B (Feedback e Recupero)">
-      <div class="kicker">🛠️ LAVORO PRATICO 3 · FASE 3B (45 Minuti al PC)</div>
-      <h1>Genera il Kit di Feedback e Micro-Recupero</h1>
-      <div class="card green">
-        <ol>
-          <li>Nella stessa chat di Gemini della tua Rubrica KSM, incolla il <strong>Prompt Template 3B</strong> qui sotto.</li>
-          <li>Se appartieni al <strong>Binario Approfondimento</strong>, aggiungi anche un vero errore ricorrente (anonimo) della tua classe.</li>
-          <li>Clicca su <strong>"Esporta in Documenti"</strong> e salva in <code>03_Incontro3_Rubrica_KSM_e_Feedback</code>.</li>
-        </ol>
-        <button class="big-copy-btn" style="background:var(--green);" onclick="copyHiddenPrompt('p3b', this)">📋 Copia Prompt Template 3B (Feedback + Micro-Recupero)</button>
-        <pre id="p3b" class="hidden-prompt">[R - RUOLO] Agisci come docente esperto in valutazione formativa ("Valutare per crescere") nella Scuola Secondaria di Primo Grado.
+    <!-- SLIDE 15 (PROPOSTA F: DOPPIO REGISTRO STUDENTE VS FAMIGLIA / REGISTRO ELETTRONICO + MEDIAZIONE NAI) -->
+    <section class="slide" data-block="Blocco 2 · 02:10–04:00" data-badge="b2" data-title="15. Doppio Registro: Studente vs Famiglia / Registro Elettronico">
+      <div class="slide-header">
+        <div class="slide-kicker">Nuovo Concetto Operativo · Registro Comunicativo &amp; Mediazione Scuola-Famiglia</div>
+        <h1>Doppio Registro del Feedback: Studente vs Famiglia / Registro</h1>
+      </div>
+      <div class="trainer-note" style="margin-top:0; margin-bottom:0.75rem;">
+        💡 <strong>Perché servono due registri diversi?</strong> Il <strong>registro comunicativo</strong> cambia in base al destinatario: allo <strong>studente</strong> serve un'azione breve e immediata sul compito; alla <strong>famiglia</strong> (sul Registro Elettronico o ai colloqui) serve capire <em>cosa sta andando bene</em> e <em>come aiutare a casa senza creare conflitti</em>. Per le <strong>famiglie NAI</strong>, Gemini supporta la <strong>mediazione linguistica bilingue</strong> in 1 clic.
+      </div>
+      <div class="grid-2">
+        <div class="card highlight-green">
+          <h2>🎒 Registro 1 · Per lo Studente (Compito / Classroom)</h2>
+          <ul>
+            <li><strong>Tono:</strong> diretto ("tu"), breve (max 3 righe), operativo.</li>
+            <li><strong>Focus:</strong> <code>🌟 Glow → 🔍 Grow → 🚀 1 esercizio da 10'</code>.</li>
+            <li><strong>Accessibilità:</strong> leggibile anche ad alta voce o come nota audio per DSA.</li>
+          </ul>
+        </div>
+        <div class="card highlight-purple">
+          <h2>🏠 Registro 2 · Per la Famiglia (Registro / Colloqui)</h2>
+          <ul>
+            <li><strong>Tono:</strong> professionale, costruttivo, <strong>mai colpevolizzante</strong>.</li>
+            <li><strong>Focus:</strong> progressi osservati + <strong>1 strategia concreta</strong> per supportare il ripasso a casa (es. usare Mappa/Audio di NotebookLM).</li>
+            <li><strong>Opzione NAI:</strong> stessa nota tradotta in <strong>versione bilingue</strong> (italiano + lingua della famiglia).</li>
+          </ul>
+        </div>
+      </div>
+      <details class="prompt-accordion" style="margin-top:0.65rem;">
+        <summary>
+          <span>📋 Prompt Doppio Registro (Studente + Nota Famiglia / Registro Elettronico + Opzione Bilingue NAI)</span>
+          <span class="accordion-hint"></span>
+        </summary>
+        <div class="prompt-box"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt Doppio Registro</button>A partire dall'errore anonimo analizzato sopra, genera due comunicazioni distinte sullo stesso episodio (100% anonime, senza nomi):
+1. FEEDBACK PER LO STUDENTE (max 3 righe, tono caldo e diretto, struttura 🌟 Punto di forza / 🔍 Punto d'attenzione / 🚀 Prossimo passo pratico);
+2. NOTA PER LA FAMIGLIA / REGISTRO ELETTRONICO (max 5 righe, registro professionale e collaborativo, non giudicante): indica prima un progresso concreto osservato, poi l'aspetto da consolidare e 1 consiglio pratico e sereno su come supportare il ragazzo a casa (es. 10 minuti con la scheda/mappa di studio).
+[OPZIONALE PER FAMIGLIE NAI]: aggiungi sotto la traduzione della Nota Famiglia in [INGLESE / FRANCESE / SPAGNOLO / ARABO / RUMENO / UCRAINO] in linguaggio semplice e cordiale.</div>
+      </details>
+    </section>
+
+    <!-- SLIDE 16 (FASE 3B) -->
+    <section class="slide" data-block="Blocco 2 · 02:10–04:00" data-badge="b2" data-title="16. LAVORO 3 · Fase 3B: Feedback, Banca Commenti e 1 Micro-Recupero (45')">
+      <div class="slide-header">
+        <div class="slide-kicker">🛠️ LAVORO PRATICO 3 · FASE 3B (<code>02:50 – 03:35</code> · 45 Minuti · 3 Micro-Step)</div>
+        <h1>Calibra i 3 Feedback K/S/M e Crea 1 Micro-Recupero Pronto</h1>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card step-green">
+          <div class="step-card-top"><span class="step-num">Step 3B.1</span><span class="step-time">10 min</span></div>
+          <h2>Calibra in Canvas (+ Famiglia)</h2>
+          <p>Scrivi <strong>1 errore reale anonimo</strong> in <strong>Canvas</strong>, calibra il tono <code>🌟-🔍-🚀</code> e <em>(opzionale)</em> genera la nota per il Registro Elettronico.</p>
+        </div>
+        <div class="step-card step-blue">
+          <div class="step-card-top"><span class="step-num">Step 3B.2</span><span class="step-time">20 min</span></div>
+          <h2>3 Profili K/S/M → Banca Commenti</h2>
+          <p>Lancia il <strong>Prompt 3B</strong> nella stessa chat per i 3 commenti pronti da copiare nella <strong>Banca Commenti</strong> di Classroom.</p>
+        </div>
+        <div class="step-card step-purple">
+          <div class="step-card-top"><span class="step-num">Step 3B.3</span><span class="step-time">15 min</span></div>
+          <h2>1 Micro-Recupero Stampabile</h2>
+          <p>Scegli <strong>1 solo profilo</strong> (il più frequente), genera <strong>1 scheda da 10'</strong> con esempio svolto, esporta in Documenti (<code>Lexend 12 pt</code>) in cartella <code>03</code>.</p>
+        </div>
+      </div>
+      <details class="prompt-accordion">
+        <summary>
+          <span>📋 Prompt Template 3B — 3 Feedback K/S/M + 1 Micro-Attività di Recupero (Clicca per copiare)</span>
+          <span class="accordion-hint"></span>
+        </summary>
+        <div class="prompt-box"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt 3B</button>[R - RUOLO] Agisci come docente esperto in valutazione formativa ("Valutare per crescere") nella Scuola Secondaria di Primo Grado.
 [C - CLASSE] Classe [1ª / 2ª / 3ª] media — Verifica su [ARGOMENTO].
-[N - FEEDBACK E RECUPERO] A partire dalla verifica e dalla Rubrica KSM appena create, simula 3 profili tipici di esito della prova (100% anonimi):
-- Profilo 1 (Difficoltà su Asse K): studente che confonde i termini chiave o le relazioni di base;
-- Profilo 2 (Difficoltà su Asse S): studente che ha capito la regola ma si blocca nell'applicazione procedurale o nella lettura della tabella;
-- Profilo 3 (Difficoltà su Asse M): studente che risolve gli esercizi standard ma non riesce ad argomentare la "Caccia all'errore".
-[A - TONO FORMATIVO E ACCESSIBILE] Per ciascuno dei 3 profili genera:
-1. Un Feedback Formativo in 3 righe rivolto direttamente allo studente secondo la struttura:
-   - 🌟 Punto di forza (cosa hai dimostrato di saper fare);
-   - 🔍 Punto di attenzione (dove si trova l'inciampo specifico);
-   - 🚀 Il tuo prossimo passo (consiglio pratico immediato — feed-forward);
-2. Una Micro-Attività di Recupero Mirato da 10 minuti (con scaffolding) specifica per superare quell'inciampo.
-[F - FORMATO DI OUTPUT] Scheda strutturata pronta per "Esporta in Documenti".</pre>
-      </div>
+[N - FEEDBACK E RECUPERO] A partire dalla verifica, dalla Rubrica KSM (40/40/20) e dal tono calibrato sopra, genera 3 Feedback Formativi (100% anonimi) pronti per la Banca Commenti di Classroom:
+- Profilo 1 (Asse K): studente che confonde i termini chiave o le relazioni di base;
+- Profilo 2 (Asse S): studente che ha capito la regola ma si blocca nell'applicazione procedurale o nella lettura della tabella;
+- Profilo 3 (Asse M): studente che risolve gli esercizi standard ma non riesce ad argomentare la "Caccia all'errore".
+[A - TONO FORMATIVO E ACCESSIBILE] Ogni feedback (max 3 righe) deve rivolgersi direttamente allo studente con struttura:
+- 🌟 Punto di forza (cosa hai dimostrato di saper fare);
+- 🔍 Punto di attenzione (dove si trova l'inciampo specifico);
+- 🚀 Il tuo prossimo passo (consiglio pratico immediato — feed-forward).
+Aggiungi infine 1 SOLA Micro-Attività di Recupero Mirato da 10 minuti (con esempio svolto e scaffolding) dedicata al [Profilo 1 / 2 / 3].
+[F - FORMATO DI OUTPUT] Scheda pulita pronta per "Esporta in Documenti".</div>
+      </details>
+      <div class="timer-widget" data-minutes="45" data-label="Timer Laboratorio Fase 3B"></div>
     </section>
 
-    <!-- SLIDE 13 -->
-    <section class="slide" data-block="Blocco 2 · 02:10–04:00" data-badge="b2" data-title="13. Deontologia Human-in-the-Loop">
-      <div class="kicker">Etica della Valutazione & AI Act Europeo</div>
-      <h1>3 Regole Deontologiche sul Feedback con l'IA</h1>
-      <div class="grid-2">
-        <div class="card red">
-          <h2>1️⃣ Mai Voti Automatici Ciechi</h2>
-          <p>L'IA propone la griglia e la bozza del commento; <strong>il giudizio educativo finale è sempre dell'insegnante</strong>.</p>
-        </div>
-        <div class="card blue">
-          <h2>2️⃣ Anonimizzazione al 100%</h2>
-          <p>Si sottopone a Gemini solo la tipologia di errore o la frase trascritta senza nome.</p>
-        </div>
+    <!-- SLIDE 17 (CHIUSURA) -->
+    <section class="slide" data-block="Blocco 2 · 02:10–04:00" data-badge="b2" data-title="17. Deontologia, Checklist & Ponte Incontro 4">
+      <div class="slide-header">
+        <div class="slide-kicker">Chiusura Incontro 3 (<code>03:35 – 04:00</code> · 25 min) · AI Act &amp; Validazione Docente</div>
+        <h1>Deontologia del Feedback, Checklist &amp; Prossimo Incontro</h1>
       </div>
-      <div class="callout amber">🌱 <strong>3️⃣ Growth Mindset (Mentalità di crescita):</strong> il feedback valuta sempre la strategia usata nel compito, mai l'intelligenza del ragazzo!</div>
-    </section>
-
-    <!-- SLIDE 14 -->
-    <section class="slide" data-block="Blocco 2 · 02:10–04:00" data-badge="b2" data-title="14. Checklist e Ponte Incontro 4">
-      <div class="kicker">Chiusura Incontro 3 di 5 · Arrivederci al Giorno 4!</div>
-      <h1>Checklist Finale & Prossimo Incontro</h1>
       <div class="grid-2">
-        <div class="card green">
-          <h2>✅ Nella tua cartella Drive</h2>
+        <div class="card highlight-red">
+          <h2>🛡️ 2 Regole Deontologiche (Human-in-the-Loop)</h2>
           <ul>
-            <li>✔ Rubrica KSM in Google Fogli</li>
-            <li>✔ Scheda Autovalutazione + 3 Feedback e Micro-Recupero</li>
-            <li>🔒 <strong>Fai LOGOUT dal browser!</strong></li>
+            <li><strong>Mai voti automatici ciechi (AI Act UE 2024/1689):</strong> Gemini prepara la bozza di griglia e commento; il giudizio educativo resta sempre del docente.</li>
+            <li><strong><em>Growth Mindset</em> (Mentalità di crescita):</strong> il feedback valuta sempre la <em>strategia</em> usata nel compito, mai l'intelligenza o il valore del ragazzo.</li>
           </ul>
         </div>
-        <div class="card purple">
-          <h2>🚀 Incontro 4 (4 ore · Area 1 + Area 2)</h2>
+        <div class="card highlight-green">
+          <h2>✅ Checklist Drive &amp; 🚀 Incontro 4</h2>
           <ul>
-            <li><strong>Blocco 1 (Area 1)</strong>: Banca di 10–12 quesiti inclusivi in Google Fogli</li>
-            <li><strong>Blocco 2 (Area 2)</strong>: Google Modulo Quiz con ramificazione + Wordwall/Quizizz</li>
+            <li>✔ Foglio Google con <strong>Rubrica KSM <code>40/40/20</code></strong> in <code>03_Incontro3_Rubrica_KSM_e_Feedback</code></li>
+            <li>✔ Documento Google con <strong>Autovalutazione + 3 Feedback + 1 Micro-Recupero</strong> (+ Skill aggiornata/gemella)</li>
+            <li>🔒 <strong>Effettua il LOGOUT dal PC del laboratorio!</strong></li>
           </ul>
+          <p style="margin-top:0.6rem; color:#c4b5fd; font-weight:700;">🚀 Incontro 4 (Area 1 + Area 2): Banca di 10 quesiti inclusivi in Fogli → Google Modulo Quiz ramificato + Wordwall/Quizizz!</p>
         </div>
       </div>
     </section>
   </main>
 
-  <script>
-    const slides = document.querySelectorAll('.slide');
-    const counter = document.getElementById('counter');
-    const progressBar = document.getElementById('progress-bar');
-    const blockBadge = document.getElementById('block-badge');
-    const slideSelect = document.getElementById('slide-select');
-    const themeBtn = document.getElementById('theme-btn');
-    let currentSlide = 0;
-    let currentScale = 0.85;
+  <!-- MODAL POPUPS PER I 6 ESEMPI DELL'INCONTRO 3 -->
+  <div id="modal-ex-05" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex05" aria-hidden="true">
+    <div class="step-modal-dialog">
+      <div class="step-modal-header">
+        <div class="step-modal-title-wrap">
+          <span class="step-modal-kicker">Esempio #05 · Italiano (3ª Media) · Gemini Thinking → Fogli / Classroom</span>
+          <h3 id="modal-title-ex05">📘 Rubrica KSM Testo Argomentativo + Autovalutazione</h3>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+      </div>
+      <div class="step-modal-body">
+        <div class="trainer-note" style="margin-top:0;">
+          <strong>Profilo:</strong> Equità per alunni con disortografia/PDP (privilegia efficacia comunicativa e struttura logica) · <strong>Scala:</strong> <code>A&amp;K × KSM (40/40/20)</code>
+        </div>
+        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #05</button>[R] Agisci come esperto di valutazione delle competenze linguistiche nella Scuola Secondaria di I grado.
+[C] Classe 3ª media — Prova di produzione di un testo argomentativo.
+[N] Costruisci una Rubrica di valutazione rigorosamente fondata sulla Tassonomia di Anderson &amp; Krathwohl e sul Criterio KSM (40/40/20):
+- Asse K (Knowledge — 40%): pertinenza alla traccia, solidità delle informazioni e ricchezza dei concetti [A3, B2 -&gt; B4];
+- Asse S (Skills — 40%): struttura argomentativa (tesi, argomenti, antitesi, conclusione), coesione con connettivi e correttezza morfosintattica [C3 -&gt; C5];
+- Asse M (Mindset &amp; Metacognition — 20%): originalità del punto di vista, revisione critica dell'elaborato e consapevolezza comunicativa [D3 -&gt; D6].
+[A] Nei descrittori dell'Asse S specifica che per gli studenti con PDP (disortografia) la valutazione privilegia l'efficacia comunicativa e l'organizzazione logica dei paragrafi rispetto al refuso ortografico residuo. Usa verbi osservabili in progressione LOTS -&gt; HOTS su 4 livelli (Iniziale, Base, Intermedio, Avanzato).
+[F] Restituisci: 1) Tabella Rubrica pronta per "Esporta in Fogli"; 2) Checklist di revisione e autovalutazione in 5 punti per lo studente prima della consegna.</div>
+      </div>
+      <div class="step-modal-footer">
+        <div class="step-modal-nav"></div>
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-20')">#20 2ª Lingua ▶</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    function initSelect() {
-      slides.forEach((s, idx) => {
-        const opt = document.createElement('option');
-        opt.value = idx;
-        opt.textContent = s.dataset.title || `Slide ${idx + 1}`;
-        slideSelect.appendChild(opt);
-      });
-    }
+  <div id="modal-ex-20" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex20" aria-hidden="true">
+    <div class="step-modal-dialog">
+      <div class="step-modal-header">
+        <div class="step-modal-title-wrap">
+          <span class="step-modal-kicker">Esempio #20 · Francese / Spagnolo (1ª–2ª Media) · Gemini Thinking</span>
+          <h3 id="modal-title-ex20">🇫🇷 Dialogo Guidato, Mini-Rubrica KSM &amp; Feedback DSA</h3>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+      </div>
+      <div class="step-modal-body">
+        <div class="trainer-note" style="margin-top:0;">
+          <strong>Profilo:</strong> DSA (efficacia comunicativa senza penalizzazioni ortografiche punitive) · <strong>Scala:</strong> <code>LOTS [A1, B2] → Ponte [C3] → HOTS [D4, D5]</code>
+        </div>
+        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #20</button>[R] Agisci come docente di [Francese / Spagnolo] nella Scuola Secondaria di I grado, specializzato in glottodidattica inclusiva per alunni con DSA e valutazione formativa ("Valutare per crescere").
+[C] Classe 1ª/2ª media (livello A1) — Prova di dialogo guidato ("Presentarsi e parlare della propria famiglia / degli hobby").
+[N] A partire da una breve prova di produzione dialogica guidata (6 battute con strutture modello e tabella colori/pronuncia per DSA), genera:
+1. Una MINI-RUBRICA DI VALUTAZIONE KSM (K 40% comprensione e lessico funzionale [A1, B2]; S 40% uso delle strutture comunicative nel dialogo [C3]; M 20% autonomia nell'uso della scheda di supporto e autocorrezione [D3 -&gt; D5]) su 4 livelli con verbi osservabili;
+2. Un SET DI 3 FEEDBACK FORMATIVI (feed-forward) in italiano per 3 profili anonimi di errore tipico (es. confusione di lessico base, errore di struttura/ordine delle parole, blocco nella pronuncia/ortografia opaca), ciascuno strutturato in: Punto di forza + Punto di attenzione + Prossimo passo pratico;
+3. Una MICRO-ATTIVITÀ DI RECUPERO MIRATO da 10 minuti con box "Trucchi di Pronuncia e Ortografia" (lettere finali mute in Francese / falsi amici in Spagnolo) e frasi-modello a completamento guidato.
+[A] Specifica nei descrittori e nei feedback che per studenti con DSA/disortografia si premia l'efficacia comunicativa e l'uso corretto delle strutture di base, senza penalizzare i piccoli refusi ortografici residui.
+[F] Restituisci la Mini-Rubrica KSM in tabella (pronta per "Esporta in Fogli") seguita dai 3 Feedback Formativi e dalla Micro-Attività di recupero (pronti per "Esporta in Documenti").</div>
+      </div>
+      <div class="step-modal-footer">
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-05')">◀ #05 Italiano</button>
+        </div>
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-23')">#23 Tecnologia ▶</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    function showSlide(n, slidesList, counterEl) {
-      if (n < 0) n = 0;
-      if (n >= slidesList.length) n = slidesList.length - 1;
-      currentSlide = n;
-      slidesList.forEach((slide, index) => {
-        slide.style.display = index === n ? 'block' : 'none';
-      });
-      counterEl.textContent = `${n + 1} / ${slidesList.length}`;
-      slideSelect.value = n;
-      progressBar.style.width = `${((n + 1) / slidesList.length) * 100}%`;
-      const active = slidesList[n];
-      blockBadge.textContent = active.dataset.block || '';
-      blockBadge.className = `pill ${active.dataset.badge || 'b1'}`;
-    }
+  <div id="modal-ex-23" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex23" aria-hidden="true">
+    <div class="step-modal-dialog">
+      <div class="step-modal-header">
+        <div class="step-modal-title-wrap">
+          <span class="step-modal-kicker">Esempio #23 · Tecnologia / Disegno Tecnico (1ª–2ª Media) · Gemini Thinking → Fogli</span>
+          <h3 id="modal-title-ex23">⚙️ Rubrica KSM Disegno Tecnico (Equa per Disgrafia)</h3>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+      </div>
+      <div class="step-modal-body">
+        <div class="trainer-note" style="margin-top:0;">
+          <strong>Profilo:</strong> Disgrafia / difficoltà grafo-motorie (valuta la costruzione geometrica, non l'estetica del tratto) · <strong>Scala:</strong> <code>A&amp;K × KSM (40/40/20)</code>
+        </div>
+        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #23</button>[R] Agisci come docente di Tecnologia esperto in valutazione inclusiva delle prove grafiche e progettuali nella Scuola Secondaria di I grado.
+[C] Classe 1ª/2ª media — Prova grafica di Disegno Tecnico (costruzioni geometriche o proiezioni ortogonali di un solido).
+[N] Costruisci una Rubrica di valutazione basata sulla Tassonomia di Anderson &amp; Krathwohl e sul Criterio KSM (40/40/20):
+- Asse K (Knowledge — 40%): comprensione delle regole geometriche e della disposizione delle viste sui piani di proiezione PO, PV, PL [B2 -&gt; B4];
+- Asse S (Skills — 40%): applicazione della procedura di costruzione, rispetto delle misure/proporzioni e uso degli strumenti (o del software CAD/GeoGebra per chi ha PDP) [C3 -&gt; C5];
+- Asse M (Mindset &amp; Metacognition — 20%): organizzazione dello spazio del foglio, controllo autonomo della corrispondenza tra le viste (linee di proiezione) e correzione degli errori [D3 -&gt; D5].
+[A] VINCOLO INCLUSIVO FONDAMENTALE: nei descrittori specifica chiaramente che per gli alunni con disgrafia o difficoltà grafo-motorie (PDP/PEI) NON viene penalizzata l'uniformità estetica del tratto a matita, ma si valuta la correttezza concettuale e procedurale della costruzione geometrica (anche realizzata con strumenti compensativi o digitali).
+[F] Tabella Rubrica a 4 livelli (Iniziale, Base, Intermedio, Avanzato) con codici [A-D][1-6] pronta per "Esporta in Fogli" + Checklist in 4 passi per lo studente ("Prima di consegnare la tavola controlla che...").</div>
+      </div>
+      <div class="step-modal-footer">
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-20')">◀ #20 2ª Lingua</button>
+        </div>
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-26')">#26 Musica ▶</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    function nextSlide() { showSlide(currentSlide + 1, slides, counter); }
-    function prevSlide() { showSlide(currentSlide - 1, slides, counter); }
-    function jumpToSlide(val) { showSlide(parseInt(val, 10), slides, counter); }
+  <div id="modal-ex-26" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex26" aria-hidden="true">
+    <div class="step-modal-dialog">
+      <div class="step-modal-header">
+        <div class="step-modal-title-wrap">
+          <span class="step-modal-kicker">Esempio #26 · Musica (1ª–2ª Media) · Gemini Thinking → Fogli / Classroom</span>
+          <h3 id="modal-title-ex26">🎵 Rubrica KSM Esecuzione con Spartito Compensativo</h3>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+      </div>
+      <div class="step-modal-body">
+        <div class="trainer-note" style="margin-top:0;">
+          <strong>Profilo:</strong> DSA (spartito facilitato con note colorate/nomi fino al Livello 4) · <strong>Scala:</strong> <code>A&amp;K × KSM (40/40/20)</code>
+        </div>
+        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #26</button>[R] Agisci come docente di Musica nella Scuola Secondaria di I grado esperto in valutazione formativa e inclusiva.
+[C] Classe 1ª/2ª media — Prova pratica di esecuzione musicale (individuale o in musica d'insieme).
+[N] Costruisci una Rubrica di valutazione secondo la Tassonomia di Anderson &amp; Krathwohl e il Criterio KSM (40/40/20):
+- Asse K (Knowledge — 40%): lettura/comprensione della struttura del brano, della pulsazione ritmica e dei segni espressivi (anche tramite spartito facilitato con notazione colorata o tablatura) [A1, B2 -&gt; B4];
+- Asse S (Skills — 40%): precisione ritmica e melodica nell'esecuzione, coordinazione tecnica e sincronia con la base o con il gruppo classe [C3 -&gt; C5];
+- Asse M (Mindset &amp; Metacognition — 20%): ascolto attivo dei compagni, capacità di riprendere l'esecuzione in caso di piccolo errore senza fermarsi e autovalutazione del proprio studio [D3 -&gt; D6].
+[A] Specifica che l'utilizzo dello spartito compensativo (note con nome/colore o parte ritmica/melodica semplificata in musica d'insieme) consente il pieno raggiungimento anche del Livello Avanzato.
+[F] Tabella a 4 livelli con codici [A-D][1-6] pronta per "Esporta in Fogli" + 3 domande di autovalutazione post-esecuzione per lo studente.</div>
+      </div>
+      <div class="step-modal-footer">
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-23')">◀ #23 Tecnologia</button>
+        </div>
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-28')">#28 Ed. Fisica ▶</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    function changeScale(delta) {
-      currentScale = Math.min(1.4, Math.max(0.75, +(currentScale + delta).toFixed(2)));
-      document.documentElement.style.setProperty('--scale', currentScale);
-    }
-    function resetScale() {
-      currentScale = 1;
-      document.documentElement.style.setProperty('--scale', 1);
-    }
-    function toggleTheme() {
-      document.body.classList.toggle('dark');
-      themeBtn.textContent = document.body.classList.contains('dark') ? '☀️ Chiaro' : '☀️ Chiaro (LIM)';
-    }
-    function copyHiddenPrompt(id, btn) {
-      const text = document.getElementById(id).textContent.trim();
-      navigator.clipboard.writeText(text).then(() => {
-        const old = btn.textContent;
-        btn.textContent = '✅ Prompt Copiato negli Appunti!';
-        setTimeout(() => { btn.textContent = old; }, 1800);
-      });
-    }
-    function toggleFullScreen() {
-      if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
-      else document.exitFullscreen().catch(() => {});
-    }
+  <div id="modal-ex-28" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex28" aria-hidden="true">
+    <div class="step-modal-dialog">
+      <div class="step-modal-header">
+        <div class="step-modal-title-wrap">
+          <span class="step-modal-kicker">Esempio #28 · Educazione Fisica (2ª Media) · Gemini → Fogli / Documenti</span>
+          <h3 id="modal-title-ex28">🏃 Quesiti Situazionali &amp; Autovalutazione Motoria (Asse M)</h3>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+      </div>
+      <div class="step-modal-body">
+        <div class="trainer-note" style="margin-top:0;">
+          <strong>Profilo:</strong> Valorizzazione di autoregolazione, Fair Play e ruolo collaborativo · <strong>Scala:</strong> <code>LOTS [A1, B2] → Ponte [C3] → HOTS [C5, D5]</code>
+        </div>
+        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #28</button>[R] Agisci come docente di Educazione Fisica nella Scuola Secondaria di I grado.
+[C] Classe 2ª media (12 anni) — Argomento: Regole fondamentali e Fair Play negli sport di squadra (es. Pallavolo / Pallacanestro) e principi di riscaldamento e sicurezza.
+[N] Produci due strumenti integrati:
+1. Una tabella di 8 quesiti a scelta multipla (3 opzioni A, B, C) basati su situazioni reali di gioco in palestra:
+   - 3 quesiti LOTS [A1, B2] sulle regole base;
+   - 3 quesiti Ponte [C3] ("Sei in campo e succede questa azione: quale decisione prende l'arbitro / qual è il movimento corretto per prevenire infortuni?");
+   - 2 quesiti HOTS [C5, D4] ("Analizza questo comportamento durante una partita di classe: perché viola il Fair Play o l'efficacia tattica di squadra e quale scelta alternativa faresti?").
+2. Una breve Scheda di Autovalutazione Metacognitiva (Asse M - Mindset &amp; Metacognition [D3, D5]) in 4 indicatori a livelli (Impegno e partecipazione, Rispetto delle regole e dei compagni, Gestione dell'errore durante il gioco, Ruolo collaborativo anche come arbitro/osservatore).
+[A] Linguaggio diretto, esempi concreti vissuti in palestra e feedback formativo.
+[F] Tabella quesiti pronta per "Esporta in Fogli" + Scheda autovalutazione per "Esporta in Documenti".</div>
+      </div>
+      <div class="step-modal-footer">
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-26')">◀ #26 Musica</button>
+        </div>
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-30')">#30 IRC / Ed. Civica ▶</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); nextSlide(); }
-      else if (e.key === 'ArrowLeft') { e.preventDefault(); prevSlide(); }
-      else if (e.key === '+' || e.key === '=') { changeScale(0.1); }
-      else if (e.key === '-') { changeScale(-0.1); }
-    });
+  <div id="modal-ex-30" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex30" aria-hidden="true">
+    <div class="step-modal-dialog">
+      <div class="step-modal-header">
+        <div class="step-modal-title-wrap">
+          <span class="step-modal-kicker">Esempio #30 · IRC / Ed. Civica (2ª–3ª Media) · Gemini Thinking + Canvas</span>
+          <h3 id="modal-title-ex30">🤝 Micro-Scenario Cittadinanza Digitale + Rubrica KSM</h3>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+      </div>
+      <div class="step-modal-body">
+        <div class="trainer-note" style="margin-top:0;">
+          <strong>Profilo:</strong> Dilemma realistico 12–14 anni con scaffolding argomentativo · <strong>Scala:</strong> <code>LOTS [B2] → Ponte [B4] → HOTS [B5, D5, D6]</code>
+        </div>
+        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #30</button>[R] Agisci come docente di IRC / Attività Alternativa e coordinatore di Educazione Civica nella Scuola Secondaria di I grado.
+[C] Classe 2ª/3ª media (12-14 anni).
+[N] Progetta una prova autentica basata su un "Micro-Scenario di Realtà" sul tema della Cittadinanza Digitale, del rispetto della dignità altrui e della responsabilità personale (es. nella chat del gruppo classe viene diffusa un'immagine imbarazzante o un commento esclusivo verso un compagno: tre ragazzi reagiscono in tre modi diversi — chi condivide, chi tace per paura, chi interviene in modo costruttivo).
+Articola la prova in 4 quesiti lungo la scala LOTS -&gt; HOTS:
+- Q1 [B2 - Comprendere]: individuare il problema centrale e i diritti/valori messi in gioco nella vicenda;
+- Q2 [B4 - Analizzare i punti di vista]: analizzare in una tabella a 3 righe le motivazioni e le conseguenze del comportamento di ciascuno dei 3 personaggi dello scenario;
+- Q3 [B5 - Valutare criticamente]: valutare quale principio (costituzionale/etico/religioso studiato) viene violato o promosso e perché il "restare spettatori passivi" ha comunque un impatto;
+- Q4 [D5, D6 - Creare e Riflettere metacognitivamente]: scrivere una proposta concreta in 3 punti per risolvere la situazione e prevenire che riaccada nella propria classe.
+[A] Genera una Versione Facilitata (con la tabella di Q2 già impostata e frasi-avvio argomentative per Q3 e Q4: "Secondo me il silenzio in questo caso provoca...", "Una regola che proporrei alla mia classe è...") e una Versione Standard, accompagnate da una mini-griglia KSM (40% K, 40% S, 20% M).
+[F] Documento completo pronto per "Esporta in Documenti".</div>
+      </div>
+      <div class="step-modal-footer">
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-28')">◀ #28 Ed. Fisica</button>
+        </div>
+        <div class="step-modal-nav">
+          <button type="button" onclick="closeStepModal()">✕ Chiudi</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    initSelect();
-    showSlide(0, slides, counter);
-  </script>
+  <footer>
+    <div>Corso di Formazione Docenti: <strong>VALUTARE PER CRESCERE</strong> · 5 Incontri da 4 Ore (Incontro 3 di 5)</div>
+    <div>Usa le frecce della tastiera <code>◀</code> <code>▶</code> o <code>Spazio</code> per navigare tra le slide</div>
+  </footer>
+
+  <script src="../assets/presentazione.js"></script>
 </body>
 </html>
