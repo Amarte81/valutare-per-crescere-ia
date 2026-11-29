@@ -485,30 +485,57 @@ Restituisci la nuova griglia come tabella pronta per "Esporta in Fogli".</div>
 
     <!-- SLIDE 8 (PROPOSTA D: WORKFLOW REALE CLASSROOM TEMPLATE + BANCA COMMENTI + AUTOVALUTAZIONE) -->
     <section class="slide" data-block="Blocco 1 · 00:00–01:50" data-badge="b1" data-title="8. Classroom Reale (Template & Banca Commenti) + Autovalutazione">
-      <div class="slide-header">
-        <div class="slide-kicker">Workflow Reale su Google Workspace · Zero Intoppi in Classe</div>
-        <h1>Google Classroom (Template &amp; Banca Commenti) + Autovalutazione</h1>
+      <div class="slide-header" style="margin-bottom:0.85rem; padding-bottom:0.6rem;">
+        <div class="slide-kicker">Workflow Pratico su Google Workspace · 3 Momenti Operativi (Prima · Durante · Fine Verifica)</div>
+        <h1>Come Portare Rubrica, Feedback e Autovalutazione in Classe</h1>
       </div>
-      <div class="grid-3">
-        <div class="card highlight-blue">
-          <h2>📊 1. Griglia Classroom (Template Ufficiale)</h2>
-          <p>In Gemini clicca <span class="pulse-pill">Esporta in Fogli</span> per archivio e stampa.</p>
-          <p style="margin-top:0.45rem;">⚠️ <strong>Nota reale:</strong> in Classroom (<code>+ Griglia → Importa da Fogli</code>) funziona <strong>solo il Template Fogli ufficiale</strong> di Classroom → incolla lì i 3 criteri K, S, M validati!</p>
+      <div class="steps-grid" style="margin-top:0.4rem;">
+        <!-- CARD 1: GRIGLIA CLASSROOM -->
+        <div class="step-card step-blue">
+          <div class="step-card-top">
+            <span class="step-num">1 · Prima della prova</span>
+            <span class="step-time">Classroom</span>
+          </div>
+          <h2>📊 Portare la Rubrica in Classroom</h2>
+          <ol style="padding-left:1.25rem; gap:0.35rem; font-size:0.9rem; color:var(--muted); flex:1;">
+            <li>In <strong>Gemini</strong> clicca <strong>Esporta in Fogli</strong> (utile subito per archivio e stampa).</li>
+            <li>In <strong>Classroom → Crea Compito</strong> clicca <strong><code>+ Griglia</code></strong>: il foglio libero di Gemini <strong>non è importabile direttamente</strong>.</li>
+            <li>Copia i 3 criteri (<code>K 40%</code>, <code>S 40%</code>, <code>M 20%</code>) nel <strong>Template Fogli ufficiale</strong> di Classroom (o inseriscili in <em>Crea griglia</em>).</li>
+            <li>Clicca <strong><code>+ Griglia → Importa da Fogli</code></strong>: la classe vede i criteri <strong>prima</strong> di consegnare!</li>
+          </ol>
+          <button type="button" class="step-open-btn" onclick="openStepModal('modal-cr-griglia', this)">🔍 Guida Passo-Passo: Template Fogli</button>
         </div>
-        <div class="card highlight-green">
-          <h2>💬 2. Banca Commenti (<em>Comment Bank</em>)</h2>
-          <p>Apri un compito consegnato in Classroom → barra destra → icona <strong>Banca commenti</strong> → <strong>+ Aggiungi alla banca</strong>.</p>
-          <p style="margin-top:0.45rem;">Incolla i feedback <code>🌟-🔍-🚀</code> di Gemini: correggendo, ti basterà digitare <code>#</code> per applicarli in <strong>1 clic</strong>!</p>
+
+        <!-- CARD 2: BANCA COMMENTI -->
+        <div class="step-card step-green">
+          <div class="step-card-top">
+            <span class="step-num">2 · In correzione</span>
+            <span class="step-time">1 clic con #</span>
+          </div>
+          <h2>💬 Usare la Banca Commenti (<code>#</code>)</h2>
+          <ol style="padding-left:1.25rem; gap:0.35rem; font-size:0.9rem; color:var(--muted); flex:1;">
+            <li>In <strong>Classroom</strong> apri un elaborato consegnato (Docs o PDF) nella vista <strong>Valutazione</strong>.</li>
+            <li>Nella <strong>barra laterale destra</strong> clicca l'icona <strong>💬 Banca commenti → <code>+ Aggiungi alla banca</code></strong>.</li>
+            <li>Incolla i feedback <code>🌟-🔍-🚀</code> creati con Gemini (uno per errore tipico di <code>K</code>, <code>S</code>, <code>M</code>).</li>
+            <li>Correggendo: seleziona una frase → <strong><code>+ Commento</code></strong> → digita <strong><code>#</code></strong> → applica il feedback in <strong>1 clic</strong>!</li>
+          </ol>
+          <button type="button" class="step-open-btn" onclick="openStepModal('modal-cr-commenti', this)">🔍 Guida Passo-Passo: Trucco del #</button>
         </div>
-        <div class="card highlight-purple">
-          <h2>🗣️ 3. Autovalutazione Studente (3 min)</h2>
-          <p>Allega in fondo alla verifica le <strong>4 domande in prima persona</strong> (11–14 anni):</p>
-          <ul style="margin-top:0.35rem; font-size:0.9rem;">
-            <li><em>Cosa ho capito bene?</em> (<code>K</code>)</li>
-            <li><em>Dove mi sono bloccato?</em> (<code>S</code>)</li>
-            <li><em>Come ho usato gli aiuti?</em> (<code>M</code>)</li>
-            <li><em>Il mio prossimo passo?</em> (<code>M</code>)</li>
-          </ul>
+
+        <!-- CARD 3: AUTOVALUTAZIONE -->
+        <div class="step-card step-purple">
+          <div class="step-card-top">
+            <span class="step-num">3 · Fine verifica</span>
+            <span class="step-time">3 minuti</span>
+          </div>
+          <h2>🗣️ Autovalutazione Studente (No Voto)</h2>
+          <ol style="padding-left:1.25rem; gap:0.35rem; font-size:0.9rem; color:var(--muted); flex:1;">
+            <li><strong>Dove:</strong> riquadro finale in fondo alla verifica cartacea o ultima sezione del Google Doc.</li>
+            <li><strong>Quando:</strong> negli <strong>ultimi 3 minuti</strong> della prova (chiarendo che <strong>non fa media</strong> nel voto).</li>
+            <li><strong>4 domande (1ª persona):</strong> cosa ho capito (<code>K</code>), dove mi sono bloccato (<code>S</code>), quali aiuti ho usato (<code>M</code>), prossimo passo (<code>M</code>).</li>
+            <li><strong>Utilità:</strong> ti mostra subito dove agganciare il tuo feedback <code>🚀 Next Step</code>.</li>
+          </ol>
+          <button type="button" class="step-open-btn" onclick="openStepModal('modal-cr-autoval', this)">📋 Apri &amp; Copia Scheda Studente</button>
         </div>
       </div>
     </section>
@@ -1016,6 +1043,105 @@ Articola la prova in 4 quesiti lungo la scala LOTS -&gt; HOTS:
       <div class="step-modal-footer">
         <div class="step-modal-nav">
           <button type="button" onclick="switchStepModal('modal-ex-28')">◀ #28 Ed. Fisica</button>
+        </div>
+        <div class="step-modal-nav">
+          <button type="button" onclick="closeStepModal()">✕ Chiudi</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPUP MODALI GUIDE PASSO-PASSO SLIDE 8 (CLASSROOM & AUTOVALUTAZIONE) -->
+  <div id="modal-cr-griglia" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-cr-griglia" aria-hidden="true">
+    <div class="step-modal-dialog">
+      <div class="step-modal-header">
+        <div class="step-modal-title-wrap">
+          <span class="step-modal-kicker">Slide 8 · Guida Passo-Passo 1 di 3 · Google Classroom</span>
+          <h3 id="modal-title-cr-griglia">📊 Come Importare la Rubrica KSM in Google Classroom Senza Errori</h3>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+      </div>
+      <div class="step-modal-body">
+        <div class="trainer-note" style="margin-top:0; border-color:var(--accent-amber); color:#fde68a;">
+          ⚠️ <strong>Perché il Foglio esportato da Gemini dà errore in Classroom?</strong> Perché Google Classroom richiede una struttura rigida di righe/celle (<em>Titolo criterio, Descrizione, Punti, Titolo livello, Descrizione livello</em>) diversa da una normale tabella!
+        </div>
+        <ol>
+          <li><strong>Passo 1 — Esporta da Gemini per archivio:</strong> clicca <strong>Esporta in Fogli</strong> sotto la Rubrica KSM generata da Gemini e fai l'audit (zero avverbi vaghi, pesi <code>40 / 40 / 20</code>, clausola PDP/PEI).</li>
+          <li><strong>Passo 2 — Come ottenere il Template ufficiale in 30 secondi:</strong> in <strong>Google Classroom → Lavori del corso → Crea → Compito</strong>, clicca <strong><code>+ Griglia → Crea griglia</code></strong>, inserisci un solo criterio fittizio, salva, riapri la griglia → <code>⋮ → Esporta in Fogli</code>. Ora hai su Drive il <strong>Template ufficiale</strong> riutilizzabile tutto l'anno!</li>
+          <li><strong>Passo 3 — Popola i 3 criteri KSM:</strong> nel Template incolla i 3 criteri validati (es. <code>K · Conoscenze — max 4 pt</code>, <code>S · Abilità — max 4 pt</code>, <code>M · Metacognizione — max 2 pt</code> → totale <code>10 punti</code>) con i 4 livelli.</li>
+          <li><strong>Passo 4 — Importa nel compito:</strong> in Classroom clicca <strong><code>+ Griglia → Importa da Fogli</code></strong> e seleziona il Template compilato. Gli studenti vedranno la griglia <strong>prima della consegna</strong> e, correggendo, ti basterà cliccare sui riquadri dei livelli per calcolare il punteggio automaticamente!</li>
+        </ol>
+      </div>
+      <div class="step-modal-footer">
+        <span style="font-size:0.84rem; color:var(--muted);">💡 In alternativa, per 3 soli criteri K-S-M, puoi fare copia-incolla direttamente in <code>+ Griglia → Crea griglia</code> (2 minuti).</span>
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-cr-commenti')">2. Banca Commenti ▶</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-cr-commenti" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-cr-commenti" aria-hidden="true">
+    <div class="step-modal-dialog">
+      <div class="step-modal-header">
+        <div class="step-modal-title-wrap">
+          <span class="step-modal-kicker">Slide 8 · Guida Passo-Passo 2 di 3 · Correzione Rapida</span>
+          <h3 id="modal-title-cr-commenti">💬 Come Usare la Banca Commenti (Comment Bank) con il Tasto <code>#</code></h3>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+      </div>
+      <div class="step-modal-body">
+        <ol>
+          <li><strong>Passo 1 — Apri un compito consegnato:</strong> in Classroom vai su <strong>Lavori del corso → Visualizza istruzioni → Lavoro degli studenti</strong> e clicca sul file (Google Documenti o PDF) di uno studente per aprire la finestra di <strong>Valutazione</strong>.</li>
+          <li><strong>Passo 2 — Apri la Banca commenti:</strong> nella striscia di icone all'estrema destra (sotto la spunta di valutazione), clicca l'icona del <strong>fumetto con righe (Banca commenti)</strong>.</li>
+          <li><strong>Passo 3 — Carica i feedback di Gemini:</strong> clicca <strong><code>+ Aggiungi alla banca</code></strong> e incolla i 3–6 feedback <code>🌟-🔍-🚀</code> generati con Gemini (un feedback per riga, es. iniziando con una parola-chiave come <code>[K]</code>, <code>[S-cateto]</code>, <code>[M-connettivi]</code>).</li>
+          <li><strong>Passo 4 — Richiama in 1 clic col tasto <code>#</code>:</strong> evidenzia un punto dell'elaborato dello studente → clicca l'icona <strong><code>+ Aggiungi commento</code></strong> → digita <strong><code>#</code></strong> seguito da una parola (es. <code>#cateto</code>): Classroom ti propone subito il commento pronto! Personalizza 1 dettaglio (es. il nome o la riga) e clicca <strong>Commenta</strong>.</li>
+        </ol>
+        <div class="trainer-note" style="margin-top:0; border-color:var(--accent-green); color:#bbf7d0;">
+          ✅ <strong>Risparmio reale di tempo:</strong> la Banca commenti è legata al tuo account docente e resta disponibile in <strong>tutte le tue classi</strong> per l'intero anno scolastico!
+        </div>
+      </div>
+      <div class="step-modal-footer">
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-cr-griglia')">◀ 1. Template Griglia</button>
+        </div>
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-cr-autoval')">3. Autovalutazione ▶</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-cr-autoval" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-cr-autoval" aria-hidden="true">
+    <div class="step-modal-dialog">
+      <div class="step-modal-header">
+        <div class="step-modal-title-wrap">
+          <span class="step-modal-kicker">Slide 8 · Guida Passo-Passo 3 di 3 · Scheda Pronta per 11–14 Anni</span>
+          <h3 id="modal-title-cr-autoval">🗣️ Mini-Scheda di Autovalutazione Studente (Da Incollare in Fondo alla Verifica)</h3>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+      </div>
+      <div class="step-modal-body">
+        <div class="trainer-note" style="margin-top:0;">
+          <strong>Come usarla in classe:</strong> lasciala come ultimo riquadro della verifica (su carta o Google Documenti). Concedi gli <strong>ultimi 3 minuti</strong> e ripeti sempre ad alta voce: <em>"Queste 4 righe non cambiano il voto: mi servono per capire come aiutarti meglio la prossima volta!"</em>
+        </div>
+        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Scheda Autovalutazione</button>--- MINI-SCHEDA DI AUTOVALUTAZIONE (3 minuti · NON fa media nel voto) ---
+
+1. [K · Cosa so] L'argomento o l'esercizio che oggi ho capito meglio è:
+   ____________________________________________________________________
+
+2. [S · Come lavoro] Il passaggio in cui ho fatto più fatica o mi sono bloccato è stato:
+   ____________________________________________________________________
+
+3. [M · I miei aiuti] Gli strumenti che mi hanno aiutato di più (mappa, formulario, parole chiave, schema, tempo extra) sono stati:
+   ____________________________________________________________________
+
+4. [M · Prossimo passo] Per la prossima verifica proverò a fare meglio questo passo concreto:
+   ____________________________________________________________________</div>
+      </div>
+      <div class="step-modal-footer">
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-cr-commenti')">◀ 2. Banca Commenti</button>
         </div>
         <div class="step-modal-nav">
           <button type="button" onclick="closeStepModal()">✕ Chiudi</button>

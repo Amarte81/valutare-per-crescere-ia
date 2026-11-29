@@ -98,13 +98,20 @@ Due strategie operative su Google Gemini:
 
 ---
 
-### SLIDE 8 — Google Classroom Reale (`Template Fogli` & `Banca Commenti`) + Autovalutazione Studente
-1. **📊 Griglia Classroom (`Template Ufficiale`)**: *Esporta in Fogli* da Gemini è perfetto per archivio e stampa; per **`+ Griglia → Importa da Fogli`** in Classroom occorre copiare i 3 criteri validati nel **Template Fogli ufficiale** di Classroom.
-2. **💬 Banca Commenti (*Comment Bank*)**: aprendo un compito consegnato in Classroom → barra destra → **Banca commenti → `+ Aggiungi alla banca`** si salvano i feedback `🌟-🔍-🚀` generati da Gemini; correggendo basta digitare `#` per applicarli con **1 clic**.
-3. **🗣️ Autovalutazione Studente (`3 min`)**: le 4 domande metacognitive in prima persona (`K`, `S`, `M Strategie`, `M Crescita`) da allegare in fondo alla verifica.
+### SLIDE 8 — Come Portare Rubrica, Feedback e Autovalutazione in Classe (3 Momenti Operativi)
+Strutturata in **3 flussi passo-passo** ordinati nel tempo (*Prima della prova · In correzione · Ultimi 3 minuti*), ciascuno con una **Guida Passo-Passo** apribile in popup nella presentazione HTML:
+1. **📊 Flusso 1 — Prima della prova: Portare la Rubrica in Classroom**:
+   * In **Gemini** clicca **Esporta in Fogli** (archivio/stampa);
+   * Nota tecnica: Classroom (`+ Griglia → Importa da Fogli`) accetta solo il suo **Template Fogli ufficiale** (ottenibile in 30" esportando una griglia vuota da Classroom), in cui incollare i 3 criteri `K 40%`, `S 40%`, `M 20%` (oppure inserirli direttamente in `Crea griglia`).
+2. **💬 Flusso 2 — In correzione: Banca Commenti (*Comment Bank*) col tasto `#`**:
+   * Apri un elaborato consegnato in Classroom → vista **Valutazione** → barra laterale destra → icona **Banca commenti → `+ Aggiungi alla banca`**;
+   * Incolla i feedback `🌟-🔍-🚀` di Gemini: mentre correggi, seleziona un passo → `+ Commento` → digita **`#`** per applicare il feedback in **1 clic** (adattando 1 dettaglio per lo studente).
+3. **🗣️ Flusso 3 — Fine verifica (3 minuti): Scheda di Autovalutazione Studente (No Voto)**:
+   * Riquadro finale in fondo alla verifica cartacea o al Google Doc, compilato negli ultimi 3 minuti chiarendo che **non fa media**;
+   * 4 domande in 1ª persona (`K` cosa ho capito, `S` dove mi sono bloccato, `M` quali aiuti mi sono serviti, `M` prossimo passo) — *scheda già pronta e copiabile nel popup della slide*.
 
 > 🎤 **Cosa è importante dire a voce e mostrare live (10 min)**:  
-> *"Due trucchi reali di Google Classroom che vi fanno risparmiare ore: primo, ricordate che Classroom importa da Fogli solo se usate il suo Template ufficiale; secondo, usate la **Banca Commenti** — vi basta copiare una volta i 3 feedback generati oggi da Gemini e, mentre correggete i compiti della classe, digitate `#` e li inserite in un secondo!"*
+> *"Questa slide risponde a tre domande praticissime: **prima** della prova come metto la rubrica in Classroom senza errori di formato? **Durante** la correzione come applico i feedback di Gemini senza riscriverli 25 volte? E **negli ultimi 3 minuti** della verifica come attivo il ragazzo con l'autovalutazione? Clicchiamo sui pulsanti `🔍 Guida Passo-Passo` sotto ciascuna card: nella terza trovate già la Mini-Scheda Studente pronta da copiare in fondo alle vostre verifiche!"*
 
 ---
 
