@@ -1,234 +1,100 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VALUTARE PER CRESCERE — Incontro 4 (Presentazione d'Aula PC & Animazioni)</title>
+  <title>VALUTARE PER CRESCERE — Incontro 4 di 5 (4 ore · Presentazione d'Aula)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lexend:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/presentazione.css" />
   <style>
     :root {
       --scale: 0.85;
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --text: #0f172a;
-      --muted: #334155;
-      --border: #cbd5e1;
-      --blue: #0369a1;
-      --blue-bg: #e0f2fe;
-      --green: #15803d;
-      --green-bg: #dcfce7;
-      --amber: #b45309;
-      --amber-bg: #fef3c7;
-      --purple: #6d28d9;
-      --purple-bg: #f3e8ff;
-      --red: #b91c1c;
-      --red-bg: #fee2e2;
-      --bar-bg: #0f172a;
-      --bar-text: #ffffff;
+      --surface: var(--card);
+      --blue: var(--accent);
+      --green: var(--accent-green);
+      --green-bg: rgba(74, 222, 128, 0.14);
     }
-    body.dark {
-      --bg: #0b1120;
-      --surface: #1e293b;
-      --text: #ffffff;
-      --muted: #e2e8f0;
-      --border: #475569;
-      --blue: #38bdf8;
-      --blue-bg: #0c4a6e;
-      --green: #4ade80;
-      --green-bg: #14532d;
-      --amber: #fbbf24;
-      --amber-bg: #78350f;
-      --purple: #c084fc;
-      --purple-bg: #4c1d95;
-      --red: #f87171;
-      --red-bg: #7f1d1d;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Atkinson Hyperlegible', 'Lexend', system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      height: 100vh;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      line-height: 1.42;
-    }
-    header {
-      background: var(--bar-bg);
-      color: var(--bar-text);
-      padding: 0.5rem 1.2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      flex-shrink: 0;
-    }
-    .brand { display: flex; align-items: center; gap: 0.65rem; font-weight: 700; font-size: 1rem; }
-    .pill {
-      padding: 0.25rem 0.75rem;
-      border-radius: 999px;
-      font-size: 0.88rem;
-      font-weight: 700;
-      background: #1e293b;
-      color: #38bdf8;
-      border: 2px solid #38bdf8;
-    }
-    .pill.b1 { color: #4ade80; border-color: #4ade80; }
-    .pill.b2 { color: #38bdf8; border-color: #38bdf8; }
-    .pill.pausa { color: #fbbf24; border-color: #fbbf24; }
-    .controls { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
-    .controls button, .controls select {
-      font-family: inherit;
-      background: #1e293b;
-      color: #ffffff;
-      border: 2px solid #475569;
-      padding: 0.45rem 0.85rem;
-      border-radius: 0.55rem;
-      cursor: pointer;
-      font-size: 0.95rem;
-      font-weight: 700;
-      min-height: 40px;
-    }
-    .controls button:hover, .controls select:hover { background: #334155; border-color: #38bdf8; }
-    .nav-touch { background: #0284c7 !important; border-color: #38bdf8 !important; padding: 0.45rem 1.15rem !important; font-size: 1.05rem !important; }
-    #progress-container { width: 100%; height: 6px; background: #1e293b; flex-shrink: 0; }
-    #progress-bar { height: 100%; background: #0284c7; width: 6%; transition: width 0.25s ease; }
-
-    main {
-      flex: 1;
-      overflow-y: auto;
-      padding: 1.4rem 2.2rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .slide { display: none; width: 100%; max-width: 1320px; margin: auto; animation: slideIn 0.3s ease; }
-    @keyframes slideIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
     .kicker {
-      font-family: 'Lexend', sans-serif;
-      font-size: calc(1.05rem * var(--scale));
-      font-weight: 800;
+      font-size: 0.9rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      color: var(--blue);
-      margin-bottom: 0.35rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.3rem;
     }
-    h1 {
-      font-family: 'Lexend', sans-serif;
-      font-size: calc(2.6rem * var(--scale));
-      font-weight: 800;
-      color: var(--text);
-      line-height: 1.18;
-      margin-bottom: 1.1rem;
-      border-bottom: 4px solid var(--blue);
-      padding-bottom: 0.55rem;
-    }
-    h2 {
-      font-family: 'Lexend', sans-serif;
-      font-size: calc(1.62rem * var(--scale));
-      font-weight: 700;
-      margin-bottom: 0.65rem;
-      color: var(--blue);
-    }
-    p, li { font-size: calc(1.52rem * var(--scale)); color: var(--text); }
-    ul, ol { padding-left: 1.6rem; display: flex; flex-direction: column; gap: 0.7rem; }
-    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.35rem; margin-top: 0.8rem; }
-    .card {
-      background: var(--surface);
-      border: 3px solid var(--border);
-      border-radius: 1rem;
-      padding: 1.3rem 1.55rem;
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.07);
-    }
-    .card.blue { border-left: 10px solid var(--blue); }
-    .card.green { border-left: 10px solid var(--green); }
-    .card.amber { border-left: 10px solid var(--amber); }
-    .card.purple { border-left: 10px solid var(--purple); }
-    .card.red { border-left: 10px solid var(--red); }
-    .card.green h2 { color: var(--green); }
-    .card.amber h2 { color: var(--amber); }
-    .card.purple h2 { color: var(--purple); }
-    .card.red h2 { color: var(--red); }
-
-    .callout {
-      margin-top: 1rem;
-      padding: 0.95rem 1.35rem;
-      border-radius: 0.85rem;
-      background: var(--blue-bg);
-      border: 3px solid var(--blue);
-      font-size: calc(1.42rem * var(--scale));
-      font-weight: 700;
-    }
-    .callout.green { background: var(--green-bg); border-color: var(--green); }
-    .callout.amber { background: var(--amber-bg); border-color: var(--amber); }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 0.75rem;
-      background: var(--surface);
-      border: 3px solid var(--border);
-      border-radius: 0.85rem;
-      overflow: hidden;
-    }
-    th, td {
-      padding: 0.8rem 1.1rem;
-      text-align: left;
+    .slide > h1 {
+      margin-bottom: 1.25rem;
       border-bottom: 2px solid var(--border);
-      font-size: calc(1.36rem * var(--scale));
+      padding-bottom: 0.85rem;
     }
-    th { background: var(--blue); color: #ffffff; font-family: 'Lexend', sans-serif; font-weight: 700; }
-    code {
-      font-family: 'Atkinson Hyperlegible', monospace;
-      font-weight: 700;
-      background: var(--blue-bg);
-      color: var(--blue);
-      padding: 0.1rem 0.4rem;
-      border-radius: 0.35rem;
-    }
-    a { color: var(--blue); font-weight: 700; text-decoration: underline; }
-    .big-copy-btn {
+    .ex-btn {
+      margin-top: 0.4rem;
       display: inline-flex;
       align-items: center;
-      gap: 0.5rem;
-      margin-top: 0.95rem;
-      padding: 0.85rem 1.55rem;
-      font-family: 'Lexend', sans-serif;
-      font-size: calc(1.28rem * var(--scale));
+      gap: 0.35rem;
+      background: rgba(56, 189, 248, 0.14);
+      color: #7dd3fc;
+      border: 1.5px solid #38bdf8;
+      border-radius: 0.45rem;
+      padding: 0.35rem 0.72rem;
+      font-family: inherit;
+      font-size: 0.88rem;
       font-weight: 700;
-      background: var(--blue);
-      color: #ffffff;
-      border: none;
-      border-radius: 0.75rem;
       cursor: pointer;
     }
-    .hidden-prompt { display: none; }
-    .pause-box {
-      text-align: center;
-      padding: 3rem 2rem;
-      background: var(--amber-bg);
-      border: 6px solid var(--amber);
-      border-radius: 1.5rem;
+    .ex-btn:hover { background: #38bdf8; color: #020617; }
+    .cols-preview {
+      margin-top: 0.85rem;
+      background: #020617;
+      border: 1px solid var(--border);
+      border-radius: 0.8rem;
+      padding: 0.8rem 1rem;
     }
-    .pause-box h1 { border: none; font-size: calc(3.5rem * var(--scale)); color: var(--amber); margin-bottom: 0.8rem; }
+    .cols-preview-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--accent-amber);
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .cols-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.42rem;
+    }
+    .col-chip {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 0.45rem;
+      padding: 0.26rem 0.62rem;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .col-chip strong { color: var(--accent); }
+    .col-chip.key-col {
+      border-color: var(--accent-green);
+      background: rgba(74, 222, 128, 0.12);
+    }
+    .col-chip.key-col strong { color: var(--accent-green); }
 
-    /* Mockups & SVG Animations */
+    /* Mockups & SVG Animations (Slide 8 & 9) */
     .ui-mockup {
       background: var(--surface);
-      border: 3px solid var(--border);
+      border: 2px solid var(--border);
       border-radius: 1rem;
       overflow: hidden;
-      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      box-shadow: 0 8px 24px rgba(2, 6, 23, 0.4);
     }
     .ui-top {
       background: #673ab7;
       color: #ffffff;
       padding: 0.55rem 1.1rem;
       font-weight: 700;
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -237,9 +103,9 @@
       display: inline-block;
       background: #15803d;
       color: #ffffff;
-      padding: 0.3rem 0.75rem;
+      padding: 0.28rem 0.72rem;
       border-radius: 0.45rem;
-      font-weight: 800;
+      font-weight: 700;
       animation: pulse 1.5s infinite;
     }
     @keyframes pulse {
@@ -253,24 +119,33 @@
     @keyframes dashMove {
       to { stroke-dashoffset: -28; }
     }
+    .callout {
+      margin-top: 1rem;
+      padding: 0.85rem 1.2rem;
+      border-radius: 0.75rem;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid var(--accent);
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+    .callout.green {
+      background: rgba(74, 222, 128, 0.12);
+      border-color: var(--accent-green);
+    }
   </style>
 </head>
-<body class="dark">
+<body>
   <header>
     <div class="brand">
-      <span>📺 LIM · Incontro 4 di 5 (4h)</span>
-      <span id="block-badge" class="pill b1">Blocco 1 · Area 1 (00:00–01:50)</span>
+      <span>🎓 VALUTARE PER CRESCERE · Incontro 4 di 5 (4h)</span>
+      <span id="block-badge" class="badge b1">Blocco 1 · Area 1 (00:00–01:50)</span>
     </div>
     <div class="controls">
-      <button onclick="changeScale(-0.1)" title="Riduci testo">A−</button>
-      <button onclick="resetScale()" title="Ripristina testo">100%</button>
-      <button onclick="changeScale(0.1)" title="Ingrandisci testo">A+</button>
-      <button id="theme-btn" onclick="toggleTheme()" title="Cambia contrasto Chiaro/Scuro">☀️ Chiaro (LIM)</button>
-      <button class="nav-touch" onclick="prevSlide()">◀ Prec</button>
-      <select id="slide-select" onchange="jumpToSlide(this.value)" aria-label="Vai alla slide"></select>
-      <span id="counter" class="pill">1 / 14</span>
-      <button class="nav-touch" onclick="nextSlide()">Succ ▶</button>
-      <button onclick="toggleFullScreen()">⛶</button>
+      <button id="prev-btn" onclick="prevSlide()" title="Slide precedente (Freccia Sinistra)">◀ Prec</button>
+      <select id="slide-select" onchange="jumpToSlide(this.value)" aria-label="Seleziona slide"></select>
+      <span id="counter" class="badge">Slide 1 / 14</span>
+      <button id="next-btn" onclick="nextSlide()" title="Slide successiva (Freccia Destra / Spazio)">Succ ▶</button>
+      <button onclick="toggleFullScreen()" title="Schermo intero">⛶ Schermo Intero</button>
     </div>
   </header>
   <div id="progress-container"><div id="progress-bar"></div></div>
@@ -278,21 +153,23 @@
   <main>
     <!-- SLIDE 1 -->
     <section class="slide" data-block="Blocco 1 · Area 1 (00:00–01:50)" data-badge="b1" data-title="1. Incontro 4: Area 1 + Area 2">
-      <div class="kicker">Incontro 4 di 5 (4 ore) · Area 1 (2/20) + Area 2 (2/20)</div>
-      <h1>Progettare Domande con l'IA & Quiz Digitali</h1>
+      <div class="slide-header">
+        <div class="slide-kicker">Incontro 4 di 5 (4 ore) · Area 1 (2/20) + Area 2 (2/20)</div>
+        <h1>Progettare Domande con l'IA &amp; Quiz Digitali</h1>
+      </div>
       <div class="grid-2">
-        <div class="card green">
+        <div class="card highlight-green">
           <h2>🎯 Cosa costruiamo oggi</h2>
           <ul>
-            <li><strong>Blocco 1 (Area 1)</strong>: Banca di 10–12 quesiti inclusivi LOTS → HOTS esportata in <strong>Google Fogli</strong> (<em>Fase 4A</em>).</li>
+            <li><strong>Blocco 1 (Area 1)</strong>: Banca di <strong>10 quesiti inclusivi</strong> LOTS → HOTS esportata in <strong>Google Fogli</strong> (<em>Fase 4A</em>).</li>
             <li><strong>Blocco 2 (Area 2)</strong>: <strong>Google Modulo Quiz</strong> con feedback automatico, immagini e <strong>ramificazione</strong> + Wordwall/Quizizz (<em>Fase 4B</em>).</li>
           </ul>
         </div>
-        <div class="card amber">
+        <div class="card highlight-amber">
           <h2>⏱️ Scansione delle 4 Ore</h2>
           <ul>
             <li><strong><code>00:00 – 01:50</code></strong> · Blocco 1 (110' · Area 1)</li>
-            <li><strong><code>01:50 – 02:10</code></strong> · ☕ <strong>PAUSA (20')</strong></li>
+            <li><strong><code>01:50 – 02:10</code></strong> · ☕ <strong>PAUSA CENTRALE (20')</strong></li>
             <li><strong><code>02:10 – 04:00</code></strong> · Blocco 2 (110' · Area 2)</li>
           </ul>
         </div>
@@ -301,22 +178,24 @@
 
     <!-- SLIDE 2 -->
     <section class="slide" data-block="Blocco 1 · Area 1 (00:00–01:50)" data-badge="b1" data-title="2. Le 4 Regole d'Oro dei Quiz Inclusivi">
-      <div class="kicker">Area 1 · Docimologia & Inclusione (BES / DSA / NAI)</div>
-      <h1>4 Regole da Imporre a Gemini nei Quiz</h1>
+      <div class="slide-header">
+        <div class="slide-kicker">Area 1 · Docimologia &amp; Inclusione (BES / DSA / NAI)</div>
+        <h1>4 Regole da Imporre a Gemini nei Quiz</h1>
+      </div>
       <div class="grid-2">
-        <div class="card blue">
+        <div class="card highlight-blue">
           <h2>1️⃣ Zero Doppie Negazioni</h2>
-          <p>Vietato chiedere <em>"Quale NON è..."</em>: raddoppia il carico sulla memoria di lavoro.</p>
+          <p>Vietato chiedere <em>"Quale frase NON è scorretta?"</em> (o <em>"Quale NON è estranea..."</em>): raddoppia il carico sulla memoria di lavoro.</p>
         </div>
-        <div class="card green">
+        <div class="card highlight-green">
           <h2>2️⃣ 3 Opzioni Brevi (A, B, C)</h2>
           <p>Della stessa lunghezza: riduce del 25% la fatica di lettura per gli alunni con dislessia.</p>
         </div>
-        <div class="card purple">
+        <div class="card highlight-purple">
           <h2>3️⃣ Distrattori Diagnostici</h2>
           <p>Basati su <strong>errori di concetto</strong>, MAI su lettere invertite o trabocchetti ortografici!</p>
         </div>
-        <div class="card amber">
+        <div class="card highlight-amber">
           <h2>4️⃣ Niente "Tutte le precedenti"</h2>
           <p>Ogni opzione errata deve intercettare una specifica misconcezione per dare un feedback mirato.</p>
         </div>
@@ -325,12 +204,14 @@
 
     <!-- SLIDE 3 (MOCKUP VISUALE CONFRONTO QUESITO) -->
     <section class="slide" data-block="Blocco 1 · Area 1 (00:00–01:50)" data-badge="b1" data-title="3. Visualizzazione: Quesito Barriera vs Inclusivo">
-      <div class="kicker">Confronto Visivo · Esempio #12 (Inglese Past Simple)</div>
-      <h1>Schermata a Confronto: Barriera vs Inclusivo</h1>
+      <div class="slide-header">
+        <div class="slide-kicker">Confronto Visivo · Esempio #12 (Inglese Past Simple)</div>
+        <h1>Schermata a Confronto: Barriera vs Inclusivo</h1>
+      </div>
       <div class="grid-2">
-        <div class="card red">
+        <div class="card highlight-red">
           <h2>❌ Quesito con Barriere (Penalizza DSA)</h2>
-          <p style="font-weight:700; margin-bottom:0.5rem;">"Quale tra le seguenti frasi al Past Simple NON è scritta in modo non corretto?"</p>
+          <p style="font-weight:700; margin-bottom:0.55rem;">"Quale tra le seguenti frasi al Past Simple NON è scritta in modo non corretto?"</p>
           <ul>
             <li>A) Yesterday I went to London</li>
             <li>B) Yesterday I <strong>wnet</strong> to London <em>(trabocchetto dislessia!)</em></li>
@@ -338,10 +219,10 @@
             <li>D) Nessuna delle precedenti</li>
           </ul>
         </div>
-        <div class="card green">
+        <div class="card highlight-green">
           <h2>✅ Quesito Inclusivo (Gemini R-C-N-A-F)</h2>
-          <p style="font-weight:700; margin-bottom:0.3rem;">"Scegli la frase corretta per dire: <em>Ieri non sono andato a scuola</em>."</p>
-          <p style="font-size:1.2rem; color:var(--blue); margin-bottom:0.5rem;">💡 <em>Suggerimento: dopo DIDN'T il verbo torna alla forma base!</em></p>
+          <p style="font-weight:700; margin-bottom:0.35rem;">"Scegli la frase corretta per dire: <em>Ieri non sono andato a scuola</em>."</p>
+          <p style="color:var(--accent); font-size:0.98rem; margin-bottom:0.55rem;">💡 <em>Suggerimento: dopo DIDN'T il verbo torna alla forma base!</em></p>
           <ul>
             <li>🟢 <strong>A) Yesterday I didn't go to school</strong></li>
             <li>⚪ B) Yesterday I didn't went to school <em>(errore grammaticale reale)</em></li>
@@ -353,11 +234,13 @@
 
     <!-- SLIDE 4 -->
     <section class="slide" data-block="Blocco 1 · Area 1 (00:00–01:50)" data-badge="b1" data-title="4. Quiz a Scelta Multipla di Livello HOTS">
-      <div class="kicker">Superare il Solo "Ricordare" con Gemini Thinking</div>
-      <h1>Come Creare Quiz a Crocette di Livello HOTS</h1>
+      <div class="slide-header">
+        <div class="slide-kicker">Superare il Solo "Ricordare" con Gemini Thinking</div>
+        <h1>Come Creare Quiz a Crocette di Livello HOTS</h1>
+      </div>
       <table>
         <thead>
-          <tr><th>Quota Banca</th><th>Livello A&K</th><th>Tipologia di Quesito a 3 Opzioni (A, B, C)</th></tr>
+          <tr><th>Quota Banca</th><th>Livello A&amp;K</th><th>Tipologia di Quesito a 3 Opzioni (A, B, C)</th></tr>
         </thead>
         <tbody>
           <tr><td><strong>40% (4 item)</strong></td><td><strong>LOTS</strong> <code>[A1, B2]</code></td><td>Comprensione di concetti chiave e relazioni causa-effetto dirette.</td></tr>
@@ -369,21 +252,43 @@
 
     <!-- SLIDE 5 -->
     <section class="slide" data-block="Blocco 1 · Area 1 (00:00–01:50)" data-badge="b1" data-title="5. I 6 Esempi Pronti (Incontro 4)">
-      <div class="kicker">Ricettario dei 30 Esempi · Clicca per Aprire il Prompt</div>
-      <h1>6 Modelli Pronti per il Laboratorio dell'Incontro 4</h1>
+      <div class="slide-header">
+        <div class="slide-kicker">Ricettario dei 30 Esempi · Clicca per Aprire e Copiare il Prompt</div>
+        <h1>6 Modelli Pronti per il Laboratorio dell'Incontro 4</h1>
+      </div>
       <div class="grid-2">
-        <div class="card blue">
+        <div class="card highlight-blue">
+          <h2>📘 Area Linguistica &amp; Matematica</h2>
           <ul>
-            <li>📘 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-06" target="_blank">#06 Italiano (1ª) ↗</a> · Banca Quiz Lessico & Figurato</li>
-            <li>📐 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-09" target="_blank">#09 Matematica (3ª) ↗</a> · Equazioni + <em>Trova l'errore</em></li>
-            <li>📐 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-10" target="_blank">#10 Matematica (2ª) ↗</a> · Modulo Ramificato Percentuali</li>
+            <li>
+              <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-06" target="_blank">#06 Italiano (1ª) ↗</a> · Banca Quiz Lessico &amp; Figurato<br/>
+              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-06', this)">📋 Apri &amp; Copia Prompt #06</button>
+            </li>
+            <li>
+              <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-09" target="_blank">#09 Matematica (3ª) ↗</a> · Equazioni + <em>Trova l'errore</em><br/>
+              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-09', this)">📋 Apri &amp; Copia Prompt #09</button>
+            </li>
+            <li>
+              <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-10" target="_blank">#10 Matematica (2ª) ↗</a> · Modulo Ramificato Percentuali<br/>
+              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-10', this)">📋 Apri &amp; Copia Prompt #10</button>
+            </li>
           </ul>
         </div>
-        <div class="card green">
+        <div class="card highlight-green">
+          <h2>🌍 Lingue Straniere &amp; Geografia</h2>
           <ul>
-            <li>🇬🇧 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-12" target="_blank">#12 Inglese (2ª) ↗</a> · Past Simple (Zero trappole DSA)</li>
-            <li>🌍 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-17" target="_blank">#17 Geografia (2ª) ↗</a> · Quiz Visivo Europa con Carte</li>
-            <li>🇪🇸 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-21" target="_blank">#21 2ª Lingua (2ª) ↗</a> · Dialoghi Situazionali (Wordwall)</li>
+            <li>
+              <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-12" target="_blank">#12 Inglese (2ª) ↗</a> · Past Simple (Zero trappole DSA)<br/>
+              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-12', this)">📋 Apri &amp; Copia Prompt #12</button>
+            </li>
+            <li>
+              <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-17" target="_blank">#17 Geografia (2ª) ↗</a> · Quiz Visivo Europa con Carte<br/>
+              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-17', this)">📋 Apri &amp; Copia Prompt #17</button>
+            </li>
+            <li>
+              <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-21" target="_blank">#21 2ª Lingua (2ª) ↗</a> · Dialoghi Situazionali (Wordwall)<br/>
+              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-21', this)">📋 Apri &amp; Copia Prompt #21</button>
+            </li>
           </ul>
         </div>
       </div>
@@ -391,36 +296,59 @@
 
     <!-- SLIDE 6 -->
     <section class="slide" data-block="Blocco 1 · Area 1 (00:00–01:50)" data-badge="b1" data-title="6. Lavoro 4 - Fase 4A (Banca Quesiti in Fogli)">
-      <div class="kicker">🛠️ LAVORO PRATICO 4 · FASE 4A (50 Minuti · Area 1)</div>
-      <h1>Genera la Banca di 10 Quesiti in Google Fogli</h1>
-      <div class="card blue">
+      <div class="slide-header">
+        <div class="slide-kicker">🛠️ LAVORO PRATICO 4 · FASE 4A (50 Minuti · Area 1)</div>
+        <h1>Genera la Banca di 10 Quesiti in Google Fogli</h1>
+      </div>
+      <div class="card highlight-blue">
         <ol>
-          <li>Apri <strong>Google Gemini (<em>Thinking</em>)</strong> e incolla il <strong>Prompt Template 4A</strong> col pulsante qui sotto.</li>
-          <li>Verifica la tabella a 9 colonne (inclusi <strong>Suggerimento</strong> e <strong>Feedback Formativo</strong>).</li>
+          <li>Apri <strong>Google Gemini (<em>Thinking</em>)</strong>, espandi o copia il <strong>Prompt Template 4A</strong> qui sotto e personalizza classe, materia e argomento.</li>
+          <li>Verifica che Gemini restituisca tutte le <strong>9 colonne</strong> mostrate nello schema qui sotto.</li>
           <li>Clicca su <strong>"Esporta in Fogli"</strong> e salva in <code>04_Incontro4_Banca_Quesiti_e_Quiz_Digitale</code>.</li>
         </ol>
-        <button class="big-copy-btn" onclick="copyHiddenPrompt('p4a', this)">📋 Copia Prompt Template 4A (Banca 10 Quesiti per Fogli)</button>
-        <pre id="p4a" class="hidden-prompt">[R - RUOLO] Agisci come esperto di progettazione di test e quiz inclusivi per la Scuola Secondaria di Primo Grado.
+        <div class="cols-preview" role="region" aria-label="Anteprima delle 9 colonne della tabella per Google Fogli">
+          <div class="cols-preview-title">📊 Le 9 Colonne Esatte della Tabella (Pronte per "Esporta in Fogli" → Google Moduli)</div>
+          <div class="cols-chips">
+            <span class="col-chip"><strong>1.</strong> N.</span>
+            <span class="col-chip"><strong>2.</strong> Livello &amp; Codice <code>[A-D][1-6]</code></span>
+            <span class="col-chip"><strong>3.</strong> Testo della Domanda</span>
+            <span class="col-chip"><strong>4.</strong> Opzione A</span>
+            <span class="col-chip"><strong>5.</strong> Opzione B</span>
+            <span class="col-chip"><strong>6.</strong> Opzione C</span>
+            <span class="col-chip"><strong>7.</strong> Risposta Corretta</span>
+            <span class="col-chip key-col"><strong>8.</strong> 💡 Suggerimento (Scaffolding)</span>
+            <span class="col-chip key-col"><strong>9.</strong> 💬 Feedback Formativo</span>
+          </div>
+        </div>
+      </div>
+      <details class="prompt-accordion">
+        <summary>
+          <span>👁️ Prompt Template 4A — Banca di 10 Quesiti Inclusivi per Google Fogli (Clicca per mostrare / nascondere e copiare)</span>
+          <span class="accordion-hint"></span>
+        </summary>
+        <div class="prompt-box"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt 4A</button>[R - RUOLO] Agisci come esperto di progettazione di test e quiz inclusivi per la Scuola Secondaria di Primo Grado.
 [C - CLASSE] Classe [1ª / 2ª / 3ª] media — Materia: [MATERIA] — Argomento: [ARGOMENTO].
 [N - NUCLEI E SCALA LOTS -> HOTS] Genera una banca di 10 quesiti a scelta multipla così distribuiti:
 - 4 quesiti LOTS (1. Ricordare / 2. Comprendere — codice [A1, B2]);
 - 4 quesiti PONTE (3. Applicare / 4. Analizzare tramite brevi casi pratici — codice [C3, B4]);
-- 2 quesiti HOTS (5. Valutare tramite "Individua l'errore nel ragionamento" — codice [C5, D4]).
+- 2 quesiti HOTS (4. Analizzare / 5. Valutare tramite "Individua l'errore nel ragionamento" — codice [C4, C5]).
 [A - ACCESSIBILITÀ BES/DSA/NAI] Rispetta questi vincoli in tutti i quesiti:
-- domande brevi e dirette, ZERO doppie negazioni ("Quale NON è..." è vietato);
+- domande brevi e dirette, ZERO doppie negazioni (es. "Quale NON è scorretta..." è vietato);
 - 3 opzioni di risposta (A, B, C) chiare e della stessa lunghezza: 1 corretta e 2 distrattori plausibili basati su errori frequenti (niente trabocchetti lessicali o ortografici);
 - per ogni quesito aggiungi un breve "Suggerimento / Scaffolding" (senza svelare la risposta) e un "Feedback formativo" che spieghi con tono incoraggiante perché la risposta corretta è giusta e come correggere l'eventuale errore.
-[F - FORMATO DI OUTPUT] Restituisci ESCLUSIVAMENTE una tabella con queste colonne esatte (pronta per "Esporta in Fogli"):
-N. | Livello LOTS/HOTS e Codice [A-D][1-6] | Testo della Domanda | Opzione A | Opzione B | Opzione C | Risposta Corretta | Suggerimento (Scaffolding) | Feedback Formativo per lo Studente</pre>
-      </div>
+[F - FORMATO DI OUTPUT] Restituisci ESCLUSIVAMENTE una tabella con queste 9 colonne esatte (pronta per "Esporta in Fogli"):
+N. | Livello LOTS/HOTS e Codice [A-D][1-6] | Testo della Domanda | Opzione A | Opzione B | Opzione C | Risposta Corretta | Suggerimento (Scaffolding) | Feedback Formativo per lo Studente</div>
+      </details>
+      <div class="timer-widget" data-minutes="50" data-label="Timer Laboratorio Fase 4A"></div>
     </section>
 
     <!-- SLIDE 7 (PAUSA CENTRALE) -->
     <section class="slide" data-block="Pausa Centrale · 01:50–02:10" data-badge="pausa" data-title="7. PAUSA CENTRALE (20 min)">
-      <div class="pause-box">
-        <div class="kicker" style="color:var(--amber);">01:50 – 02:10 · Metà Pomeriggio</div>
-        <h1>☕ PAUSA — 20 Minuti</h1>
-        <p style="font-size:calc(1.7rem * var(--scale)); font-weight:700;">Al rientro: <strong>Area 2 — Quiz Digitali</strong> in Google Moduli (con ramificazione), Wordwall, Quizizz e <strong>Fase 4B</strong>!</p>
+      <div class="card highlight-amber" style="text-align:center; padding:2.6rem 2rem; margin-top:1.5rem;">
+        <div class="slide-kicker">Stacco Ergonomico di Metà Pomeriggio · 01:50 – 02:10</div>
+        <h1 style="font-size:3rem; margin:1rem 0;"><span class="coffee-float">☕</span> PAUSA CENTRALE — 20 Minuti</h1>
+        <p style="font-size:1.3rem; color:var(--muted);">Al rientro (<code>02:10</code>): <strong>Area 2 — Quiz Digitali</strong> in Google Moduli (con ramificazione), Wordwall, Quizizz e <strong>Fase 4B</strong>!</p>
+        <div class="timer-widget" data-minutes="20" data-label="Countdown Pausa Centrale" style="max-width:560px; margin:1.6rem auto 0;"></div>
       </div>
     </section>
 
@@ -492,22 +420,24 @@ N. | Livello LOTS/HOTS e Codice [A-D][1-6] | Testo della Domanda | Opzione A | O
 
     <!-- SLIDE 10 -->
     <section class="slide" data-block="Blocco 2 · Area 2 (02:10–04:00)" data-badge="b2" data-title="10. Wordwall e Quizizz Inclusivi">
-      <div class="kicker">Gamification Accessibile dal tuo Foglio Google</div>
-      <h1>Wordwall e Quizizz: 2 Accorgimenti Fondamentali</h1>
+      <div class="slide-header">
+        <div class="slide-kicker">Gamification Accessibile dal tuo Foglio Google</div>
+        <h1>Wordwall e Quizizz: Gamification Inclusiva</h1>
+      </div>
       <div class="grid-2">
-        <div class="card blue">
-          <h2>🧩 Wordwall (<code>wordwall.net</code>)</h2>
+        <div class="card highlight-blue">
+          <h2>🧩 <a href="https://wordwall.net/it" target="_blank" rel="noopener noreferrer">Wordwall (<code>wordwall.net</code>) ↗</a></h2>
           <ul>
             <li>Copi e incolli 2 colonne dal tuo Foglio Google.</li>
             <li>Con <strong>Cambia formato</strong> trasformi in 1 clic lo stesso quiz in <strong>Abbinamento, Carte o Cloze</strong> (ideale per BES/DSA/NAI).</li>
           </ul>
         </div>
-        <div class="card purple">
-          <h2>🎮 Quizizz (<code>quizizz.com</code>)</h2>
+        <div class="card highlight-purple">
+          <h2>🎮 <a href="https://quizizz.com/" target="_blank" rel="noopener noreferrer">Quizizz (<code>quizizz.com</code>) ↗</a></h2>
           <ul>
             <li>Importa direttamente il file da Google Fogli.</li>
             <li>⏱️ <strong>TIMER OFF</strong>: spegni sempre il timer al millisecondo (che penalizza chi ha dislessia)!</li>
-            <li>🔊 <strong>READ ALOUD ON</strong>: attiva la sintesi vocale.</li>
+            <li>🔊 <strong>READ ALOUD ON</strong>: attiva la sintesi vocale delle domande e opzioni.</li>
           </ul>
         </div>
       </div>
@@ -515,66 +445,80 @@ N. | Livello LOTS/HOTS e Codice [A-D][1-6] | Testo della Domanda | Opzione A | O
 
     <!-- SLIDE 11 -->
     <section class="slide" data-block="Blocco 2 · Area 2 (02:10–04:00)" data-badge="b2" data-title="11. Lavoro 4 - Fase 4B (Google Modulo)">
-      <div class="kicker">🛠️ LAVORO PRATICO 4 · FASE 4B (55 Minuti · Area 2)</div>
-      <h1>Realizza il tuo Google Modulo Quiz Inclusivo</h1>
+      <div class="slide-header">
+        <div class="slide-kicker">🛠️ LAVORO PRATICO 4 · FASE 4B (55 Minuti · Area 2)</div>
+        <h1>Realizza il tuo Google Modulo Quiz Inclusivo</h1>
+      </div>
       <div class="grid-2">
-        <div class="card green">
+        <div class="card highlight-green">
           <h2>🟢 BINARIO BASE</h2>
           <ol>
-            <li>Crea un <strong>Google Modulo</strong> in <code>04_Incontro4_Banca_Quesiti_e_Quiz_Digitale</code> → <strong>Trasforma in un quiz</strong>.</li>
-            <li>Inserisci 6 quesiti dal Foglio Google con <strong>Suggerimento</strong> nella descrizione e <strong>Feedback Formativo</strong> nella chiave di risposta.</li>
+            <li>Crea un <strong>Google Modulo</strong> in <code>04_Incontro4_Banca_Quesiti_e_Quiz_Digitale</code> → <strong>Impostazioni → Trasforma in un quiz</strong>.</li>
+            <li>Inserisci 6 quesiti dal Foglio Google con <strong>Suggerimento</strong> nella descrizione (<code>⋮ → Descrizione</code>) e <strong>Feedback Formativo</strong> nella chiave di risposta.</li>
             <li>Aggiungi almeno <strong>2 immagini</strong> di supporto.</li>
           </ol>
         </div>
-        <div class="card blue">
+        <div class="card highlight-blue">
           <h2>🔵 APPROFONDIMENTO</h2>
           <ol>
-            <li>Costruisci nel Modulo <strong>1 percorso ramificato a 3 Sezioni</strong> (<code>⋮ → Vai alla sezione in base alla risposta</code>).</li>
+            <li>Costruisci nel Modulo <strong>1 percorso ramificato a 3–4 Sezioni</strong> (<code>⋮ → Vai alla sezione in base alla risposta</code>).</li>
             <li>Testa l'importazione del Foglio Google in <strong>Wordwall</strong> o <strong>Quizizz</strong> (con <em>Timer Off</em>).</li>
           </ol>
         </div>
       </div>
+      <div class="timer-widget" data-minutes="55" data-label="Timer Laboratorio Fase 4B"></div>
     </section>
 
     <!-- SLIDE 12 -->
     <section class="slide" data-block="Blocco 2 · Area 2 (02:10–04:00)" data-badge="b2" data-title="12. Statistiche Errori (Item Analysis)">
-      <div class="kicker">Dal Quiz al Recupero in Classe · 10 Minuti</div>
-      <h1>Leggere le Statistiche di Google Moduli</h1>
-      <div class="card amber">
-        <h2>Scheda <code>Risposte → Riepilogo</code></h2>
+      <div class="slide-header">
+        <div class="slide-kicker">Dal Quiz al Recupero in Classe · 10 Minuti</div>
+        <h1>Leggere le Statistiche di Google Moduli</h1>
+      </div>
+      <div class="card highlight-amber">
+        <h2>📊 Scheda <code>Risposte → Riepilogo</code></h2>
         <ul>
           <li>Il box automatico <strong>"Domande in cui si riscontrano spesso errori"</strong> ti segnala subito i quesiti sotto il 50% di risposte esatte.</li>
           <li>Guardando quale <strong>distrattore</strong> è stato scelto di più, scopri in 30 secondi quale misconcezione rispiegare in classe il giorno dopo!</li>
         </ul>
       </div>
+      <div class="trainer-note">
+        💡 <strong>Routine in aula (10 min):</strong> il giorno seguente proietta alla LIM solo il grafico aggregato della domanda critica (senza nomi degli alunni) e smonta insieme alla classe il ragionamento dietro al distrattore più votato.
+      </div>
     </section>
 
     <!-- SLIDE 13 -->
     <section class="slide" data-block="Blocco 2 · Area 2 (02:10–04:00)" data-badge="b2" data-title="13. Assegnazione Differenziata in Classroom">
-      <div class="kicker">Inclusione Senza Stigma</div>
-      <h1>Assegnare il Modulo in Google Classroom</h1>
-      <div class="card green">
-        <ul>
-          <li>In Google Classroom → <strong>Crea → Compito con quiz</strong>.</li>
-          <li>Nel menu in alto a destra <strong><code>Per: Tutti gli studenti ▾</code></strong>, puoi deselezionare "Tutti" e assegnare una versione specifica (es. con più immagini o meno quesiti) a un sottogruppo di alunni <strong>senza che nessuno in classe veda cosa hanno ricevuto i compagni</strong>!</li>
-        </ul>
+      <div class="slide-header">
+        <div class="slide-kicker">Inclusione Senza Stigma</div>
+        <h1>Assegnare il Modulo in Google Classroom</h1>
+      </div>
+      <div class="card highlight-green">
+        <h2>🎯 3 Passi per Personalizzare Senza Esporre Nessuno</h2>
+        <ol>
+          <li><strong>Duplica il Modulo (<code>⋮ → Crea una copia</code>)</strong>: crea prima una copia del tuo Google Modulo per preparare la variante adattata (es. meno quesiti o più immagini/suggerimenti per PDP/PEI).</li>
+          <li><strong>Crea il compito</strong>: in Google Classroom vai su <strong>Lavori del corso → Crea → Compito con quiz</strong> e allega la versione desiderata.</li>
+          <li><strong>Seleziona gli studenti</strong>: nel menu in alto a destra <strong><code>Per: Tutti gli studenti ▾</code></strong>, deseleziona "Tutti" e assegna ciascuna versione al relativo sottogruppo <strong>senza che nessuno in classe veda cosa hanno ricevuto i compagni</strong>!</li>
+        </ol>
       </div>
     </section>
 
     <!-- SLIDE 14 -->
     <section class="slide" data-block="Blocco 2 · Area 2 (02:10–04:00)" data-badge="b2" data-title="14. Checklist e Ponte Incontro 5">
-      <div class="kicker">Chiusura Incontro 4 di 5 · Arrivederci all'Incontro Finale!</div>
-      <h1>Checklist Finale & Prossimo Incontro</h1>
+      <div class="slide-header">
+        <div class="slide-kicker">Chiusura Incontro 4 di 5 · Arrivederci all'Incontro Finale!</div>
+        <h1>Checklist Finale &amp; Prossimo Incontro</h1>
+      </div>
       <div class="grid-2">
-        <div class="card green">
+        <div class="card highlight-green">
           <h2>✅ Nella tua cartella Drive</h2>
           <ul>
-            <li>✔ Banca di 10 quesiti in Google Fogli</li>
-            <li>✔ Google Modulo Quiz con Feedback e Ramificazione</li>
-            <li>🔒 <strong>Fai LOGOUT dal browser!</strong></li>
+            <li>✔ Banca di <strong>10 quesiti inclusivi</strong> in Google Fogli</li>
+            <li>✔ Google Modulo Quiz con <strong>Feedback automatico</strong> <em>(e Ramificazione opzionale)</em></li>
+            <li>🔒 <strong>Fai LOGOUT dal browser del laboratorio!</strong></li>
           </ul>
         </div>
-        <div class="card purple">
+        <div class="card highlight-purple">
           <h2>🚀 Incontro 5 (4 ore · Area 3 + Chiusura)</h2>
           <ul>
             <li><strong>Blocco 1 (Area 3)</strong>: Verifiche integrate a Video e Materiali (NotebookLM, Moduli+YouTube, Edpuzzle)</li>
@@ -585,78 +529,206 @@ N. | Livello LOTS/HOTS e Codice [A-D][1-6] | Testo della Domanda | Opzione A | O
     </section>
   </main>
 
-  <script>
-    const slides = document.querySelectorAll('.slide');
-    const counter = document.getElementById('counter');
-    const progressBar = document.getElementById('progress-bar');
-    const blockBadge = document.getElementById('block-badge');
-    const slideSelect = document.getElementById('slide-select');
-    const themeBtn = document.getElementById('theme-btn');
-    let currentSlide = 0;
-    let currentScale = 0.85;
+  <!-- MODAL POPUPS PER I 6 ESEMPI DELL'INCONTRO 4 -->
+  <div id="modal-ex-06" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex06" aria-hidden="true">
+    <div class="step-modal-dialog">
+      <div class="step-modal-header">
+        <div class="step-modal-title-wrap">
+          <span class="step-modal-kicker">Esempio #06 · Italiano (1ª Media) · Gemini → Fogli → Google Moduli</span>
+          <h3 id="modal-title-ex06">📘 Banca Quiz Lessico, Polisemia &amp; Linguaggio Figurato</h3>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+      </div>
+      <div class="step-modal-body">
+        <div class="trainer-note" style="margin-top:0;">
+          <strong>Profilo:</strong> DSA e NAI (feedback immediato sul significato delle parole) · <strong>Scala:</strong> <code>LOTS [A2, B2] → Ponte [C3] → HOTS [B4, C5]</code>
+        </div>
+        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #06</button>[R] Agisci come docente di Italiano di 1ª media esperto in quiz digitali formativi.
+[C] Classe 1ª media (11 anni).
+[N] Genera una banca di 10 quesiti a scelta multipla sul Lessico (sinonimi, contrari, parole polisemiche, significato letterale vs figurato): 4 quesiti LOTS [A2, B2], 4 quesiti Ponte su frasi in contesto [C3, B4] e 2 quesiti HOTS "Quale frase usa la parola in modo improprio e perché?" [C5].
+[A] Ogni quesito deve avere 3 opzioni brevi (A, B, C), zero doppie negazioni, un suggerimento contestuale e un feedback formativo incoraggiante che spieghi il significato della parola in caso di errore (molto utile per studenti NAI e DSA).
+[F] Restituisci esclusivamente una tabella con colonne: N. | Livello e Codice [A-D][1-6] | Domanda | Opzione A | Opzione B | Opzione C | Risposta Corretta | Suggerimento | Feedback Formativo.</div>
+      </div>
+      <div class="step-modal-footer">
+        <div class="step-modal-nav"></div>
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-09')">#09 Matematica (3ª) ▶</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    function initSelect() {
-      slides.forEach((s, idx) => {
-        const opt = document.createElement('option');
-        opt.value = idx;
-        opt.textContent = s.dataset.title || `Slide ${idx + 1}`;
-        slideSelect.appendChild(opt);
-      });
-    }
+  <div id="modal-ex-09" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex09" aria-hidden="true">
+    <div class="step-modal-dialog">
+      <div class="step-modal-header">
+        <div class="step-modal-title-wrap">
+          <span class="step-modal-kicker">Esempio #09 · Matematica (3ª Media) · Gemini Thinking → Fogli</span>
+          <h3 id="modal-title-ex09">📐 Banca 10 Quesiti Equazioni + "Individua il passaggio errato"</h3>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+      </div>
+      <div class="step-modal-body">
+        <div class="trainer-note" style="margin-top:0;">
+          <strong>Profilo:</strong> Distrattori basati sui reali errori di segno/trasporto · <strong>Scala:</strong> <code>LOTS [B2, C1] → Ponte [C3] → HOTS [C4, C5]</code>
+        </div>
+        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #09</button>[R] Agisci come docente di Matematica di 3ª media. Controlla l'esattezza algebrica di ogni opzione.
+[C] Classe 3ª media (13-14 anni) — Argomento: Equazioni lineari di primo grado e traduzione di problemi in equazione.
+[N] Genera una tabella di 10 quesiti a scelta multipla (3 opzioni A, B, C):
+- 3 quesiti LOTS [B2, C1]: tradurre una frase in espressione algebrica (es. "Il doppio di un numero aumentato di 5 è uguale a 19");
+- 4 quesiti Ponte [C3]: risoluzione di equazioni a coefficienti interi semplici;
+- 3 quesiti HOTS [C4, C5]: "In quale passaggio della seguente equazione è stato commesso un errore nella regola del trasporto o del cambio di segno?".
+[A] I 2 distrattori devono corrispondere agli errori tipici degli studenti (es. dimenticare di cambiare segno spostando un termine), così che il "Feedback Formativo" spieghi esattamente come rimediare a quell'errore specifico.
+[F] Tabella pronta per "Esporta in Fogli": N. | Livello e Codice | Domanda | Opzione A | Opzione B | Opzione C | Risposta Corretta | Suggerimento | Feedback Formativo Dettagliato.</div>
+      </div>
+      <div class="step-modal-footer">
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-06')">◀ #06 Italiano</button>
+        </div>
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-10')">#10 Matematica (2ª) ▶</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    function showSlide(n, slidesList, counterEl) {
-      if (n < 0) n = 0;
-      if (n >= slidesList.length) n = slidesList.length - 1;
-      currentSlide = n;
-      slidesList.forEach((slide, index) => {
-        slide.style.display = index === n ? 'block' : 'none';
-      });
-      counterEl.textContent = `${n + 1} / ${slidesList.length}`;
-      slideSelect.value = n;
-      progressBar.style.width = `${((n + 1) / slidesList.length) * 100}%`;
-      const active = slidesList[n];
-      blockBadge.textContent = active.dataset.block || '';
-      blockBadge.className = `pill ${active.dataset.badge || 'b1'}`;
-    }
+  <div id="modal-ex-10" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex10" aria-hidden="true">
+    <div class="step-modal-dialog">
+      <div class="step-modal-header">
+        <div class="step-modal-title-wrap">
+          <span class="step-modal-kicker">Esempio #10 · Matematica (2ª Media) · Gemini → Google Moduli Ramificato</span>
+          <h3 id="modal-title-ex10">📐 Google Modulo Condizionale Ramificato su Percentuali e Sconti</h3>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+      </div>
+      <div class="step-modal-body">
+        <div class="trainer-note" style="margin-top:0;">
+          <strong>Profilo:</strong> Percorso adattivo con scaffolding mirato in caso di errore · <strong>Scala:</strong> <code>LOTS [B2] → Ponte [C3] → HOTS [C5, D5]</code>
+        </div>
+        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #10</button>[R] Agisci come progettista di quiz digitali adattivi in Google Moduli per la Matematica nella Secondaria di I grado.
+[C] Classe 2ª media — Argomento: Percentuali e calcolo dello sconto nella vita reale.
+[N] Progetta la struttura testuale completa di un Google Modulo ramificato in 4 Sezioni:
+- SEZIONE 1 (Domanda filtro - Ponte [C3]): "Uno zaino costa 60 euro ed è scontato del 20%. Quanto paghi alla cassa?" con 3 opzioni: A) 48 euro (corretta); B) 12 euro (errore tipico: ha calcolato lo sconto ma non lo ha tolto dal prezzo); C) 40 euro (errore: ha sottratto 20 euro invece del 20%).
+- SEZIONE 2A (Scaffolding per chi ha scelto B): spiega con un disegno testuale che 12 euro è lo sconto risparmiato e poni una domanda guidata più semplice per arrivare al prezzo finale.
+- SEZIONE 2B (Scaffolding per chi ha scelto C): spiega con una barra a 10 quadretti cosa significa 20% su 60 euro e proponi un quesito guidato di verifica.
+- SEZIONE 3 (Sfida HOTS [C5] per tutti): confrontare due promozioni diverse su un paio di scarpe e valutare quale conviene di più.
+[A] Linguaggio chiaro, incoraggiante e concreto.
+[F] Restituisci i testi pronti da copiare nelle 4 Sezioni di Google Moduli con le indicazioni esatte di ramificazione ("Se risponde A -> vai a Sezione 3...").</div>
+      </div>
+      <div class="step-modal-footer">
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-09')">◀ #09 Matematica (3ª)</button>
+        </div>
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-12')">#12 Inglese ▶</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    function nextSlide() { showSlide(currentSlide + 1, slides, counter); }
-    function prevSlide() { showSlide(currentSlide - 1, slides, counter); }
-    function jumpToSlide(val) { showSlide(parseInt(val, 10), slides, counter); }
+  <div id="modal-ex-12" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex12" aria-hidden="true">
+    <div class="step-modal-dialog">
+      <div class="step-modal-header">
+        <div class="step-modal-title-wrap">
+          <span class="step-modal-kicker">Esempio #12 · Inglese (2ª Media) · Gemini → Fogli / Wordwall / Moduli</span>
+          <h3 id="modal-title-ex12">🇬🇧 Banca Quesiti Past Simple con Grammar Detective (Zero Trappole DSA)</h3>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+      </div>
+      <div class="step-modal-body">
+        <div class="trainer-note" style="margin-top:0;">
+          <strong>Profilo:</strong> DSA (zero distrattori ortografici visivamente confondenti) · <strong>Scala:</strong> <code>LOTS [A1, B2] → Ponte [C3] → HOTS [C4, C5]</code>
+        </div>
+        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #12</button>[R] Agisci come docente di Inglese di 2ª media esperto in valutazione linguistica inclusiva.
+[C] Classe 2ª media (12 anni, livello A1+/A2) — Argomento: Past Simple (affermativa, negativa con didn't + forma base, interrogativa).
+[N] Genera una banca di 10 quesiti a scelta multipla (3 opzioni A, B, C):
+- 4 quesiti LOTS/Ponte [B2, C3]: completare frasi in contesto con la forma corretta del Past Simple;
+- 3 quesiti Ponte [C3]: scegliere la domanda corretta per una risposta data;
+- 3 quesiti HOTS "Grammar Detective" [C4, C5]: individuare e correggere l'errore tipico (es. *"Yesterday I didn't went to school"*).
+[A] IMPORTANTE per gli alunni con dislessia/disortografia: i distrattori NON devono mai essere parole scritte con lettere invertite o errori ortografici visivamente confondenti (es. NON mettere "went / wnet / wetn"), ma devono testare la regola grammaticale (es. "didn't go / didn't went / not went"). Inserisci il feedback formativo in italiano semplice.
+[F] Tabella pronta per "Esporta in Fogli": N. | Livello e Codice | Sentence/Question | Option A | Option B | Option C | Correct Answer | Hint (in italiano) | Formative Feedback (in italiano).</div>
+      </div>
+      <div class="step-modal-footer">
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-10')">◀ #10 Matematica (2ª)</button>
+        </div>
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-17')">#17 Geografia ▶</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    function changeScale(delta) {
-      currentScale = Math.min(1.4, Math.max(0.75, +(currentScale + delta).toFixed(2)));
-      document.documentElement.style.setProperty('--scale', currentScale);
-    }
-    function resetScale() {
-      currentScale = 1;
-      document.documentElement.style.setProperty('--scale', 1);
-    }
-    function toggleTheme() {
-      document.body.classList.toggle('dark');
-      themeBtn.textContent = document.body.classList.contains('dark') ? '☀️ Chiaro' : '☀️ Chiaro (LIM)';
-    }
-    function copyHiddenPrompt(id, btn) {
-      const text = document.getElementById(id).textContent.trim();
-      navigator.clipboard.writeText(text).then(() => {
-        const old = btn.textContent;
-        btn.textContent = '✅ Prompt Copiato negli Appunti!';
-        setTimeout(() => { btn.textContent = old; }, 1800);
-      });
-    }
-    function toggleFullScreen() {
-      if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
-      else document.exitFullscreen().catch(() => {});
-    }
+  <div id="modal-ex-17" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex17" aria-hidden="true">
+    <div class="step-modal-dialog">
+      <div class="step-modal-header">
+        <div class="step-modal-title-wrap">
+          <span class="step-modal-kicker">Esempio #17 · Geografia (2ª Media) · Gemini → Fogli → Google Moduli</span>
+          <h3 id="modal-title-ex17">🌍 Quiz Digitale Visivo su Ambienti ed Economia dell'Europa</h3>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+      </div>
+      <div class="step-modal-body">
+        <div class="trainer-note" style="margin-top:0;">
+          <strong>Profilo:</strong> Supporto iconico con carte/immagini per ogni item · <strong>Scala:</strong> <code>LOTS [A1, B2] → Ponte [B3, B4] → HOTS [B5]</code>
+        </div>
+        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #17</button>[R] Agisci come docente di Geografia di 2ª media.
+[C] Classe 2ª media (12 anni) — Argomento: Ambienti, popolazione e settori economici in Europa.
+[N] Genera una tabella di 10 quesiti a scelta multipla (3 opzioni A, B, C) pensati per essere accompagnati in Google Moduli da una carta tematica o da una fotografia:
+- 3 quesiti LOTS [A1, B2]: riconoscere ambienti europei e caratteristiche climatiche da una descrizione visiva;
+- 4 quesiti Ponte [B3, B4]: collegare le caratteristiche fisiche di una regione europea alle sue attività economiche (es. pianure alluvionali, porti del Mare del Nord, energia geotermica/eolica);
+- 3 quesiti HOTS [B5]: analizzare i dati di una mini-tabella su due Paesi europei e individuare l'affermazione corretta (o trovare l'errore in una conclusione geografica sbagliata).
+[A] Frasi brevi, zero doppie negazioni, indicazione per il docente di "[Quale immagine/carta inserire in Google Moduli per questa domanda]" e feedback formativo per lo studente.
+[F] Tabella pronta per "Esporta in Fogli": N. | Livello e Codice | Immagine consigliata per il Modulo | Domanda | Opzione A | Opzione B | Opzione C | Risposta Corretta | Suggerimento | Feedback Formativo.</div>
+      </div>
+      <div class="step-modal-footer">
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-12')">◀ #12 Inglese</button>
+        </div>
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-21')">#21 2ª Lingua ▶</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); nextSlide(); }
-      else if (e.key === 'ArrowLeft') { e.preventDefault(); prevSlide(); }
-      else if (e.key === '+' || e.key === '=') { changeScale(0.1); }
-      else if (e.key === '-') { changeScale(-0.1); }
-    });
+  <div id="modal-ex-21" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex21" aria-hidden="true">
+    <div class="step-modal-dialog">
+      <div class="step-modal-header">
+        <div class="step-modal-title-wrap">
+          <span class="step-modal-kicker">Esempio #21 · Francese / Spagnolo (2ª Media) · Gemini → Fogli / Wordwall</span>
+          <h3 id="modal-title-ex21">🇪🇸 Banca 10 Quesiti Comunicativi Situazionali (Al Ristorante / In Città)</h3>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+      </div>
+      <div class="step-modal-body">
+        <div class="trainer-note" style="margin-top:0;">
+          <strong>Profilo:</strong> Approccio comunicativo-funzionale senza trappole di accento/doppie · <strong>Scala:</strong> <code>LOTS [A1, B2] → Ponte [C3] → HOTS [C4, B5]</code>
+        </div>
+        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #21</button>[R] Agisci come docente di [Francese / Spagnolo] di 2ª media.
+[C] Classe 2ª media (12 anni, livello A1+) — Argomento: Funzioni comunicative "Ordinare al ristorante / Chiedere e dare indicazioni stradali in città".
+[N] Genera una tabella di 10 quesiti a scelta multipla (3 opzioni A, B, C):
+- 4 quesiti LOTS [A1, B2]: associare un'espressione chiave alla situazione corretta;
+- 4 quesiti Ponte [C3]: completare una mini-conversazione situazionale scegliendo la battuta coerente;
+- 2 quesiti HOTS [C4, B5]: "Trova l'intruso o l'errore comunicativo": in un breve dialogo un turista commette un errore grammaticale o di registro: individua qual è e scegli la correzione.
+[A] Non usare distrattori basati su micro-errori di accento grafico o doppie lettere che penalizzano gli alunni con disortografia; testa sempre la comprensione e la funzione comunicativa. Feedback formativo in italiano.
+[F] Tabella pronta per "Esporta in Fogli": N. | Livello e Codice | Dialogo/Domanda | Opzione A | Opzione B | Opzione C | Risposta Corretta | Suggerimento | Feedback Formativo.</div>
+      </div>
+      <div class="step-modal-footer">
+        <div class="step-modal-nav">
+          <button type="button" onclick="switchStepModal('modal-ex-17')">◀ #17 Geografia</button>
+        </div>
+        <div class="step-modal-nav">
+          <button type="button" onclick="closeStepModal()">✕ Chiudi</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    initSelect();
-    showSlide(0, slides, counter);
-  </script>
+  <footer>
+    <div>Corso di Formazione Docenti: <strong>VALUTARE PER CRESCERE</strong> · 5 Incontri da 4 Ore (Incontro 4 di 5)</div>
+    <div>Usa le frecce della tastiera <code>◀</code> <code>▶</code> o <code>Spazio</code> per navigare tra le slide</div>
+  </footer>
+
+  <script src="../assets/presentazione.js"></script>
 </body>
 </html>
