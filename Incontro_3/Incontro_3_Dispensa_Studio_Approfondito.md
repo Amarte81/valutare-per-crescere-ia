@@ -105,11 +105,11 @@ Secondo le celebri meta-analisi di John Hattie (*Visible Learning*), il **[feedb
 2. **🔍 Punto di attenzione (*Grow*)**: spiegare con parole semplici la natura dell'errore commesso;
 3. **🚀 Il tuo prossimo passo (*Feed-Forward*)**: assegnare **1 micro-esercizio mirato da 5–10 minuti** costruito da Gemini esattamente su quell'inciampo.
 
-### 4.2 Cos'è `Gemini Canvas`, i Suoi 4 Vantaggi e la Calibrazione dal Compito Anonimo
-**[Gemini Canvas](https://gemini.google/overview/canvas/)** è uno spazio di lavoro a due pannelli affiancati (chat a sinistra, documento modificabile a destra). Nella progettazione di rubriche e feedback offre **4 vantaggi operativi**:
-1. **Modifica chirurgica col mouse**: evidenzi una sola frase del feedback o un singolo descrittore della rubrica senza rigenerare l'intero testo;
-2. **Calibrazione rapida di tono e lunghezza**: tramite i comandi rapidi puoi rendere il testo più breve, più caldo o più semplice;
-3. **Controllo visivo immediato**: vedi già la scheda formattata come la leggerà lo studente;
+### 4.2 Cos'è `Gemini Canvas`, i Suoi 4 Vantaggi nella Didattica e la Calibrazione dal Compito Anonimo
+**[Gemini Canvas](https://gemini.google/overview/canvas/)** è uno spazio di lavoro a due pannelli affiancati (chat a sinistra, documento modificabile a destra), utile in **tutta la didattica quotidiana** — non solo per rubriche e feedback, ma anche per adattare dispense *Easy-to-Read*, rifinire singole domande di una verifica UDL, scrivere schede di recupero, note per le famiglie e materiali interattivi. Offre **4 vantaggi operativi**:
+1. **Modifica chirurgica col mouse**: evidenzi una sola frase, un paragrafo o un singolo quesito senza rigenerare l'intero documento;
+2. **Calibrazione rapida di tono e lunghezza**: tramite i comandi rapidi puoi rendere qualsiasi testo più breve, più caldo o più semplice;
+3. **Controllo visivo immediato**: vedi già la scheda, la verifica o la comunicazione impaginata come la leggerà il destinatario;
 4. **Esportazione in 1 clic** verso Google Documenti (pronta per `Lexend 12 pt`).
 
 Nella pratica di laboratorio (Fase 3B), si parte da **1 breve errore reale trascritto in forma anonima** (senza nome né foto riconoscibile) e lo si calibra in Canvas in due varianti: *Versione incoraggiante* (1ª media / bassa autostima) e *Versione Easy-to-Read / Italiano L2 (A2)* per alunni NAI.

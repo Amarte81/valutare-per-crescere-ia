@@ -167,16 +167,17 @@ I 6 esempi specifici dell'Incontro 3 nel [Ricettario dei 30 Esempi](../Materiali
 
 ---
 
-### SLIDE 13 — Cos'è `Gemini Canvas` e Perché Conviene per Rubriche e Feedback?
+### SLIDE 13 — Cos'è `Gemini Canvas` e Perché Conviene in Tutta la Didattica
 * **Cos'è**: uno spazio di lavoro a **due pannelli affiancati** — a sinistra la chat con Gemini, a destra il **documento vivo** su cui puoi lavorare direttamente col mouse.
-* **I 4 vantaggi concreti nella valutazione**:
-  1. **Modifica chirurgica**: evidenzi **1 sola frase** col mouse e chiedi di cambiarla senza rigenerare (e rovinare) il resto del feedback.
-  2. **Tono & Lunghezza in 1 clic**: pulsanti rapidi in basso a destra per rendere il testo più breve, più caldo o più semplice.
-  3. **Controllo visivo immediato**: vedi subito la scheda finale impaginata come la leggerà lo studente.
+* **Non solo per rubriche e feedback — dove ti fa risparmiare tempo ogni giorno**: adattare **dispense *Easy-to-Read***, rifinire singole domande di una **verifica UDL**, calibrare **rubriche e feedback**, preparare **schede di recupero**, **note/comunicazioni per le famiglie** e **materiali didattici interattivi**.
+* **I 4 vantaggi concreti**:
+  1. **Modifica chirurgica**: evidenzi **1 sola frase o domanda** col mouse e chiedi di cambiarla senza rigenerare (e rovinare) il resto del documento.
+  2. **Tono & Lunghezza in 1 clic**: pulsanti rapidi in basso a destra per rendere qualsiasi testo più breve, più caldo o più semplice.
+  3. **Controllo visivo immediato**: vedi subito la scheda, la verifica o la comunicazione impaginata come la leggerà il destinatario.
   4. **1 Clic → Google Documenti**: esportazione pulita pronta per impostare `Lexend 12 pt` e stampare.
 
 > 🎤 **Cosa è importante dire a voce (10 min)**:  
-> *"Prima di fare la demo, fermiamoci 5 minuti su **Gemini Canvas**: molti usano ancora solo la chat lineare e quando non gli piace una frase riscrivono tutto il prompt da capo. In Canvas invece il testo sta a destra come su un foglio di Google Documenti: evidenziate una riga sola, scrivete 'Rendi questa frase più calda per un ragazzino di 11 anni' e Gemini corregge solo quella riga!"*
+> *"Prima della demo, fissiamo bene **Gemini Canvas** come strumento trasversale per tutto il nostro lavoro a scuola — non solo oggi per rubriche e feedback, ma ogni volta che prepariamo una dispensa *Easy-to-Read*, rifiniamo una domanda di verifica UDL, scriviamo una scheda di recupero o una comunicazione alle famiglie. In Canvas il testo sta a destra come su Google Documenti: evidenziate una riga sola, chiedete una modifica mirata e Gemini cambia solo quella, poi con 1 clic esportate in Documenti!"*
 
 ---
 
