@@ -1,77 +1,88 @@
 # Slide per la Visualizzazione in Aula — Incontro 4 di 5 (4 ore)
 
 ## VALUTARE PER CRESCERE
-### *Area 1 — Progettare domande e quiz con il supporto dell'IA (`2/20`) e Area 2 — Quiz digitali per la valutazione (`2/20`)*
+### *Progetti Didattici Organici con Antigravity & Google Drive (`2/20`) + Area 2 — Quiz digitali per la valutazione (`2/20`)*
 
 > [!TIP]
 > **Guida per il Formatore in Laboratorio (Scansione 4 ore = 240 min)**  
-> * L'**Incontro 4 (4h)** collega in un'unica giornata due aree operative:
->   * `00:00 – 01:50` **Blocco 1 · AREA 1 (110 min · 2h nominali)**: Anatomia dei quesiti inclusivi (zero doppie negazioni, 3 opzioni, distrattori diagnostici e non ortografici), quiz a scelta multipla di livello **HOTS**, generazione della tabella su Gemini con **"Esporta in Fogli"** e **Lavoro Pratico 4 — Fase 4A (50')**.
+> * L'**Incontro 4 (4h)** collega in un'unica giornata due aree operative complementari:
+>   * `00:00 – 01:50` **Blocco 1 · ANTIGRAVITY & GOOGLE DRIVE (110 min · 2h nominali)**: Introduzione ad **Antigravity** per gestire progetti didattici organici (appunti di partenza, sintesi e materiale semplificato/multimediale, esercizi/temi e verifiche coordinati), progettazione della **struttura delle cartelle in Google Drive** per le diverse classi e **Lavoro Pratico 4 — Fase 4A (50')** di preparazione di un argomento completo.
 >   * `01:50 – 02:10` ☕ **PAUSA CENTRALE (20 min)**.
->   * `02:10 – 04:00` **Blocco 2 · AREA 2 (110 min · 2h nominali)**: **Google Moduli in chiave inclusiva** (feedback automatico sulla risposta, immagini di supporto e **percorsi condizionali ramificati LOTS → HOTS**), panoramica su **Wordwall** e **Quizizz** (senza timer + *Read Aloud*) e **Lavoro Pratico 4 — Fase 4B (55')**.  
-> * Per la proiezione interattiva in aula apri [Incontro_4_Presentazione_Aula.html](Incontro_4_Presentazione_Aula.html) (con diagramma animato delle ramificazioni e schermate mockup di Google Moduli).
+>   * `02:10 – 04:00` **Blocco 2 · AREA 2 (110 min · 2h nominali)**: **Google Moduli in chiave inclusiva** (feedback automatico sulla risposta, immagini di supporto e **percorsi condizionali ramificati LOTS → HOTS**), panoramica su **Wordwall** e **Quizizz** (senza timer + *Read Aloud*) e **Lavoro Pratico 4 — Fase 4B (55')** a partire dai quesiti preparati nell'argomento completo.  
+> * Per la proiezione interattiva in aula apri [Incontro_4_Presentazione_Aula.html](Incontro_4_Presentazione_Aula.html) (con schema ad albero Drive, prompt copiabili, diagramma animato delle ramificazioni e schermate mockup di Google Moduli).
 
 ---
 
-## 🟢 BLOCCO 1 · AREA 1 (`00:00 – 01:50` · 110 min / 2h nominali)
-### *Progettare Domande e Quiz Inclusivi con Google Gemini ed Esportarli in Google Fogli*
+## 🟢 BLOCCO 1 · ANTIGRAVITY & GOOGLE DRIVE (`00:00 – 01:50` · 110 min / 2h nominali)
+### *Introduzione ad Antigravity, Gestione Organica dei Progetti Didattici e Struttura Cartelle su Google Drive*
 
 ---
 
 ### SLIDE 1 — Benvenuti all'Incontro 4 di 5 (4 ore)
-* **Titolo**: **Area 1 — Domande e quiz con l'IA (`2h = 2/20`) + Area 2 — Quiz digitali per la valutazione (`2h = 2/20`)**
+* **Titolo**: **Progetti Didattici Organici con Antigravity & Quiz Digitali**
 * **Obiettivi operativi di oggi**:
-  1. Progettare con **Gemini (*Thinking*)** una **Banca di 10–12 quesiti strutturati inclusivi** bilanciati lungo **LOTS → HOTS** ed esportarla in 1 clic su **Google Fogli** (*Fase 4A*).
-  2. Costruire un **Google Modulo Quiz accessibile** con suggerimenti, immagini, feedback formativo automatico e **percorso condizionale ramificato** (*Fase 4B*).
-  3. Sperimentare l'importazione rapida in **Wordwall** e **Quizizz** (senza timer ansiogeno e con sintesi vocale).
+  1. Conoscere **Antigravity** e capire il vantaggio di lavorare su **progetti didattici organici** invece che in chat isolate.
+  2. Organizzare una **struttura chiara di cartelle in Google Drive** per gestire in modo ordinato le lezioni delle diverse classi.
+  3. Preparare un **argomento completo** partendo dal **materiale reale** del docente fino alle **versioni semplificate e multimediali** e ai **compiti di verifica** (*Fase 4A*).
+  4. Trasformare i quesiti dell'argomento in un **Google Modulo Quiz accessibile** con suggerimenti, immagini, feedback formativo automatico e **percorso condizionale ramificato** (*Fase 4B*).
 
 ---
 
-### SLIDE 2 — Anatomia di un Quesito a Scelta Multipla Inclusivo
-Ogni item ha 3 elementi: **Stimolo (*Stem*)**, **Risposta Corretta (*Key*)** e **Distrattori (*Distractors*)**.  
-Ecco le **4 regole d'oro** da imporre a Gemini per non penalizzare BES, DSA e NAI:
-
-1. **Zero doppie negazioni**: vietato chiedere *"Quale NON è..."* → formulare sempre in positivo diretto.
-2. **3 opzioni brevi (A, B, C) della stessa lunghezza**: riduce del 25% il tempo di decodifica per chi ha dislessia rispetto a 4–5 opzioni lunghe.
-3. **Distrattori diagnostici, MAI ortografici**: in Inglese o Italiano non usare mai parole con lettere invertite (*went / wnet*), ma errori di regola grammaticale o di concetto!
-4. **Mai usare *"Tutte le precedenti"* o *"Nessuna delle precedenti"***.
-
----
-
-### SLIDE 3 — Sfatare un Mito: Quiz a Scelta Multipla di Livello HOTS!
-Un quiz a crocette non serve solo per `1. Ricordare`! Con il modello **Gemini *Thinking*** creiamo quesiti chiusi **Ponte (`3–4`)** e **HOTS (`5. Valutare`)**:
-* **Micro-scenari applicativi (`[C3, B4]`)**: una situazione concreta di 2 righe a cui applicare la regola studiata.
-* **"Individua il passaggio errato" (`[C4, C5]`)**: mostrare un'equazione in 3 passaggi ([Esempio #09](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-09)) o una frase inglese con errore ([Esempio #12](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-12)) e chiedere in quale punto si trova l'errore.
-* **Distrattori basati sulle misconcezioni**: ogni opzione errata corrisponde a un errore tipico reale, così il feedback automatico sa esattamente cosa spiegare!
+### SLIDE 2 — Introduzione ad Antigravity: Perché i Progetti Organici
+Passare dalle **chat "usa e getta"** a un **progetto organico in Antigravity** cambia radicalmente il lavoro del docente:
+* ❌ **Chat frammentate**: ogni volta bisogna ricopiare contesto, classe, appunti e vincoli inclusivi; i file finiscono sparsi e perdono coerenza; cambiare classe o aggiornare una lezione costringe a rifare tutto a mano.
+* ✅ **Progetto organico in Antigravity**:
+  1. **Spazio di lavoro agentico unico**: legge direttamente i file della cartella di progetto e si integra con Google Drive/Workspace.
+  2. **Memoria condivisa dell'argomento**: ogni nuovo materiale generato rispetta fedelmente gli appunti di partenza, il lessico disciplinare e la fascia d'età (11–14 anni).
+  3. **Aggiornamento coordinato**: se modifichi gli appunti reali o adatti l'unità a un'altra classe, Antigravity riallinea in modo coerente sintesi, materiali multimediali ed esercizi/verifiche.
 
 ---
 
-### SLIDE 4 — La Tabella Perfetta per "Esporta in Fogli"
-Chiediamo a Gemini di generare una tabella con **9 colonne fisse**:
-`N. | Livello e Codice [A-D][1-6] | Domanda | Opzione A | Opzione B | Opzione C | Risposta Corretta | Suggerimento (Scaffolding) | Feedback Formativo`
-* Con 1 clic su **"Esporta in Fogli"** abbiamo già pronti:
-  1. Le domande e le 3 opzioni;
-  2. Il **Suggerimento (*Scaffolding*)** da mettere sotto la domanda;
-  3. Il **Feedback Formativo** da incollare nella chiave di risposta di Google Moduli!
+### SLIDE 3 — Gestire un Argomento in Maniera Organica: I 3 Pilastri Coordinati
+All'interno dello stesso progetto Antigravity convivono e dialogano tra loro 3 tipologie di materiali:
+1. **📚 Appunti di Partenza (Fonte di Verità)**: il materiale reale del docente (appunti di lezione, dispense, slide, foto o PDF del libro di testo).
+2. **🧩 Sintesi, Materiale Semplificato e Risorse Multimediali**: versioni *Easy-to-Read* per BES/DSA/NAI, glossari, mappe concettuali e risorse multimediali (schede interattive, audio/podcast, tracce per slide/video) allineate agli appunti di partenza.
+3. **📝 Esercizi, Temi per i Compiti e Verifiche**: esercizi graduati, tracce per i compiti in classe/a casa, verifiche multilivello (`LOTS → HOTS`) e tabella di quesiti inclusivi pronta per Google Moduli.
 
 ---
 
-### SLIDE 5 — I 6 Esempi Pronti per l'Incontro 4 nel Ricettario (Clicca per Aprire il Prompt)
-Nel [Ricettario dei 30 Esempi](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md) trovate i 6 modelli specifici per l'Incontro 4:
-1. **[Esempio #06 — Italiano (1ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-06)**: Banca di 10 quesiti su Lessico, Polisemia e Linguaggio Figurato con feedback per NAI e DSA.
-2. **[Esempio #09 — Matematica (3ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-09)**: Banca di 10 quesiti sulle Equazioni con distrattori sui cambi di segno e *"Individua il passaggio errato"*.
-3. **[Esempio #10 — Matematica (2ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-10)**: Struttura completa per un **Google Modulo condizionale ramificato** in 4 Sezioni su Percentuali e Sconti.
-4. **[Esempio #12 — Inglese (2ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-12)**: Banca di 10 quesiti sul *Past Simple* con *Grammar Detective* e zero distrattori ortografici confondenti.
-5. **[Esempio #17 — Geografia (2ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-17)**: Quiz digitale visivo in Google Moduli sull'Europa (con indicazione della carta/immagine per ogni item).
-6. **[Esempio #21 — 2ª Lingua Fr/Sp (2ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-21)**: Banca di 10 quesiti comunicativi situazionali (*Al ristorante / In città*) pronta per Fogli e Wordwall.
+### SLIDE 4 — Organizzare la Struttura delle Cartelle in Google Drive per le Diverse Classi
+Prima di produrre materiali, organizziamo su **Google Drive** un'architettura ordinata e replicabile per tutte le classi:
+
+```text
+📁 Didattica_AS_2025_26/
+├── 📁 1A_Italiano/               (una cartella per classe e materia)
+│   ├── 📁 01_Argomento_01/
+│   │   ├── 📁 01_Materiali_Partenza/        (appunti, PDF libro, slide)
+│   │   ├── 📁 02_Semplificati_Multimediali/ (sintesi Easy-to-Read, mappe, audio/HTML)
+│   │   └── 📁 03_Esercizi_e_Verifiche/      (compiti, temi, verifiche, Moduli)
+│   └── 📁 02_Argomento_02/
+├── 📁 2B_Italiano/
+└── 📁 3C_Italiano/
+```
+
+* **3 regole pratiche**:
+  1. **Prefissi numerici (`01_`, `02_`, `03_`)** per mantenere sempre lo stesso ordine.
+  2. **Stesso schema di sottocartelle per ogni argomento** in tutte le classi.
+  3. **Zero dati sensibili nei nomi** di cartelle e file (pieno rispetto del GDPR).
+
+---
+
+### SLIDE 5 — Demo Live: Da 1 Materiale Reale all'Argomento Completo in 4 Passi
+1. **Struttura e fonte reale**: apriamo la cartella dell'argomento su Drive e inseriamo in `01_Materiali_Partenza` gli appunti reali del docente.
+2. **Semplificati e multimediali**: chiediamo ad Antigravity di generare in `02_Semplificati_Multimediali` la sintesi *Easy-to-Read*, il glossario e una risorsa multimediale/visiva.
+3. **Esercizi, temi e verifiche**: nello stesso progetto produciamo in `03_Esercizi_e_Verifiche` gli esercizi/tracce per i compiti, la verifica completa e una tabella di 6–10 quesiti inclusivi (`LOTS → HOTS`) pronta per il Blocco 2.
+4. **Revisione *Human-in-the-Loop***: verifichiamo l'accuratezza disciplinare e l'accessibilità e chiediamo eventuali modifiche direttamente dentro al progetto.
 
 ---
 
 ### SLIDE 6 — 🛠️ LAVORO PRATICO 4 · FASE 4A (`01:00 – 01:50` · 50 minuti)
-### *Genera la tua Banca di 10 Quesiti Inclusivi ed Esportala in Google Fogli*
-1. Apri **Google Gemini (*Thinking*)** e usa il **Prompt Template 4A** (dalla [Scheda del Lavoro Pratico 4](../Materiali_Trasversali/02_Schede_Operative_5_Lavori_Pratici.md)) sull'argomento della tua unità.
-2. Controlla che siano presenti: 4 quesiti LOTS, 4 Ponte, 2 HOTS (*"Individua l'errore"*), 3 opzioni senza doppie negazioni, Suggerimento e Feedback Formativo.
-3. Clicca su **"Esporta in Fogli"** e salva il file in Drive → `04_Incontro4_Banca_Quesiti_e_Quiz_Digitale`.
+### *Prepara un Argomento Completo Organico (Google Drive + Antigravity)*
+1. **Struttura Google Drive (`10 min`)**: organizza su Google Drive la struttura delle cartelle per le tue classi (`Classe_Materia / 01_Argomento / 01_Materiali_Partenza`, `02_Semplificati_Multimediali`, `03_Esercizi_e_Verifiche`).
+2. **Inserisci il materiale di partenza reale (`10 min`)**: carica in `01_Materiali_Partenza` un tuo materiale reale (appunti, dispensa, slide o PDF del libro; in alternativa usa un testo dal [Kit Materiali Campione](../Materiali_Trasversali/04_Kit_Materiali_Campione_Pronti_Aula.md)).
+3. **Genera l'argomento completo con Antigravity (`30 min`)**: usa il **Prompt Template 4A** (dalla [Scheda del Lavoro Pratico 4](../Materiali_Trasversali/02_Schede_Operative_5_Lavori_Pratici.md)) per realizzare in modo organico:
+   * in `02_Semplificati_Multimediali`: sintesi *Easy-to-Read* + risorsa multimediale/visiva;
+   * in `03_Esercizi_e_Verifiche`: esercizi/tracce per i compiti + verifica completa + mini-tabella di quesiti inclusivi pronta per Google Moduli.
 
 ---
 
@@ -87,9 +98,9 @@ Nel [Ricettario dei 30 Esempi](../Materiali_Trasversali/01_Ricettario_Prompt_30_
 
 ### SLIDE 7 — Le 4 Impostazioni Inclusive in Google Moduli
 1. **Impostazioni → Trasforma in un quiz** → Pubblicazione voti *"Subito dopo ogni invio"* (per dare feedback immediato).
-2. **`⋮ → Descrizione` sotto la domanda**: incolla il **Suggerimento (*Scaffolding*)** generato da Gemini.
+2. **`⋮ → Descrizione` sotto la domanda**: incolla il **Suggerimento (*Scaffolding*)** generato in Fase 4A.
 3. **Icona Immagine**: affianca una carta, uno schema o un'illustrazione (canale visivo UDL).
-4. **`Chiave di risposta → Aggiungi feedback sulla risposta`**: incolla il **Feedback Formativo** generato da Gemini per trasformare ogni errore in una spiegazione immediata!
+4. **`Chiave di risposta → Aggiungi feedback sulla risposta`**: incolla il **Feedback Formativo** per trasformare ogni errore in una spiegazione immediata!
 
 ---
 
@@ -104,8 +115,8 @@ Come funziona il percorso ramificato **LOTS → HOTS** (vedi [Esempio #10 — Ma
 ---
 
 ### SLIDE 9 — Wordwall e Quizizz: 2 Regole d'Oro per l'Inclusione
-Dalla tabella di Google Fogli possiamo creare in 2 minuti attività gamificate gratuite:
-* **Wordwall (`wordwall.net`)**: incolli le colonne del Foglio Google e con 1 clic su *Cambia formato* passi da **Quiz** ad **Abbinamento**, **Carte** o **Completa la frase (Cloze)** (perfetto per BES/DSA/NAI).
+Dalla tabella di quesiti generata in Fase 4A possiamo creare in 2 minuti attività gamificate gratuite:
+* **Wordwall (`wordwall.net`)**: incolli le colonne della tabella e con 1 clic su *Cambia formato* passi da **Quiz** ad **Abbinamento**, **Carte** o **Completa la frase (Cloze)** (perfetto per BES/DSA/NAI).
 * **Quizizz (`quizizz.com`)**: importa il Foglio Google e ricorda sempre due impostazioni:
   1. ⏱️ **TIMER OFF (Disattiva il timer)**: la velocità al millisecondo penalizza gli alunni con dislessia; conta solo la risposta pensata!
   2. 🔊 **READ ALOUD ON**: attiva la lettura vocale automatica delle domande.
@@ -115,19 +126,20 @@ Dalla tabella di Google Fogli possiamo creare in 2 minuti attività gamificate g
 ### SLIDE 10 — 🛠️ LAVORO PRATICO 4 · FASE 4B (`02:50 – 03:45` · 55 minuti)
 ### *Costruisci il tuo Google Modulo Inclusivo con Feedback (e Ramificazione)*
 * **🟢 BINARIO BASE ("Pronti Via")**:
-  1. Crea un nuovo **Google Modulo** in `04_Incontro4_Banca_Quesiti_e_Quiz_Digitale` e attiva **"Trasforma in un quiz"**.
-  2. Inserisci 6 quesiti dal tuo Foglio Google (Fase 4A) completi di **Suggerimento** nella descrizione, **Feedback Formativo** nella chiave di risposta e almeno **2 immagini di supporto**.
+  1. Crea un nuovo **Google Modulo** dentro `03_Esercizi_e_Verifiche` del tuo argomento e attiva **"Trasforma in un quiz"**.
+  2. Inserisci 6 quesiti dalla tabella prodotta in Fase 4A completi di **Suggerimento** nella descrizione, **Feedback Formativo** nella chiave di risposta e almeno **2 immagini di supporto**.
 * **🔵 BINARIO APPROFONDIMENTO**:
   1. Aggiungi al tuo Google Modulo un **blocco condizionale ramificato a 3 Sezioni** (`⋮ → Vai alla sezione in base alla risposta`) che porti chi sbaglia a una sezione di *scaffolding* e chi indovina alla sfida HOTS.
-  2. Importa la tabella di Google Fogli anche in **Wordwall** o **Quizizz** (senza timer).
+  2. Importa la tabella di quesiti anche in **Wordwall** o **Quizizz** (senza timer).
 
 ---
 
 ### SLIDE 11 — Lettura delle Statistiche d'Errore e Chiusura Incontro 4 (`03:45 – 04:00` · 15 min)
 * In Google Moduli → **`Risposte → Riepilogo`**: il grafico **"Domande in cui si riscontrano spesso errori"** ti mostra subito quale concetto riprendere in classe il giorno dopo!
 * **Checklist di fine Incontro 4**:
-  - [x] Foglio Google con **Banca di 10 quesiti inclusivi (LOTS → HOTS)** salvato in `04_Incontro4_Banca_Quesiti_e_Quiz_Digitale`;
-  - [x] **Google Modulo Quiz** con feedback formativo (e ramificazione) pronto per Classroom;
+  - [x] Struttura di cartelle su Google Drive organizzata per **classi e argomenti**;
+  - [x] **Argomento completo** (materiale di partenza reale + versioni semplificate e multimediali + compiti di verifica) creato in modo organico con Antigravity;
+  - [x] **Google Modulo Quiz** con feedback formativo (e ramificazione) salvato in `03_Esercizi_e_Verifiche` e pronto per Classroom;
   - [ ] 🔒 **Effettuare il LOGOUT dal browser del laboratorio!**
 
 > 🚀 **Nell'Incontro 5 di 5 (4 ore — Area 3 + VerifichIAmo Parte III)**: realizzeremo una **Verifica Multimodale Integrata a Video e Materiali** con **NotebookLM / Google Moduli+YouTube / Edpuzzle**, e completeremo la **Peer-Review e lo Showcase finale** dell'intero vostro **Kit Valutativo Inclusivo**!

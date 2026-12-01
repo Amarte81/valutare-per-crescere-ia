@@ -18,7 +18,7 @@ Repository ufficiale dei materiali del corso di formazione docenti sull'Intellig
   - [Presentazione Interattiva d'Aula (HTML · 17 Slide — Esempi Disciplinari a Bottoni, Bonifica Griglia, Skill Valutazione, Classroom, Gemini Canvas e Doppio Registro)](Incontro_3/Incontro_3_Presentazione_Aula.html)
   - [Traccia Slide per la Visualizzazione in Aula (17 Slide con Script Formatore)](Incontro_3/Incontro_3_Slide_Visualizzazione_Aula.md)
   - [Dispensa di Studio Approfondito (con Glossario e Link Esterni)](Incontro_3/Incontro_3_Dispensa_Studio_Approfondito.md)
-- **Incontro 4 di 5 (4 ore — Area 1: Domande con l'IA · `2/20` + Area 2: Quiz Digitali · `2/20`)**
+- **Incontro 4 di 5 (4 ore — Progetti Didattici Organici con Antigravity & Google Drive · `2/20` + Area 2: Quiz Digitali · `2/20`)**
   - [Presentazione Interattiva d'Aula (HTML · 14 Slide)](Incontro_4/Incontro_4_Presentazione_Aula.html)
   - [Traccia Slide per la Visualizzazione in Aula](Incontro_4/Incontro_4_Slide_Visualizzazione_Aula.md)
   - [Dispensa di Studio Approfondito (con Glossario e Link Esterni)](Incontro_4/Incontro_4_Dispensa_Studio_Approfondito.md)

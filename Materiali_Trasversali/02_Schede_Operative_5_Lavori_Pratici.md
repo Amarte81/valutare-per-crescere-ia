@@ -272,50 +272,52 @@ Aggiungi infine 1 SOLA Micro-Attività di Recupero Mirato da 10 minuti (con esem
 ---
 
 ## 🛠️ LAVORO PRATICO 4 — Incontro 4 (4 ore)
-### *Dalla Banca Quesiti con Gemini (Area 1) al Quiz Digitale Accessibile e Ramificato (Area 2)*
+### *Progetto Didattico Organico con Antigravity & Google Drive (Fase 4A) e Quiz Digitale Accessibile e Ramificato (Fase 4B)*
 
-* **Moduli**: Area 1 — Progettare domande e quiz con il supporto dell'IA (`2h = 2/20`) + Area 2 — Quiz digitali per la valutazione (`2h = 2/20`).
-* **Cartella Drive**: `Corso_Valutare_Per_Crescere / 04_Incontro4_Banca_Quesiti_e_Quiz_Digitale`
-* **Esempi di riferimento nel Ricettario**: [#06 Italiano Lessico](01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-06), [#09 Matematica Equazioni](01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-09), [#10 Matematica Modulo ramificato Percentuali](01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-10), [#12 Inglese Past Simple](01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-12), [#17 Geografia Quiz Europa](01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-17), [#21 2ª Lingua Quesiti comunicativi](01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-21).
-* **Obiettivo**: progettare e validare nel Blocco 1 (Area 1) una banca di 10 quesiti inclusivi (LOTS → HOTS) in **Google Fogli** (+ test rapido su Wordwall/Quizizz), e costruire nel Blocco 2 (Area 2) un **Mini-Modulo Pilota ramificato** su **Google Moduli** collaudato in coppia "lato studente".
+* **Moduli**: Progetti Didattici Organici con Antigravity & Google Drive (`2h = 2/20`) + Area 2 — Quiz digitali per la valutazione (`2h = 2/20`).
+* **Cartella Drive**: `Didattica_AS_2025_26 / [Classe_Materia] / 01_[Nome_Argomento]` *(con sottocartelle `01_Materiali_Partenza`, `02_Semplificati_Multimediali`, `03_Esercizi_e_Verifiche`)*
+* **Obiettivo**: organizzare nel Blocco 1 la **struttura delle cartelle su Google Drive** per le diverse classi e preparare con **Antigravity** un **argomento completo** (materiale di partenza reale → versioni semplificate e multimediali → compiti di verifica e tabella quesiti), e costruire nel Blocco 2 (Area 2) un **Mini-Modulo Pilota ramificato** su **Google Moduli** collaudato in coppia "lato studente".
 
 ---
 
-### Fase 4A (Blocco 1 · Area 1 · `50 min` · 3 Micro-Step) — Banca Quesiti in Fogli, Audit Distrattori e Gamification Lampo
+### Fase 4A (Blocco 1 · Antigravity & Drive · `50 min` · 3 Micro-Step) — Struttura Drive per Classi e Argomento Completo Organico
 
-* **Step 4A.1 — Genera la Banca di 10 Quesiti in Google Fogli (`20 min`)**:
-  1. Esegui su **Google Gemini (*Thinking*)** il **Prompt Template 4A** qui sotto sul tuo argomento.
-  2. Clicca sotto la tabella su **"Esporta in Fogli"** e salva in `04_Incontro4_Banca_Quesiti_e_Quiz_Digitale`.
-* **Step 4A.2 — Audit dei Distrattori in Coppia (`15 min`)**:
-  1. Con il collega di banco controlla ogni riga del Foglio Google:
-     * nessuna doppia negazione (*"Quale NON è..."*);
-     * nessun distrattore basato su trabocchetti ortografici/visivi per DSA;
-     * ogni distrattore rappresenta una **misconcezione reale** degli alunni ed è spiegato dal feedback formativo.
-* **Step 4A.3 — Importazione Lampo su Wordwall o Quizizz (`15 min`)**:
-  1. Copia le colonne `Domanda | Opzione A | B | C` dal tuo Foglio Google e testale in **Wordwall** (provando il cambio istantaneo di template visivo) oppure in **Quizizz** (attivando lettura vocale *Read Aloud* e modalità **senza timer**).
+* **Step 4A.1 — Organizza la Struttura delle Cartelle in Google Drive (`10 min`)**:
+  1. Crea su Google Drive la cartella radice `Didattica_AS_2025_26` con una cartella per ciascuna delle tue classi (es. `1A_Italiano`, `2B_Italiano`, `3C_Italiano`).
+  2. Dentro la classe scelta per il laboratorio, crea la cartella del tuo primo argomento (`01_[Nome_Argomento]`) con le 3 sottocartelle standard:
+     * `01_Materiali_Partenza`
+     * `02_Semplificati_Multimediali`
+     * `03_Esercizi_e_Verifiche`
+* **Step 4A.2 — Inserisci il Materiale di Partenza Reale (`10 min`)**:
+  1. Carica in `01_Materiali_Partenza` un tuo materiale reale dell'argomento scelto (appunti di lezione, dispensa, slide o PDF/foto del libro di testo; in alternativa usa un testo dal [Kit Materiali Campione](04_Kit_Materiali_Campione_Pronti_Aula.md)).
+* **Step 4A.3 — Genera con Antigravity Versioni Semplificate, Multimediali e Compiti di Verifica (`30 min`)**:
+  1. Apri **Antigravity** collegato alla cartella dell'argomento e lancia il **Prompt Template 4A** qui sotto.
+  2. Verifica in modalità *Human-in-the-Loop* che i file generati in `02_Semplificati_Multimediali` (sintesi *Easy-to-Read* + risorsa multimediale/visiva) e in `03_Esercizi_e_Verifiche` (esercizi/tracce compiti + verifica + mini-tabella di 6–10 quesiti inclusivi) siano coerenti con gli appunti di partenza e privi di barriere per BES/DSA/NAI.
 
 ```text
-[R - RUOLO] Agisci come esperto di progettazione di test e quiz inclusivi per la Scuola Secondaria di Primo Grado.
-[C - CLASSE] Classe [1ª / 2ª / 3ª] media — Materia: [MATERIA] — Argomento: [ARGOMENTO].
-[N - NUCLEI E SCALA LOTS -> HOTS] Genera una banca di 10 quesiti a scelta multipla così distribuiti:
-- 4 quesiti LOTS (1. Ricordare / 2. Comprendere — codice [A1, B2]);
-- 4 quesiti PONTE (3. Applicare / 4. Analizzare tramite brevi casi pratici — codice [C3, B4]);
-- 2 quesiti HOTS (5. Valutare tramite "Individua l'errore nel ragionamento" — codice [C5, D4]).
-[A - ACCESSIBILITÀ BES/DSA/NAI] Rispetta questi vincoli in tutti i quesiti:
-- domande brevi e dirette, ZERO doppie negazioni ("Quale NON è..." è vietato);
-- 3 opzioni di risposta (A, B, C) chiare e della stessa lunghezza: 1 corretta e 2 distrattori plausibili basati su errori frequenti (niente trabocchetti lessicali o ortografici);
-- per ogni quesito aggiungi un breve "Suggerimento / Scaffolding" (senza svelare la risposta) e un "Feedback formativo" che spieghi con tono incoraggiante perché la risposta corretta è giusta e come correggere l'eventuale errore.
-[F - FORMATO DI OUTPUT] Restituisci ESCLUSIVAMENTE una tabella con queste colonne esatte (pronta per "Esporta in Fogli"):
-N. | Livello LOTS/HOTS e Codice [A-D][1-6] | Testo della Domanda | Opzione A | Opzione B | Opzione C | Risposta Corretta | Suggerimento (Scaffolding) | Feedback Formativo per lo Studente
+[R - RUOLO] Agisci come co-progettista didattico esperto in inclusione (UDL, BES/DSA/NAI) e valutazione formativa per la Scuola Secondaria di Primo Grado.
+[C - PROGETTO E CLASSE] Classe [1ª / 2ª / 3ª] media — Materia: [MATERIA] — Argomento: [ARGOMENTO].
+Leggi attentamente il materiale di partenza reale caricato nella cartella "01_Materiali_Partenza" e usa ESCLUSIVAMENTE quei concetti chiave come riferimento, mantenendo coerenza terminologica in tutti i file.
+
+[N - OUTPUT ORGANICI DA PRODURRE]
+1. Nella cartella "02_Semplificati_Multimediali":
+   - una Sintesi Easy-to-Read (frasi brevi, parole chiave in grassetto, glossario di 6-8 termini essenziali);
+   - una Risorsa Multimediale/Visiva di supporto allo studio (scegli tra: mappa concettuale strutturata / scheda interattiva HTML / traccia pronta per Audio Overview o slide visive).
+2. Nella cartella "03_Esercizi_e_Verifiche":
+   - una scheda di Esercizi guidati o Tracce per i compiti graduati lungo la scala LOTS -> HOTS;
+   - una Verifica completa (con versione facilitata/equipollente e correttorio);
+   - una Tabella di 6-10 quesiti a scelta multipla inclusivi (3 opzioni A, B, C, zero doppie negazioni, Suggerimento e Feedback Formativo) pronta per costruire il Google Modulo del Blocco 2.
+
+[A - ACCESSIBILITÀ] Linguaggio chiaro (11-14 anni), zero doppie negazioni, distrattori diagnostici (mai trabocchetti ortografici per DSA), zero dati sensibili.
 ```
 
 ---
 
 ### Fase 4B (Blocco 2 · Area 2 · `55 min` · 3 Micro-Step) — Mini-Modulo Pilota Ramificato e Collaudo in Coppia
 
-* **Step 4B.1 — Costruisci il Mini-Modulo Pilota da 4 Quesiti (`20 min`)**:
-  1. In `04_Incontro4_Banca_Quesiti_e_Quiz_Digitale` crea **`+ Nuovo → Google Moduli`** e in `Impostazioni` attiva **"Trasforma in un quiz"** (*Subito dopo ogni invio*).
-  2. Per evitare un lungo copia-incolla meccanico, inserisci **4 quesiti rappresentativi** dalla tua tabella di Fogli (`1 LOTS`, `2 Ponte`, `1 HOTS`), aggiungendo: **Suggerimento** nella descrizione, **Feedback Formativo** nella Chiave di risposta e almeno **1 immagine/schema visivo** di supporto.
+* **Step 4B.1 — Costruisci il Mini-Modulo Pilota da 4–6 Quesiti (`20 min`)**:
+  1. Dentro `03_Esercizi_e_Verifiche` del tuo argomento crea **`+ Nuovo → Google Moduli`** e in `Impostazioni` attiva **"Trasforma in un quiz"** (*Subito dopo ogni invio*).
+  2. Inserisci **4–6 quesiti rappresentativi** dalla tabella prodotta in Fase 4A (`LOTS`, `Ponte`, `HOTS`), aggiungendo: **Suggerimento** nella descrizione, **Feedback Formativo** nella Chiave di risposta e almeno **1 immagine/schema visivo** di supporto.
 * **Step 4B.2 — Aggiungi 1 Bivio Condizionale LOTS → HOTS (`20 min`)**:
   1. Usa l'[Esempio #10](01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-10) come modello per creare **3 Sezioni** (*Sezione 1*: Domanda filtro `Ponte C3`; *Sezione 2*: Rinforzo guidato con spiegazione semplice per chi sbaglia; *Sezione 3*: Sfida `HOTS` per chi risponde correttamente o dopo il rinforzo).
   2. Sulla domanda filtro clicca sui tre puntini `⋮` → **"Vai alla sezione in base alla risposta"** e collega ciascuna opzione alla sezione corretta.
@@ -381,5 +383,5 @@ Incrociando esclusivamente la dispensa e il video YouTube caricati in questo tac
 | **1** | `01_Incontro1_Studio_Accessibile` *(Lavoro 1)* | Testo *Easy-to-Read* (frasi brevi, font *Lexend*, parole chiave in grassetto, glossario) + **Mappa Mentale / Audio Overview** di NotebookLM. | `[ ]` |
 | **2** | `02_Incontro2_Verifica_UDL_Multilivello` *(Lavoro 2)* | 3 versioni parallele (A Facilitata, B Standard, C Potenziamento) bilanciate **LOTS → HOTS** con almeno 1 quesito **HOTS (*"Caccia all'errore"*)** dotato di *scaffolding*. | `[ ]` |
 | **3** | `03_Incontro3_Rubrica_KSM_e_Feedback` *(Lavoro 3)* | Rubrica strutturata sui 3 assi **K (40%), S (40%), M (20%)** con codici `[A-D][1-6]`, verbi osservabili, scheda di autovalutazione studente e feedback *feed-forward* + 1 micro-recupero. | `[ ]` |
-| **4** | `04_Incontro4_Banca_Quesiti_e_Quiz_Digitale` *(Lavoro 4)* | Banca di 10 quesiti in Google Fogli (distrattori validati) + Mini-Modulo Pilota ramificato e collaudato in coppia "lato studente". | `[ ]` |
+| **4** | `Didattica_AS_2025_26 / [Classe]` *(Lavoro 4)* | Struttura cartelle Google Drive per classi + **Argomento completo organico** (materiale reale, versioni semplificate/multimediali, compiti di verifica) + Mini-Modulo Pilota ramificato e collaudato in coppia. | `[ ]` |
 | **5** | `05_Incontro5_Verifica_Multimodale_e_Kit_Finale` *(Lavoro 5)* | Verifica integrata a video/materiali in crescendo **LOTS → HOTS** + simulazione Classroom + pieno rispetto del **GDPR** (zero nomi o dati clinici in tutti i 5 lavori). | `[ ]` |

@@ -29,57 +29,52 @@
       border-bottom: 2px solid var(--border);
       padding-bottom: 0.85rem;
     }
-    .ex-btn {
-      margin-top: 0.4rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      background: rgba(56, 189, 248, 0.14);
-      color: #7dd3fc;
-      border: 1.5px solid #38bdf8;
-      border-radius: 0.45rem;
-      padding: 0.35rem 0.72rem;
-      font-family: inherit;
-      font-size: 0.88rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .ex-btn:hover { background: #38bdf8; color: #020617; }
-    .cols-preview {
-      margin-top: 0.85rem;
+    .folder-tree {
       background: #020617;
       border: 1px solid var(--border);
-      border-radius: 0.8rem;
-      padding: 0.8rem 1rem;
+      border-radius: 0.85rem;
+      padding: 1rem 1.25rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.96rem;
+      line-height: 1.65;
+      color: var(--text);
+      overflow-x: auto;
     }
-    .cols-preview-title {
-      font-size: 0.88rem;
-      font-weight: 700;
-      color: var(--accent-amber);
-      margin-bottom: 0.5rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+    .folder-tree .dir { color: var(--accent-amber); font-weight: 700; }
+    .folder-tree .sub { color: var(--accent); font-weight: 700; }
+    .folder-tree .leaf { color: var(--accent-green); font-weight: 600; }
+    .folder-tree .note { color: var(--muted); font-family: 'Lexend', sans-serif; font-size: 0.86rem; }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.1rem;
     }
-    .cols-chips {
+    @media (max-width: 900px) {
+      .grid-3 { grid-template-columns: 1fr; }
+    }
+    .step-badges {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.42rem;
+      gap: 0.5rem;
+      margin-top: 0.75rem;
     }
-    .col-chip {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 0.45rem;
-      padding: 0.26rem 0.62rem;
-      font-size: 0.86rem;
+    .step-chip {
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid var(--accent);
+      border-radius: 0.5rem;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.9rem;
       font-weight: 600;
       color: var(--text);
     }
-    .col-chip strong { color: var(--accent); }
-    .col-chip.key-col {
-      border-color: var(--accent-green);
+    .step-chip.green {
       background: rgba(74, 222, 128, 0.12);
+      border-color: var(--accent-green);
     }
-    .col-chip.key-col strong { color: var(--accent-green); }
+    .step-chip.purple {
+      background: rgba(192, 132, 252, 0.12);
+      border-color: var(--accent-purple);
+    }
 
     /* Mockups & SVG Animations (Slide 8 & 9) */
     .ui-mockup {
@@ -160,192 +155,190 @@
 
   <main>
     <!-- SLIDE 1 -->
-    <section class="slide" data-block="Blocco 1 · Area 1 (00:00–01:50)" data-badge="b1" data-title="1. Incontro 4: Area 1 + Area 2">
+    <section class="slide" data-block="Blocco 1 · Antigravity &amp; Drive (00:00–01:50)" data-badge="b1" data-title="1. Incontro 4: Antigravity + Quiz Digitali">
       <div class="slide-header">
-        <div class="slide-kicker">Incontro 4 di 5 (4 ore) · Area 1 (2/20) + Area 2 (2/20)</div>
-        <h1>Progettare Domande con l'IA &amp; Quiz Digitali</h1>
+        <div class="slide-kicker">Incontro 4 di 5 (4 ore) · Progetti Organici con Antigravity + Area 2 Quiz Digitali</div>
+        <h1>Progetti Didattici Organici con Antigravity &amp; Quiz Digitali</h1>
       </div>
       <div class="grid-2">
         <div class="card highlight-green">
           <h2>🎯 Cosa costruiamo oggi</h2>
           <ul>
-            <li><strong>Blocco 1 (Area 1)</strong>: Banca di <strong>10 quesiti inclusivi</strong> LOTS → HOTS esportata in <strong>Google Fogli</strong> (<em>Fase 4A</em>).</li>
-            <li><strong>Blocco 2 (Area 2)</strong>: <strong>Google Modulo Quiz</strong> con feedback automatico, immagini e <strong>ramificazione</strong> + Wordwall/Quizizz (<em>Fase 4B</em>).</li>
+            <li><strong>Blocco 1 (Antigravity + Drive)</strong>: Introduzione ad <strong>Antigravity</strong> per gestire progetti didattici organici, <strong>struttura delle cartelle in Google Drive</strong> per le diverse classi e preparazione di un <strong>argomento completo</strong> (<em>Fase 4A</em>).</li>
+            <li><strong>Blocco 2 (Area 2 · Quiz Digitali)</strong>: <strong>Google Modulo Quiz</strong> con feedback automatico, immagini e <strong>ramificazione</strong> + Wordwall/Quizizz a partire dai materiali creati (<em>Fase 4B</em>).</li>
           </ul>
         </div>
         <div class="card highlight-amber">
           <h2>⏱️ Scansione delle 4 Ore</h2>
           <ul>
-            <li><strong><code>00:00 – 01:50</code></strong> · Blocco 1 (110' · Area 1)</li>
+            <li><strong><code>00:00 – 01:50</code></strong> · Blocco 1 (110' · Antigravity, Drive &amp; Argomento Completo)</li>
             <li><strong><code>01:50 – 02:10</code></strong> · ☕ <strong>PAUSA CENTRALE (20')</strong></li>
-            <li><strong><code>02:10 – 04:00</code></strong> · Blocco 2 (110' · Area 2)</li>
+            <li><strong><code>02:10 – 04:00</code></strong> · Blocco 2 (110' · Area 2: Quiz Digitali)</li>
           </ul>
         </div>
       </div>
     </section>
 
     <!-- SLIDE 2 -->
-    <section class="slide" data-block="Blocco 1 · Area 1 (00:00–01:50)" data-badge="b1" data-title="2. Le 4 Regole d'Oro dei Quiz Inclusivi">
+    <section class="slide" data-block="Blocco 1 · Antigravity &amp; Drive (00:00–01:50)" data-badge="b1" data-title="2. Introduzione ad Antigravity">
       <div class="slide-header">
-        <div class="slide-kicker">Area 1 · Docimologia &amp; Inclusione (BES / DSA / NAI)</div>
-        <h1>4 Regole da Imporre a Gemini nei Quiz</h1>
-      </div>
-      <div class="grid-2">
-        <div class="card highlight-blue">
-          <h2>1️⃣ Zero Doppie Negazioni</h2>
-          <p>Vietato chiedere <em>"Quale frase NON è scorretta?"</em> (o <em>"Quale NON è estranea..."</em>): raddoppia il carico sulla memoria di lavoro.</p>
-        </div>
-        <div class="card highlight-green">
-          <h2>2️⃣ 3 Opzioni Brevi (A, B, C)</h2>
-          <p>Della stessa lunghezza: riduce del 25% la fatica di lettura per gli alunni con dislessia.</p>
-        </div>
-        <div class="card highlight-purple">
-          <h2>3️⃣ Distrattori Diagnostici</h2>
-          <p>Basati su <strong>errori di concetto</strong>, MAI su lettere invertite o trabocchetti ortografici!</p>
-        </div>
-        <div class="card highlight-amber">
-          <h2>4️⃣ Niente "Tutte le precedenti"</h2>
-          <p>Ogni opzione errata deve intercettare una specifica misconcezione per dare un feedback mirato.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- SLIDE 3 (MOCKUP VISUALE CONFRONTO QUESITO) -->
-    <section class="slide" data-block="Blocco 1 · Area 1 (00:00–01:50)" data-badge="b1" data-title="3. Visualizzazione: Quesito Barriera vs Inclusivo">
-      <div class="slide-header">
-        <div class="slide-kicker">Confronto Visivo · Esempio #12 (Inglese Past Simple)</div>
-        <h1>Schermata a Confronto: Barriera vs Inclusivo</h1>
+        <div class="slide-kicker">Blocco 1 · Oltre la Singola Chat: Lavorare per Progetti</div>
+        <h1>Introduzione ad Antigravity: Perché i Progetti Organici</h1>
       </div>
       <div class="grid-2">
         <div class="card highlight-red">
-          <h2>❌ Quesito con Barriere (Penalizza DSA)</h2>
-          <p style="font-weight:700; margin-bottom:0.55rem;">"Quale tra le seguenti frasi al Past Simple NON è scritta in modo non corretto?"</p>
+          <h2>❌ Chat Frammentate ("Usa e Getta")</h2>
           <ul>
-            <li>A) Yesterday I went to London</li>
-            <li>B) Yesterday I <strong>wnet</strong> to London <em>(trabocchetto dislessia!)</em></li>
-            <li>C) Yesterday I <strong>wetn</strong> to London</li>
-            <li>D) Nessuna delle precedenti</li>
+            <li>Ogni volta devi ricopiare contesto, classe, appunti e regole UDL da zero.</li>
+            <li>Dispense, sintesi ed esercizi finiscono sparsi in chat diverse e <strong>perdono coerenza</strong> tra loro.</li>
+            <li>Se aggiorni una lezione o cambi classe, devi rifare manualmente copia-incolla di tutti i file.</li>
           </ul>
         </div>
         <div class="card highlight-green">
-          <h2>✅ Quesito Inclusivo (Gemini R-C-N-A-F)</h2>
-          <p style="font-weight:700; margin-bottom:0.35rem;">"Scegli la frase corretta per dire: <em>Ieri non sono andato a scuola</em>."</p>
-          <p style="color:var(--accent); font-size:0.98rem; margin-bottom:0.55rem;">💡 <em>Suggerimento: dopo DIDN'T il verbo torna alla forma base!</em></p>
+          <h2>✅ Progetto Organico in Antigravity</h2>
           <ul>
-            <li>🟢 <strong>A) Yesterday I didn't go to school</strong></li>
-            <li>⚪ B) Yesterday I didn't went to school <em>(errore grammaticale reale)</em></li>
-            <li>⚪ C) Yesterday I not went to school</li>
+            <li><strong>Spazio di lavoro agentico unico</strong>: legge direttamente la cartella del progetto e i file collegati su Google Drive.</li>
+            <li><strong>Memoria condivisa dell'argomento</strong>: ogni nuovo file rispetta gli appunti di partenza, il lessico e la fascia d'età (11–14 anni).</li>
+            <li><strong>Aggiornamento coordinato</strong>: modifichi gli appunti reali e chiedi ad Antigravity di allineare sintesi, risorse multimediali e verifiche!</li>
           </ul>
         </div>
+      </div>
+      <div class="callout">🚀 <strong>Cambio di passo:</strong> non usiamo più l'IA solo per "una risposta al volo", ma come <strong>assistente di progetto</strong> che costruisce e mantiene ordinata l'intera unità didattica.</div>
+    </section>
+
+    <!-- SLIDE 3 -->
+    <section class="slide" data-block="Blocco 1 · Antigravity &amp; Drive (00:00–01:50)" data-badge="b1" data-title="3. Gestire un Argomento in Maniera Organica">
+      <div class="slide-header">
+        <div class="slide-kicker">Un Unico Ecosistema Coerente per Ogni Unità Didattica</div>
+        <h1>3 Pilastri Gestiti in Maniera Organica</h1>
+      </div>
+      <div class="grid-3">
+        <div class="card highlight-blue">
+          <h2>1️⃣ Appunti di Partenza</h2>
+          <p>Il <strong>materiale reale del docente</strong>: appunti di lezione, dispense, slide, foto o PDF del libro di testo.</p>
+          <p style="margin-top:0.55rem; color:var(--accent); font-size:0.95rem;"><em>La fonte unica di verità da cui deriva tutto il resto.</em></p>
+        </div>
+        <div class="card highlight-green">
+          <h2>2️⃣ Sintesi &amp; Multimediali</h2>
+          <p>Versioni <strong>semplificate (<em>Easy-to-Read</em>)</strong> per BES/DSA/NAI, glossari, mappe concettuali e <strong>risorse multimediali</strong> (schede interattive, audio/podcast, slide).</p>
+          <p style="margin-top:0.55rem; color:var(--accent-green); font-size:0.95rem;"><em>Stessi concetti e lessico degli appunti, zero incongruenze.</em></p>
+        </div>
+        <div class="card highlight-purple">
+          <h2>3️⃣ Esercizi, Temi &amp; Verifiche</h2>
+          <p>Esercizi graduati, <strong>temi e tracce per i compiti</strong>, prove di verifica multilivello (LOTS → HOTS) e <strong>banca quesiti</strong> pronta per Google Moduli.</p>
+          <p style="margin-top:0.55rem; color:var(--accent-purple); font-size:0.95rem;"><em>Valuti esattamente ciò che hai spiegato e condiviso.</em></p>
+        </div>
+      </div>
+      <div class="trainer-note">
+        💡 <strong>Vantaggio pratico per il docente:</strong> in un'unica cartella di progetto hai tutto pronto per la lezione in aula, il supporto inclusivo a casa e i compiti in classe — e l'anno prossimo lo riutilizzi o lo adatti in pochi minuti!
       </div>
     </section>
 
     <!-- SLIDE 4 -->
-    <section class="slide" data-block="Blocco 1 · Area 1 (00:00–01:50)" data-badge="b1" data-title="4. Quiz a Scelta Multipla di Livello HOTS">
+    <section class="slide" data-block="Blocco 1 · Antigravity &amp; Drive (00:00–01:50)" data-badge="b1" data-title="4. Struttura Cartelle Google Drive per Classi">
       <div class="slide-header">
-        <div class="slide-kicker">Superare il Solo "Ricordare" con Gemini Thinking</div>
-        <h1>Come Creare Quiz a Crocette di Livello HOTS</h1>
+        <div class="slide-kicker">Architettura del Lavoro · Ordine in Google Drive</div>
+        <h1>Organizzare Google Drive per le Diverse Classi</h1>
       </div>
-      <table>
-        <thead>
-          <tr><th>Quota Banca</th><th>Livello A&amp;K</th><th>Tipologia di Quesito a 3 Opzioni (A, B, C)</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><strong>40% (4 item)</strong></td><td><strong>LOTS</strong> <code>[A1, B2]</code></td><td>Comprensione di concetti chiave e relazioni causa-effetto dirette.</td></tr>
-          <tr><td><strong>40% (4 item)</strong></td><td><strong>Ponte</strong> <code>[C3, B4]</code></td><td><strong>Micro-scenario pratico</strong> (2 righe) a cui applicare la regola o formula.</td></tr>
-          <tr><td><strong>20% (2 item)</strong></td><td><strong>HOTS</strong> <code>[C4, C5]</code></td><td><strong>"Individua in quale passaggio si trova l'errore"</strong> (con spiegazione nel feedback).</td></tr>
-        </tbody>
-      </table>
+      <div class="grid-2">
+        <div class="folder-tree" role="region" aria-label="Struttura consigliata delle cartelle in Google Drive">
+          <div><span class="dir">📁 Didattica_AS_2025_26/</span> <span class="note">(Cartella radice anno scolastico)</span></div>
+          <div>├── <span class="sub">📁 1A_Italiano/</span> <span class="note">(una cartella per classe e materia)</span></div>
+          <div>│   ├── <span class="sub">📁 01_Argomento_01/</span></div>
+          <div>│   │   ├── <span class="leaf">📁 01_Materiali_Partenza/</span> <span class="note">appunti, PDF libro, slide</span></div>
+          <div>│   │   ├── <span class="leaf">📁 02_Semplificati_Multimediali/</span> <span class="note">sintesi, mappe, audio/HTML</span></div>
+          <div>│   │   └── <span class="leaf">📁 03_Esercizi_e_Verifiche/</span> <span class="note">compiti, temi, quiz Moduli</span></div>
+          <div>│   └── <span class="sub">📁 02_Argomento_02/</span></div>
+          <div>├── <span class="sub">📁 2B_Italiano/</span></div>
+          <div>└── <span class="sub">📁 3C_Italiano/</span></div>
+        </div>
+        <div class="card highlight-amber">
+          <h2>📌 3 Regole d'Oro per le Cartelle</h2>
+          <ul>
+            <li><strong>Prefissi numerici (<code>01_</code>, <code>02_</code>, <code>03_</code>)</strong>: mantengono sempre lo stesso ordine cronologico e didattico in tutte le classi.</li>
+            <li><strong>Template identico per ogni argomento</strong>: sapere subito dove sono partenza, semplificati e verifiche azzera il tempo perso a cercare file.</li>
+            <li><strong>Nomi parlanti e senza dati sensibili</strong>: mai nomi di alunni o diagnosi nei titoli delle cartelle o dei file (GDPR).</li>
+          </ul>
+        </div>
+      </div>
+      <details class="prompt-accordion">
+        <summary>
+          <span>👁️ Prompt per Antigravity — Progetta/Crea la tua Struttura Cartelle su Google Drive (Clicca per copiare)</span>
+          <span class="accordion-hint"></span>
+        </summary>
+        <div class="prompt-box"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt Drive</button>Agisci come assistente per l'organizzazione didattica su Google Drive.
+Insegno [MATERIA] nelle seguenti classi della Scuola Secondaria di Primo Grado: [es. 1A, 2B, 3C].
+Progetta (e crea in Google Drive dentro la cartella "Didattica_AS_2025_26") una struttura di cartelle ordinata per organizzare le lezioni delle mie classi, usando per ogni classe e per il primo argomento le 3 sottocartelle standard:
+- 01_Materiali_Partenza (appunti del docente, slide, PDF/foto libro)
+- 02_Semplificati_Multimediali (sintesi Easy-to-Read, glossari, mappe, risorse audio/visive)
+- 03_Esercizi_e_Verifiche (esercizi graduati, temi/tracce compiti, verifiche e quiz digitali).
+Mantieni nomi chiari, prefissi numerici e zero dati sensibili.</div>
+      </details>
     </section>
 
     <!-- SLIDE 5 -->
-    <section class="slide" data-block="Blocco 1 · Area 1 (00:00–01:50)" data-badge="b1" data-title="5. I 6 Esempi Pronti (Incontro 4)">
+    <section class="slide" data-block="Blocco 1 · Antigravity &amp; Drive (00:00–01:50)" data-badge="b1" data-title="5. Flusso Operativo: Argomento Completo">
       <div class="slide-header">
-        <div class="slide-kicker">Ricettario dei 30 Esempi · Clicca per Aprire e Copiare il Prompt</div>
-        <h1>6 Modelli Pronti per il Laboratorio dell'Incontro 4</h1>
+        <div class="slide-kicker">Demo Live · Dal Materiale Reale al Pacchetto Didattico Completo</div>
+        <h1>Come Costruiamo un Argomento Completo in 4 Passi</h1>
       </div>
       <div class="grid-2">
         <div class="card highlight-blue">
-          <h2>📘 Area Linguistica &amp; Matematica</h2>
-          <ul>
-            <li>
-              <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-06" target="_blank">#06 Italiano (1ª) ↗</a> · Banca Quiz Lessico &amp; Figurato<br/>
-              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-06', this)">📋 Apri &amp; Copia Prompt #06</button>
-            </li>
-            <li>
-              <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-09" target="_blank">#09 Matematica (3ª) ↗</a> · Equazioni + <em>Trova l'errore</em><br/>
-              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-09', this)">📋 Apri &amp; Copia Prompt #09</button>
-            </li>
-            <li>
-              <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-10" target="_blank">#10 Matematica (2ª) ↗</a> · Modulo Ramificato Percentuali<br/>
-              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-10', this)">📋 Apri &amp; Copia Prompt #10</button>
-            </li>
-          </ul>
+          <h2>1️⃣ Prepari la Cartella &amp; Inserisci la Fonte Reale</h2>
+          <p>Apri la cartella dell'argomento su Drive e carica in <code>01_Materiali_Partenza</code> i tuoi <strong>appunti reali</strong> (documento, slide o PDF/foto del libro).</p>
         </div>
         <div class="card highlight-green">
-          <h2>🌍 Lingue Straniere &amp; Geografia</h2>
-          <ul>
-            <li>
-              <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-12" target="_blank">#12 Inglese (2ª) ↗</a> · Past Simple (Zero trappole DSA)<br/>
-              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-12', this)">📋 Apri &amp; Copia Prompt #12</button>
-            </li>
-            <li>
-              <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-17" target="_blank">#17 Geografia (2ª) ↗</a> · Quiz Visivo Europa con Carte<br/>
-              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-17', this)">📋 Apri &amp; Copia Prompt #17</button>
-            </li>
-            <li>
-              <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-21" target="_blank">#21 2ª Lingua (2ª) ↗</a> · Dialoghi Situazionali (Wordwall)<br/>
-              <button type="button" class="ex-btn" onclick="openStepModal('modal-ex-21', this)">📋 Apri &amp; Copia Prompt #21</button>
-            </li>
-          </ul>
+          <h2>2️⃣ Generi Semplificati &amp; Multimediali</h2>
+          <p>Chiedi ad Antigravity di leggere <code>01_Materiali_Partenza</code> e salvare in <code>02_Semplificati_Multimediali</code> la <strong>sintesi Easy-to-Read</strong>, il glossario e una <strong>risorsa multimediale</strong> (mappa visiva/HTML o traccia audio/video).</p>
+        </div>
+        <div class="card highlight-purple">
+          <h2>3️⃣ Produci Esercizi, Temi &amp; Verifica</h2>
+          <p>Nello stesso progetto generi in <code>03_Esercizi_e_Verifiche</code> gli <strong>esercizi o temi per i compiti</strong> + la <strong>verifica multilivello</strong> e una <strong>tabella di 6–10 quesiti</strong> (LOTS → HOTS) pronta per il Blocco 2.</p>
+        </div>
+        <div class="card highlight-amber">
+          <h2>4️⃣ Revisione Critica (<em>Human-in-the-Loop</em>)</h2>
+          <p>Controlli l'accuratezza disciplinare e l'accessibilità (zero doppie negazioni, 3 opzioni chiare, linguaggio adatto alla classe) e chiedi affinamenti mirati direttamente dentro al progetto.</p>
         </div>
       </div>
     </section>
 
     <!-- SLIDE 6 -->
-    <section class="slide" data-block="Blocco 1 · Area 1 (00:00–01:50)" data-badge="b1" data-title="6. Lavoro 4 - Fase 4A (Banca Quesiti in Fogli)">
+    <section class="slide" data-block="Blocco 1 · Antigravity &amp; Drive (00:00–01:50)" data-badge="b1" data-title="6. Lavoro 4 - Fase 4A (Argomento Completo)">
       <div class="slide-header">
-        <div class="slide-kicker">🛠️ LAVORO PRATICO 4 · FASE 4A (50 Minuti · Area 1)</div>
-        <h1>Genera la Banca di 10 Quesiti in Google Fogli</h1>
+        <div class="slide-kicker">🛠️ LAVORO PRATICO 4 · FASE 4A (50 Minuti · Drive + Antigravity)</div>
+        <h1>Prepara un Argomento Completo Organico</h1>
       </div>
       <div class="card highlight-blue">
         <ol>
-          <li>Apri <strong>Google Gemini (<em>Thinking</em>)</strong>, espandi o copia il <strong>Prompt Template 4A</strong> qui sotto e personalizza classe, materia e argomento.</li>
-          <li>Verifica che Gemini restituisca tutte le <strong>9 colonne</strong> mostrate nello schema qui sotto.</li>
-          <li>Clicca su <strong>"Esporta in Fogli"</strong> e salva in <code>04_Incontro4_Banca_Quesiti_e_Quiz_Digitale</code>.</li>
+          <li><strong>Struttura Google Drive (<code>10'</code>)</strong>: crea la struttura delle cartelle per le tue classi e apri la cartella del tuo primo argomento con le 3 sottocartelle (<code>01_Materiali_Partenza</code>, <code>02_Semplificati_Multimediali</code>, <code>03_Esercizi_e_Verifiche</code>).</li>
+          <li><strong>Inserisci il materiale di partenza reale (<code>10'</code>)</strong>: carica in <code>01_Materiali_Partenza</code> un tuo materiale reale (appunti, dispensa, slide o PDF del libro; in alternativa usa un testo dal <em>Kit Materiali Campione</em>).</li>
+          <li><strong>Realizza il pacchetto completo con Antigravity (<code>30'</code>)</strong>: usa il <strong>Prompt Template 4A</strong> qui sotto per generare in modo organico le <strong>versioni semplificate e multimediali</strong> e i <strong>compiti di verifica</strong> (inclusa una mini-tabella di quesiti pronta per Google Moduli nel Blocco 2).</li>
         </ol>
-        <div class="cols-preview" role="region" aria-label="Anteprima delle 9 colonne della tabella per Google Fogli">
-          <div class="cols-preview-title">📊 Le 9 Colonne Esatte della Tabella (Pronte per "Esporta in Fogli" → Google Moduli)</div>
-          <div class="cols-chips">
-            <span class="col-chip"><strong>1.</strong> N.</span>
-            <span class="col-chip"><strong>2.</strong> Livello &amp; Codice <code>[A-D][1-6]</code></span>
-            <span class="col-chip"><strong>3.</strong> Testo della Domanda</span>
-            <span class="col-chip"><strong>4.</strong> Opzione A</span>
-            <span class="col-chip"><strong>5.</strong> Opzione B</span>
-            <span class="col-chip"><strong>6.</strong> Opzione C</span>
-            <span class="col-chip"><strong>7.</strong> Risposta Corretta</span>
-            <span class="col-chip key-col"><strong>8.</strong> 💡 Suggerimento (Scaffolding)</span>
-            <span class="col-chip key-col"><strong>9.</strong> 💬 Feedback Formativo</span>
-          </div>
+        <div class="step-badges" role="region" aria-label="Output attesi Fase 4A">
+          <span class="step-chip">📁 01 · Materiale di partenza reale</span>
+          <span class="step-chip green">🧩 02 · Sintesi Easy-to-Read + Risorsa multimediale</span>
+          <span class="step-chip purple">📝 03 · Compito di verifica + Tabella quesiti per Moduli</span>
         </div>
       </div>
       <details class="prompt-accordion">
         <summary>
-          <span>👁️ Prompt Template 4A — Banca di 10 Quesiti Inclusivi per Google Fogli (Clicca per mostrare / nascondere e copiare)</span>
+          <span>👁️ Prompt Template 4A — Argomento Completo Organico in Antigravity (Clicca per mostrare / copiare)</span>
           <span class="accordion-hint"></span>
         </summary>
-        <div class="prompt-box"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt 4A</button>[R - RUOLO] Agisci come esperto di progettazione di test e quiz inclusivi per la Scuola Secondaria di Primo Grado.
-[C - CLASSE] Classe [1ª / 2ª / 3ª] media — Materia: [MATERIA] — Argomento: [ARGOMENTO].
-[N - NUCLEI E SCALA LOTS -> HOTS] Genera una banca di 10 quesiti a scelta multipla così distribuiti:
-- 4 quesiti LOTS (1. Ricordare / 2. Comprendere — codice [A1, B2]);
-- 4 quesiti PONTE (3. Applicare / 4. Analizzare tramite brevi casi pratici — codice [C3, B4]);
-- 2 quesiti HOTS (4. Analizzare / 5. Valutare tramite "Individua l'errore nel ragionamento" — codice [C4, C5]).
-[A - ACCESSIBILITÀ BES/DSA/NAI] Rispetta questi vincoli in tutti i quesiti:
-- domande brevi e dirette, ZERO doppie negazioni (es. "Quale NON è scorretta..." è vietato);
-- 3 opzioni di risposta (A, B, C) chiare e della stessa lunghezza: 1 corretta e 2 distrattori plausibili basati su errori frequenti (niente trabocchetti lessicali o ortografici);
-- per ogni quesito aggiungi un breve "Suggerimento / Scaffolding" (senza svelare la risposta) e un "Feedback formativo" che spieghi con tono incoraggiante perché la risposta corretta è giusta e come correggere l'eventuale errore.
-[F - FORMATO DI OUTPUT] Restituisci ESCLUSIVAMENTE una tabella con queste 9 colonne esatte (pronta per "Esporta in Fogli"):
-N. | Livello LOTS/HOTS e Codice [A-D][1-6] | Testo della Domanda | Opzione A | Opzione B | Opzione C | Risposta Corretta | Suggerimento (Scaffolding) | Feedback Formativo per lo Studente</div>
+        <div class="prompt-box"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt 4A</button>[R - RUOLO] Agisci come co-progettista didattico esperto in inclusione (UDL, BES/DSA/NAI) e valutazione formativa per la Scuola Secondaria di Primo Grado.
+[C - PROGETTO E CLASSE] Classe [1ª / 2ª / 3ª] media — Materia: [MATERIA] — Argomento: [ARGOMENTO].
+Leggi attentamente il materiale di partenza reale caricato nella cartella "01_Materiali_Partenza" e usa ESCLUSIVAMENTE quei concetti chiave come riferimento, mantenendo coerenza terminologica in tutti i file.
+
+[N - OUTPUT ORGANICI DA PRODURRE]
+1. Nella cartella "02_Semplificati_Multimediali":
+   - una Sintesi Easy-to-Read (frasi brevi, parole chiave in grassetto, glossario di 6-8 termini essenziali);
+   - una Risorsa Multimediale/Visiva di supporto allo studio (scegli tra: mappa concettuale strutturata / scheda interattiva HTML / traccia pronta per Audio Overview o slide visive).
+2. Nella cartella "03_Esercizi_e_Verifiche":
+   - una scheda di Esercizi guidati o Tracce per i compiti graduati lungo la scala LOTS -> HOTS;
+   - una Verifica completa (con versione facilitata/equipollente e correttorio);
+   - una Tabella di 6-10 quesiti a scelta multipla inclusivi (3 opzioni A, B, C, zero doppie negazioni, Suggerimento e Feedback Formativo) pronta per costruire il Google Modulo del Blocco 2.
+
+[A - ACCESSIBILITÀ] Linguaggio chiaro (11-14 anni), zero doppie negazioni, distrattori diagnostici (mai trabocchetti ortografici per DSA), zero dati sensibili.</div>
       </details>
       <div class="timer-widget" data-minutes="50" data-label="Timer Laboratorio Fase 4A"></div>
     </section>
@@ -461,8 +454,8 @@ N. | Livello LOTS/HOTS e Codice [A-D][1-6] | Testo della Domanda | Opzione A | O
         <div class="card highlight-green">
           <h2>🟢 BINARIO BASE</h2>
           <ol>
-            <li>Crea un <strong>Google Modulo</strong> in <code>04_Incontro4_Banca_Quesiti_e_Quiz_Digitale</code> → <strong>Impostazioni → Trasforma in un quiz</strong>.</li>
-            <li>Inserisci 6 quesiti dal Foglio Google con <strong>Suggerimento</strong> nella descrizione (<code>⋮ → Descrizione</code>) e <strong>Feedback Formativo</strong> nella chiave di risposta.</li>
+            <li>Crea un <strong>Google Modulo</strong> dentro <code>03_Esercizi_e_Verifiche</code> del tuo argomento → <strong>Impostazioni → Trasforma in un quiz</strong>.</li>
+            <li>Inserisci 6 quesiti dalla tabella prodotta in Fase 4A con <strong>Suggerimento</strong> nella descrizione (<code>⋮ → Descrizione</code>) e <strong>Feedback Formativo</strong> nella chiave di risposta.</li>
             <li>Aggiungi almeno <strong>2 immagini</strong> di supporto.</li>
           </ol>
         </div>
@@ -470,7 +463,7 @@ N. | Livello LOTS/HOTS e Codice [A-D][1-6] | Testo della Domanda | Opzione A | O
           <h2>🔵 APPROFONDIMENTO</h2>
           <ol>
             <li>Costruisci nel Modulo <strong>1 percorso ramificato a 3–4 Sezioni</strong> (<code>⋮ → Vai alla sezione in base alla risposta</code>).</li>
-            <li>Testa l'importazione del Foglio Google in <strong>Wordwall</strong> o <strong>Quizizz</strong> (con <em>Timer Off</em>).</li>
+            <li>Testa l'importazione dei quesiti in <strong>Wordwall</strong> o <strong>Quizizz</strong> (con <em>Timer Off</em>).</li>
           </ol>
         </div>
       </div>
@@ -519,10 +512,11 @@ N. | Livello LOTS/HOTS e Codice [A-D][1-6] | Testo della Domanda | Opzione A | O
       </div>
       <div class="grid-2">
         <div class="card highlight-green">
-          <h2>✅ Nella tua cartella Drive</h2>
+          <h2>✅ Nella tua cartella Google Drive</h2>
           <ul>
-            <li>✔ Banca di <strong>10 quesiti inclusivi</strong> in Google Fogli</li>
-            <li>✔ Google Modulo Quiz con <strong>Feedback automatico</strong> <em>(e Ramificazione opzionale)</em></li>
+            <li>✔ Struttura di cartelle organizzata per <strong>classi e argomenti</strong></li>
+            <li>✔ <strong>Argomento completo</strong> (materiale di partenza reale + versioni semplificate e multimediali + compiti di verifica)</li>
+            <li>✔ <strong>Google Modulo Quiz</strong> con feedback automatico <em>(e ramificazione opzionale)</em></li>
             <li>🔒 <strong>Fai LOGOUT dal browser del laboratorio!</strong></li>
           </ul>
         </div>
@@ -536,201 +530,6 @@ N. | Livello LOTS/HOTS e Codice [A-D][1-6] | Testo della Domanda | Opzione A | O
       </div>
     </section>
   </main>
-
-  <!-- MODAL POPUPS PER I 6 ESEMPI DELL'INCONTRO 4 -->
-  <div id="modal-ex-06" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex06" aria-hidden="true">
-    <div class="step-modal-dialog">
-      <div class="step-modal-header">
-        <div class="step-modal-title-wrap">
-          <span class="step-modal-kicker">Esempio #06 · Italiano (1ª Media) · Gemini → Fogli → Google Moduli</span>
-          <h3 id="modal-title-ex06">📘 Banca Quiz Lessico, Polisemia &amp; Linguaggio Figurato</h3>
-        </div>
-        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
-      </div>
-      <div class="step-modal-body">
-        <div class="trainer-note" style="margin-top:0;">
-          <strong>Profilo:</strong> DSA e NAI (feedback immediato sul significato delle parole) · <strong>Scala:</strong> <code>LOTS [A2, B2] → Ponte [C3] → HOTS [B4, C5]</code>
-        </div>
-        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #06</button>[R] Agisci come docente di Italiano di 1ª media esperto in quiz digitali formativi.
-[C] Classe 1ª media (11 anni).
-[N] Genera una banca di 10 quesiti a scelta multipla sul Lessico (sinonimi, contrari, parole polisemiche, significato letterale vs figurato): 4 quesiti LOTS [A2, B2], 4 quesiti Ponte su frasi in contesto [C3, B4] e 2 quesiti HOTS "Quale frase usa la parola in modo improprio e perché?" [C5].
-[A] Ogni quesito deve avere 3 opzioni brevi (A, B, C), zero doppie negazioni, un suggerimento contestuale e un feedback formativo incoraggiante che spieghi il significato della parola in caso di errore (molto utile per studenti NAI e DSA).
-[F] Restituisci esclusivamente una tabella con colonne: N. | Livello e Codice [A-D][1-6] | Domanda | Opzione A | Opzione B | Opzione C | Risposta Corretta | Suggerimento | Feedback Formativo.</div>
-      </div>
-      <div class="step-modal-footer">
-        <div class="step-modal-nav"></div>
-        <div class="step-modal-nav">
-          <button type="button" onclick="switchStepModal('modal-ex-09')">#09 Matematica (3ª) ▶</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div id="modal-ex-09" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex09" aria-hidden="true">
-    <div class="step-modal-dialog">
-      <div class="step-modal-header">
-        <div class="step-modal-title-wrap">
-          <span class="step-modal-kicker">Esempio #09 · Matematica (3ª Media) · Gemini Thinking → Fogli</span>
-          <h3 id="modal-title-ex09">📐 Banca 10 Quesiti Equazioni + "Individua il passaggio errato"</h3>
-        </div>
-        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
-      </div>
-      <div class="step-modal-body">
-        <div class="trainer-note" style="margin-top:0;">
-          <strong>Profilo:</strong> Distrattori basati sui reali errori di segno/trasporto · <strong>Scala:</strong> <code>LOTS [B2, C1] → Ponte [C3] → HOTS [C4, C5]</code>
-        </div>
-        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #09</button>[R] Agisci come docente di Matematica di 3ª media. Controlla l'esattezza algebrica di ogni opzione.
-[C] Classe 3ª media (13-14 anni) — Argomento: Equazioni lineari di primo grado e traduzione di problemi in equazione.
-[N] Genera una tabella di 10 quesiti a scelta multipla (3 opzioni A, B, C):
-- 3 quesiti LOTS [B2, C1]: tradurre una frase in espressione algebrica (es. "Il doppio di un numero aumentato di 5 è uguale a 19");
-- 4 quesiti Ponte [C3]: risoluzione di equazioni a coefficienti interi semplici;
-- 3 quesiti HOTS [C4, C5]: "In quale passaggio della seguente equazione è stato commesso un errore nella regola del trasporto o del cambio di segno?".
-[A] I 2 distrattori devono corrispondere agli errori tipici degli studenti (es. dimenticare di cambiare segno spostando un termine), così che il "Feedback Formativo" spieghi esattamente come rimediare a quell'errore specifico.
-[F] Tabella pronta per "Esporta in Fogli": N. | Livello e Codice | Domanda | Opzione A | Opzione B | Opzione C | Risposta Corretta | Suggerimento | Feedback Formativo Dettagliato.</div>
-      </div>
-      <div class="step-modal-footer">
-        <div class="step-modal-nav">
-          <button type="button" onclick="switchStepModal('modal-ex-06')">◀ #06 Italiano</button>
-        </div>
-        <div class="step-modal-nav">
-          <button type="button" onclick="switchStepModal('modal-ex-10')">#10 Matematica (2ª) ▶</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div id="modal-ex-10" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex10" aria-hidden="true">
-    <div class="step-modal-dialog">
-      <div class="step-modal-header">
-        <div class="step-modal-title-wrap">
-          <span class="step-modal-kicker">Esempio #10 · Matematica (2ª Media) · Gemini → Google Moduli Ramificato</span>
-          <h3 id="modal-title-ex10">📐 Google Modulo Condizionale Ramificato su Percentuali e Sconti</h3>
-        </div>
-        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
-      </div>
-      <div class="step-modal-body">
-        <div class="trainer-note" style="margin-top:0;">
-          <strong>Profilo:</strong> Percorso adattivo con scaffolding mirato in caso di errore · <strong>Scala:</strong> <code>LOTS [B2] → Ponte [C3] → HOTS [C5, D5]</code>
-        </div>
-        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #10</button>[R] Agisci come progettista di quiz digitali adattivi in Google Moduli per la Matematica nella Secondaria di I grado.
-[C] Classe 2ª media — Argomento: Percentuali e calcolo dello sconto nella vita reale.
-[N] Progetta la struttura testuale completa di un Google Modulo ramificato in 4 Sezioni:
-- SEZIONE 1 (Domanda filtro - Ponte [C3]): "Uno zaino costa 60 euro ed è scontato del 20%. Quanto paghi alla cassa?" con 3 opzioni: A) 48 euro (corretta); B) 12 euro (errore tipico: ha calcolato lo sconto ma non lo ha tolto dal prezzo); C) 40 euro (errore: ha sottratto 20 euro invece del 20%).
-- SEZIONE 2A (Scaffolding per chi ha scelto B): spiega con un disegno testuale che 12 euro è lo sconto risparmiato e poni una domanda guidata più semplice per arrivare al prezzo finale.
-- SEZIONE 2B (Scaffolding per chi ha scelto C): spiega con una barra a 10 quadretti cosa significa 20% su 60 euro e proponi un quesito guidato di verifica.
-- SEZIONE 3 (Sfida HOTS [C5] per tutti): confrontare due promozioni diverse su un paio di scarpe e valutare quale conviene di più.
-[A] Linguaggio chiaro, incoraggiante e concreto.
-[F] Restituisci i testi pronti da copiare nelle 4 Sezioni di Google Moduli con le indicazioni esatte di ramificazione ("Se risponde A -> vai a Sezione 3...").</div>
-      </div>
-      <div class="step-modal-footer">
-        <div class="step-modal-nav">
-          <button type="button" onclick="switchStepModal('modal-ex-09')">◀ #09 Matematica (3ª)</button>
-        </div>
-        <div class="step-modal-nav">
-          <button type="button" onclick="switchStepModal('modal-ex-12')">#12 Inglese ▶</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div id="modal-ex-12" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex12" aria-hidden="true">
-    <div class="step-modal-dialog">
-      <div class="step-modal-header">
-        <div class="step-modal-title-wrap">
-          <span class="step-modal-kicker">Esempio #12 · Inglese (2ª Media) · Gemini → Fogli / Wordwall / Moduli</span>
-          <h3 id="modal-title-ex12">🇬🇧 Banca Quesiti Past Simple con Grammar Detective (Zero Trappole DSA)</h3>
-        </div>
-        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
-      </div>
-      <div class="step-modal-body">
-        <div class="trainer-note" style="margin-top:0;">
-          <strong>Profilo:</strong> DSA (zero distrattori ortografici visivamente confondenti) · <strong>Scala:</strong> <code>LOTS [A1, B2] → Ponte [C3] → HOTS [C4, C5]</code>
-        </div>
-        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #12</button>[R] Agisci come docente di Inglese di 2ª media esperto in valutazione linguistica inclusiva.
-[C] Classe 2ª media (12 anni, livello A1+/A2) — Argomento: Past Simple (affermativa, negativa con didn't + forma base, interrogativa).
-[N] Genera una banca di 10 quesiti a scelta multipla (3 opzioni A, B, C):
-- 4 quesiti LOTS/Ponte [B2, C3]: completare frasi in contesto con la forma corretta del Past Simple;
-- 3 quesiti Ponte [C3]: scegliere la domanda corretta per una risposta data;
-- 3 quesiti HOTS "Grammar Detective" [C4, C5]: individuare e correggere l'errore tipico (es. *"Yesterday I didn't went to school"*).
-[A] IMPORTANTE per gli alunni con dislessia/disortografia: i distrattori NON devono mai essere parole scritte con lettere invertite o errori ortografici visivamente confondenti (es. NON mettere "went / wnet / wetn"), ma devono testare la regola grammaticale (es. "didn't go / didn't went / not went"). Inserisci il feedback formativo in italiano semplice.
-[F] Tabella pronta per "Esporta in Fogli": N. | Livello e Codice | Sentence/Question | Option A | Option B | Option C | Correct Answer | Hint (in italiano) | Formative Feedback (in italiano).</div>
-      </div>
-      <div class="step-modal-footer">
-        <div class="step-modal-nav">
-          <button type="button" onclick="switchStepModal('modal-ex-10')">◀ #10 Matematica (2ª)</button>
-        </div>
-        <div class="step-modal-nav">
-          <button type="button" onclick="switchStepModal('modal-ex-17')">#17 Geografia ▶</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div id="modal-ex-17" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex17" aria-hidden="true">
-    <div class="step-modal-dialog">
-      <div class="step-modal-header">
-        <div class="step-modal-title-wrap">
-          <span class="step-modal-kicker">Esempio #17 · Geografia (2ª Media) · Gemini → Fogli → Google Moduli</span>
-          <h3 id="modal-title-ex17">🌍 Quiz Digitale Visivo su Ambienti ed Economia dell'Europa</h3>
-        </div>
-        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
-      </div>
-      <div class="step-modal-body">
-        <div class="trainer-note" style="margin-top:0;">
-          <strong>Profilo:</strong> Supporto iconico con carte/immagini per ogni item · <strong>Scala:</strong> <code>LOTS [A1, B2] → Ponte [B3, B4] → HOTS [B5]</code>
-        </div>
-        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #17</button>[R] Agisci come docente di Geografia di 2ª media.
-[C] Classe 2ª media (12 anni) — Argomento: Ambienti, popolazione e settori economici in Europa.
-[N] Genera una tabella di 10 quesiti a scelta multipla (3 opzioni A, B, C) pensati per essere accompagnati in Google Moduli da una carta tematica o da una fotografia:
-- 3 quesiti LOTS [A1, B2]: riconoscere ambienti europei e caratteristiche climatiche da una descrizione visiva;
-- 4 quesiti Ponte [B3, B4]: collegare le caratteristiche fisiche di una regione europea alle sue attività economiche (es. pianure alluvionali, porti del Mare del Nord, energia geotermica/eolica);
-- 3 quesiti HOTS [B5]: analizzare i dati di una mini-tabella su due Paesi europei e individuare l'affermazione corretta (o trovare l'errore in una conclusione geografica sbagliata).
-[A] Frasi brevi, zero doppie negazioni, indicazione per il docente di "[Quale immagine/carta inserire in Google Moduli per questa domanda]" e feedback formativo per lo studente.
-[F] Tabella pronta per "Esporta in Fogli": N. | Livello e Codice | Immagine consigliata per il Modulo | Domanda | Opzione A | Opzione B | Opzione C | Risposta Corretta | Suggerimento | Feedback Formativo.</div>
-      </div>
-      <div class="step-modal-footer">
-        <div class="step-modal-nav">
-          <button type="button" onclick="switchStepModal('modal-ex-12')">◀ #12 Inglese</button>
-        </div>
-        <div class="step-modal-nav">
-          <button type="button" onclick="switchStepModal('modal-ex-21')">#21 2ª Lingua ▶</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div id="modal-ex-21" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-ex21" aria-hidden="true">
-    <div class="step-modal-dialog">
-      <div class="step-modal-header">
-        <div class="step-modal-title-wrap">
-          <span class="step-modal-kicker">Esempio #21 · Francese / Spagnolo (2ª Media) · Gemini → Fogli / Wordwall</span>
-          <h3 id="modal-title-ex21">🇪🇸 Banca 10 Quesiti Comunicativi Situazionali (Al Ristorante / In Città)</h3>
-        </div>
-        <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
-      </div>
-      <div class="step-modal-body">
-        <div class="trainer-note" style="margin-top:0;">
-          <strong>Profilo:</strong> Approccio comunicativo-funzionale senza trappole di accento/doppie · <strong>Scala:</strong> <code>LOTS [A1, B2] → Ponte [C3] → HOTS [C4, B5]</code>
-        </div>
-        <div class="prompt-box" style="margin-top:0;"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt #21</button>[R] Agisci come docente di [Francese / Spagnolo] di 2ª media.
-[C] Classe 2ª media (12 anni, livello A1+) — Argomento: Funzioni comunicative "Ordinare al ristorante / Chiedere e dare indicazioni stradali in città".
-[N] Genera una tabella di 10 quesiti a scelta multipla (3 opzioni A, B, C):
-- 4 quesiti LOTS [A1, B2]: associare un'espressione chiave alla situazione corretta;
-- 4 quesiti Ponte [C3]: completare una mini-conversazione situazionale scegliendo la battuta coerente;
-- 2 quesiti HOTS [C4, B5]: "Trova l'intruso o l'errore comunicativo": in un breve dialogo un turista commette un errore grammaticale o di registro: individua qual è e scegli la correzione.
-[A] Non usare distrattori basati su micro-errori di accento grafico o doppie lettere che penalizzano gli alunni con disortografia; testa sempre la comprensione e la funzione comunicativa. Feedback formativo in italiano.
-[F] Tabella pronta per "Esporta in Fogli": N. | Livello e Codice | Dialogo/Domanda | Opzione A | Opzione B | Opzione C | Risposta Corretta | Suggerimento | Feedback Formativo.</div>
-      </div>
-      <div class="step-modal-footer">
-        <div class="step-modal-nav">
-          <button type="button" onclick="switchStepModal('modal-ex-17')">◀ #17 Geografia</button>
-        </div>
-        <div class="step-modal-nav">
-          <button type="button" onclick="closeStepModal()">✕ Chiudi</button>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <footer>
     <div>Corso di Formazione Docenti: <strong>VALUTARE PER CRESCERE</strong> · 5 Incontri da 4 Ore (Incontro 4 di 5)</div>

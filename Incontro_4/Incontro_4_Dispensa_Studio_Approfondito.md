@@ -1,52 +1,66 @@
 # Dispensa di Studio e Approfondimento — Incontro 4 di 5 (4 ore)
 
 ## VALUTARE PER CRESCERE
-### *Area 1 — Progettare domande e quiz con il supporto dell'IA (`2/20`) e Area 2 — Quiz digitali per la valutazione (`2/20`): da Google Gemini e Google Fogli a Google Moduli Ramificati, Wordwall e Quizizz*
+### *Progetti Didattici Organici con Antigravity & Google Drive (`2/20`) e Area 2 — Quiz digitali per la valutazione (`2/20`): da un Argomento Completo a Google Moduli Ramificati, Wordwall e Quizizz*
 
 > [!NOTE]
 > **Come utilizzare questa dispensa**  
-> Questo documento costituisce la **parte di studio approfondito e discorsivo** dell'**Incontro 4 (Giorno 4 di 5 · 4 ore)**, che unisce in un unico flusso operativo l'**Area 1 — Progettare domande e quiz con il supporto dell'IA** (`Blocco 1 · 2h`) e l'**Area 2 — Quiz digitali per la valutazione** (`Blocco 2 · 2h`). Ogni **termine tecnico** è spiegato nel testo e dotato di un **collegamento esterno autorevole**. Tutti i richiami agli **esempi disciplinari dell'Incontro 4** sono collegati direttamente al [Ricettario dei 30 Esempi](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md). In chiusura trovate il **Glossario Tecnico Linkato** (Capitolo 6) e la **Valutazione delle Fonti secondo il Criterio KSM** (Capitolo 7).
+> Questo documento costituisce la **parte di studio approfondito e discorsivo** dell'**Incontro 4 (Giorno 4 di 5 · 4 ore)**, che unisce in un unico flusso operativo la gestione di **progetti didattici organici con Antigravity e Google Drive** (`Blocco 1 · 2h`) e l'**Area 2 — Quiz digitali per la valutazione** (`Blocco 2 · 2h`). Ogni **termine tecnico** è spiegato nel testo e dotato di un **collegamento esterno autorevole**. In chiusura trovate il **Glossario Tecnico Linkato** (Capitolo 5) e la **Valutazione delle Fonti secondo il Criterio KSM** (Capitolo 6).
 
 ---
 
-## Capitolo 1 — Area 1: Progettare Quesiti Strutturati Inclusivi con Google Gemini
+## Capitolo 1 — Introduzione ad Antigravity e Gestione Organica dei Progetti Didattici
 
-### 1.1 Anatomia docimologica di un quesito a scelta multipla (*Multiple Choice Item*)
-Nella [docimologia](https://it.wikipedia.org/wiki/Docimologia) classica e moderna, un **[quesito a scelta multipla (*Multiple Choice Question* — MCQ)](https://it.wikipedia.org/wiki/Scelta_multipla)** ben costruito si compone di tre elementi strutturali:
-1. lo **Stimolo o Premessa (*Stem*)**: la domanda diretta o il micro-scenario che presenta il problema da risolvere;
-2. la **Chiave (*Key*)**: l'unica alternativa inequivocabilmente corretta;
-3. i **[Distrattori (*Distractors*)](https://en.wikipedia.org/wiki/Multiple_choice#Structure)**: le alternative errate ma plausibili per chi non ha ancora consolidato il concetto o la procedura.
+### 1.1 Oltre le singole chat: perché servono i progetti organici
+Fino a questo momento del percorso abbiamo lavorato prevalentemente tramite **singole conversazioni** su [Google Gemini](https://gemini.google.com/) o taccuini dedicati su [Google NotebookLM](https://notebooklm.google.com/). Questo approccio è eccellente per generare rapidamente un singolo documento, ma mostra rapidamente i suoi limiti quando il docente deve gestire **intere unità didattiche su più classi** durante l'anno scolastico:
+* in una chat isolata bisogna ricopiare ogni volta contesto, classe, appunti di riferimento e vincoli di accessibilità;
+* i materiali (appunti, schede semplificate, esercizi, verifiche) finiscono sparsi in file scollegati e **perdono coerenza terminologica e didattica**;
+* quando si modifica un approfondimento o si adatta l'argomento a un'altra classe, occorre aggiornare manualmente tutti i documenti uno per uno.
 
-Quando un docente utilizza [Google Gemini](https://gemini.google.com/) per generare una batteria di quiz per una classe della Scuola Secondaria di Primo Grado (11–14 anni), deve istruire il modello per evitare le **quattro insidie** che rendono molti test tradizionali discriminanti verso gli alunni con **[DSA (Legge 170/2010)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2010-10-08;170)**, **[ADHD](https://www.issalute.it/index.php/la-salute-dalla-a-alla-z-menu/a/adhd-disturbo-da-deficit-di-attenzione-e-iperattivita)** o **[Italiano L2 (NAI)](https://www.mim.gov.it/studenti-con-cittadinanza-non-italiana)**:
+**[Antigravity](https://antigravity.google/)** introduce un paradigma diverso: quello dell'**[ambiente agentico di progetto (*Agentic Workspace*)](https://en.wikipedia.org/wiki/Intelligent_agent)**. Anziché rispondere a un singolo prompt isolato, l'assistente IA opera dentro uno spazio di lavoro persistente (collegabile alle cartelle di [Google Drive](https://www.google.com/intl/it/drive/) e agli strumenti di [Google Workspace](https://workspace.google.com/intl/it/)), legge i file reali già presenti nell'unità didattica e produce o aggiorna più risorse in modo coordinato.
 
-| Insidia tradizionale nei Quiz | Perché penalizza BES / DSA / NAI | Regola di Prompt Engineering su Gemini |
+| Dimensione | Uso tramite Chat Frammentate | Progetto Organico in Antigravity |
 | :--- | :--- | :--- |
-| **1. Doppie negazioni nello stimolo** (*"Quale dei seguenti NON è estraneo..."*) | Raddoppia il carico sulla [memoria di lavoro](https://it.wikipedia.org/wiki/Memoria_di_lavoro) verbale; lo studente sa la regola ma sbaglia la logica della negazione. | *"Formula tutte le domande in forma affermativa diretta; divieto assoluto di doppie negazioni o domande con il NON."* |
-| **2. Quattro o cinque opzioni molto lunghe** (A, B, C, D, E) | Costringe un alunno con [dislessia](https://it.wikipedia.org/wiki/Dislessia) a leggere 120 parole per un singolo item, esaurendo il tempo a disposizione. | *"Usa 3 opzioni di risposta (A, B, C) brevi, sintatticamente parallele e della stessa lunghezza."* |
-| **3. Distrattori ortografici o visivamente confondenti** (es. in Inglese: *went / wnet / wetn*) | Non valuta la competenza grammaticale, ma colpisce direttamente il disturbo specifico di decodifica visiva (*crowding*). | *"I distrattori non devono mai basarsi su inversioni di lettere o micro-refusi ortografici, ma su errori concettuali o morfosintattici reali"* (vedi [Esempio #12 — Inglese](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-12)). |
-| **4. Opzioni "Tutte le precedenti" o "Nessuna delle precedenti"** | Aumentano l'ambiguità logica e impediscono di capire quale specifica [misconcezione](https://en.wikipedia.org/wiki/List_of_common_misconceptions) abbia guidato la scelta dello studente. | *"Non usare mai le opzioni 'Tutte le precedenti' o 'Nessuna delle precedenti'."* |
+| **Contesto** | Va reinserito o riassunto a ogni nuova chat. | **Persistente**: l'IA legge direttamente i file reali nella cartella dell'argomento. |
+| **Coerenza didattica** | Rischio di sintesi, esercizi e verifiche disallineati tra loro. | **Unificata**: stessi concetti chiave, lessico e livello scolastico (11–14 anni) in tutti i materiali. |
+| **Manutenzione e riuso** | Se cambi gli appunti devi rifare manualmente ogni risorsa. | **Coordinata**: aggiorni la fonte reale e riallinei sintesi, multimediali e verifiche. |
+| **Scalabilità su più classi** | File duplicati e difficili da ritrovare tra 1ª, 2ª e 3ª media. | **Strutturata**: architettura a cartelle chiara e replicabile anno dopo anno. |
+
+### 1.2 I 3 pilastri gestiti in maniera organica
+Il vantaggio decisivo di un progetto organico consiste nel far dialogare tre tipologie di risorse all'interno dello stesso argomento:
+1. **Appunti e materiali di partenza (la "fonte di verità")**: gli appunti reali del docente, le dispense, le presentazioni usate in classe, le foto o i PDF delle pagine del libro di testo. Tutto ciò che viene generato deriva da questa base autentica.
+2. **Sintesi, materiale semplificato e risorse multimediali**: a partire dagli appunti reali si ottengono versioni *[Easy-to-Read](https://www.inclusion-europe.eu/easy-to-read/)* pensate per alunni con **[DSA (Legge 170/2010)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2010-10-08;170)**, BES o **[Italiano L2 (NAI)](https://www.mim.gov.it/studenti-con-cittadinanza-non-italiana)**, glossari illustrati, mappe concettuali e **risorse multimediali** (schede interattive HTML, slide visive, tracce pronte per sintesi audio/video o NotebookLM), in piena coerenza con i principi **[UDL (*Universal Design for Learning*)](https://udlguidelines.cast.org/)**.
+3. **Esercizi, temi per i compiti e verifiche**: sempre partendo dagli stessi appunti reali, si realizzano esercizi graduati, tracce di temi e compiti per casa o in classe, verifiche multilivello bilanciate lungo la scala **[LOTS → HOTS](https://it.wikipedia.org/wiki/Tassonomia_di_Bloom)** e una **tabella di quesiti strutturati inclusivi** (3 opzioni brevi A/B/C, zero doppie negazioni, distrattori diagnostici, suggerimento e feedback formativo) pronta per alimentare i quiz digitali del Blocco 2.
 
 ---
 
-### 1.2 Sfatare un mito: progettare Quiz a Scelta Multipla di livello HOTS
-Un pregiudizio molto diffuso sostiene che i quiz a scelta multipla possano valutare soltanto la memoria meccanica (**[LOTS](https://it.wikipedia.org/wiki/Tassonomia_di_Bloom)** `1. Ricordare`). In realtà, attivando il modello di **[Ragionamento (*Thinking*)](https://ai.google.dev/gemini-api/docs/thinking?hl=it)** di Gemini, possiamo progettare quesiti chiusi o semistrutturati che valutano autenticamente i processi cognitivi intermedi e superiori (**[HOTS](https://en.wikipedia.org/wiki/Higher-order_thinking)** `3. Applicare`, `4. Analizzare`, `5. Valutare`):
-* **Quesiti basati su micro-scenari inediti (`[C3, B4]`)**: lo stimolo presenta una situazione concreta di 2–3 righe mai vista a lezione (es. un'azione di gioco in palestra nell'[Esempio #28 — Ed. Fisica](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-28) o una frase con uso figurato nell'[Esempio #06 — Italiano](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-06)) a cui applicare la regola.
-* **Quesiti di *Error Spotting* ("Individua il passaggio errato" — `[C4, C5]`)**: lo stimolo mostra un'equazione svolta in 3 passaggi ([Esempio #09 — Matematica](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-09)) o un dialogo in lingua straniera ([Esempio #21 — Francese/Spagnolo](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-21)), e le 3 opzioni chiedono di identificare **dove e perché** è stato commesso l'errore.
-* **Distrattori diagnostici basati sulle misconcezioni**: ogni distrattore viene progettato da Gemini per corrispondere a un preciso errore tipico degli studenti (es. nel calcolo dello sconto del 20% su 60 €, il distrattore `12 €` intercetta chi ha calcolato lo sconto ma ha dimenticato di sottrarlo dal prezzo, come nell'[Esempio #10 — Matematica](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-10)).
+## Capitolo 2 — Organizzare Google Drive per Classi e Preparare un Argomento Completo
 
-### 1.3 Oltre la scelta multipla: Cloze, Abbinamenti e Varianti Equivalenti
-Oltre ai quesiti a scelta multipla, Gemini permette di generare rapidamente:
-* **[Esercizi Cloze (testi a buchi mirati)](https://it.wikipedia.org/wiki/Cloze_test)**: utilissimi per alunni con disortografia o Italiano L2 se accompagnati da una **banca delle parole** (perché valutano la comprensione contestuale senza richiedere la rievocazione ortografica dal nulla);
-* **Varianti equivalenti (Fila A / Fila B e Prova di Recupero)**: chiedendo a Gemini di mantenere invariata la matrice tassonomica `[A-D][1-6]` cambiando solo i contesti esemplificativi o i valori numerici.
+### 2.1 Architettura delle cartelle in Google Drive per le diverse classi
+Perché un progetto organico funzioni davvero nella pratica quotidiana (e perché Antigravity possa orientarsi senza ambiguità tra i file), il primo passo operativo è dare a **[Google Drive](https://support.google.com/drive/?hl=it)** una struttura gerarchica ordinata e uniforme per tutte le classi seguite dal docente:
 
----
+```text
+📁 Didattica_AS_2025_26/
+├── 📁 1A_Italiano/                     (una cartella per ogni classe e disciplina)
+│   ├── 📁 01_Argomento_01/
+│   │   ├── 📁 01_Materiali_Partenza/        (appunti reali, PDF libro, slide)
+│   │   ├── 📁 02_Semplificati_Multimediali/ (sintesi Easy-to-Read, glossari, mappe, HTML/audio)
+│   │   └── 📁 03_Esercizi_e_Verifiche/      (esercizi, temi/compiti, verifiche, Google Moduli)
+│   └── 📁 02_Argomento_02/
+├── 📁 2B_Italiano/
+└── 📁 3C_Italiano/
+```
 
-## Capitolo 2 — Il Ponte Automatico verso l'Area 2: Esportare la Banca Quesiti in Google Fogli
+Tre buone pratiche rendono questa architettura sostenibile per tutto l'anno scolastico:
+* **Prefissi numerici fissi (`01_`, `02_`, `03_`)**: garantiscono che le cartelle compaiano sempre nell'ordine didattico corretto (partenza → studio accessibile → esercizi e valutazione).
+* **Template identico per ogni argomento**: consente di ritrovare subito qualsiasi file in qualsiasi classe e di riutilizzare o adattare l'unità l'anno successivo.
+* **Pieno rispetto del [GDPR](https://www.garanteprivacy.it/regolamentoue)**: i nomi delle cartelle e dei file non devono mai contenere nominativi di alunni, codici diagnostici o riferimenti a PEI/PDP reali.
 
-Chiedendo a Gemini di restituire l'intera banca di 10–12 quesiti in un'unica **tabella strutturata** con colonne fisse (`N. | Livello e Codice [A-D][1-6] | Domanda | Opzione A | Opzione B | Opzione C | Risposta Corretta | Suggerimento (Scaffolding) | Feedback Formativo`), il docente ottiene in un solo passaggio:
-1. il pulsante **"Esporta in Fogli"** che salva la banca quesiti in **[Google Fogli](https://support.google.com/docs/topic/9054603?hl=it)**;
-2. tutti i testi di **[scaffolding](https://it.wikipedia.org/wiki/Scaffolding)** e di **[feedback formativo](https://en.wikipedia.org/wiki/Corrective_feedback)** già pronti per essere inseriti in **[Google Moduli](https://www.google.it/intl/it/forms/about/)**;
-3. una tabella già compatibile per l'importazione rapida in piattaforme di **[gamification didattica](https://it.wikipedia.org/wiki/Gamification)** come **[Wordwall](https://wordwall.net/it)** e **[Quizizz](https://quizizz.com/)**.
+### 2.2 Il flusso dell'esercitazione pratica: dal materiale reale al ponte verso i Quiz Digitali
+Nell'esercitazione pratica (**Fase 4A**) il docente sperimenta l'intero ciclo di costruzione di **un argomento completo**:
+1. crea su Google Drive la propria struttura di cartelle per le classi e apre la prima cartella-argomento;
+2. inserisce in `01_Materiali_Partenza` un **materiale di partenza reale** (appunti, dispensa, slide o capitolo del libro);
+3. istruisce Antigravity a generare in modo organico le **versioni semplificate e multimediali** (`02_Semplificati_Multimediali`) e i **compiti di verifica** (`03_Esercizi_e_Verifiche`), includendo una tabella strutturata di 6–10 quesiti inclusivi (con *Suggerimento* e *Feedback Formativo*) che funge da ponte diretto verso **[Google Moduli](https://www.google.it/intl/it/forms/about/)**, **[Wordwall](https://wordwall.net/it)** e **[Quizizz](https://quizizz.com/)** nel Blocco 2.
 
 ---
 
@@ -109,6 +123,8 @@ Per il laboratorio dell'Incontro 4 sono pronti **6 esempi completi** nel [Ricett
 
 | Termine Tecnico | Spiegazione sintetica per il docente | Collegamento esterno di approfondimento |
 | :--- | :--- | :--- |
+| **Ambiente Agentico (*Antigravity*)** | Spazio di lavoro IA capace di leggere i file di un progetto (es. cartelle di Google Drive), mantenere coerenza tra più documenti e generare o aggiornare in modo organico sintesi, materiali multimediali e verifiche. | [Wikipedia EN — Intelligent agent](https://en.wikipedia.org/wiki/Intelligent_agent) |
+| **Architettura a Cartelle (*Google Drive*)** | Organizzazione gerarchica uniforme per anno scolastico, classe e argomento (`01_Materiali_Partenza`, `02_Semplificati_Multimediali`, `03_Esercizi_e_Verifiche`) che facilita sia il lavoro del docente sia l'orientamento dell'IA. | [Guida di Google Drive](https://support.google.com/drive/?hl=it) |
 | **Cloze Test (Testo a buchi)** | Prova di comprensione costituita da un testo in cui alcune parole chiave sono sostituite da spazi vuoti da completare (in ottica inclusiva, sempre con banca parole di supporto). | [Wikipedia IT — Cloze test](https://it.wikipedia.org/wiki/Cloze_test) |
 | **Distrattore (*Distractor*)** | Alternativa errata in un quesito a scelta multipla; un buon distrattore è plausibile e riflette un errore tipico di ragionamento, mai un trabocchetto lessicale o visivo. | [Wikipedia EN — Multiple choice structure](https://en.wikipedia.org/wiki/Multiple_choice#Structure) |
 | **Gamification (Ludicizzazione)** | Utilizzo di meccaniche tipiche del gioco (sfide, feedback immediato, livelli) in contesti educativi per aumentare il coinvolgimento e ridurre l'ansia valutativa. | [Wikipedia IT — Gamification](https://it.wikipedia.org/wiki/Gamification) |
