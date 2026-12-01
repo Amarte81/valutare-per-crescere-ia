@@ -75,6 +75,95 @@
       background: rgba(192, 132, 252, 0.12);
       border-color: var(--accent-purple);
     }
+    .steps-grid-4b {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.72rem;
+      margin-top: 0.15rem;
+    }
+    @media (max-width: 960px) {
+      .steps-grid-4b { grid-template-columns: 1fr; }
+    }
+    .steps-grid-4b .step-card {
+      padding: 0.68rem 0.9rem;
+      gap: 0.42rem;
+    }
+    .steps-grid-4b .step-card h2 {
+      font-size: 1.02rem;
+      line-height: 1.25;
+    }
+    .step-card-body-split {
+      display: grid;
+      grid-template-columns: 1.32fr 0.95fr;
+      gap: 0.7rem;
+      align-items: center;
+      flex: 1;
+    }
+    @media (max-width: 680px) {
+      .step-card-body-split { grid-template-columns: 1fr; }
+    }
+    .step-mini-list {
+      padding-left: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.22rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.32;
+    }
+    .step-mini-list strong { color: var(--text); }
+    .shot-thumb-btn {
+      padding: 0.22rem;
+      background: #020617;
+      border: 1.5px solid var(--border);
+      border-radius: 0.55rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.18rem;
+      cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .shot-thumb-btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .shot-thumb-btn img {
+      width: 100%;
+      height: auto;
+      border-radius: 0.36rem;
+      display: block;
+    }
+    .shot-thumb-cap {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-align: center;
+      padding: 0.06rem 0;
+    }
+    .step-modal-dialog {
+      max-width: 1080px;
+      max-height: 92vh;
+    }
+    .step-modal-body {
+      padding: 0.95rem 1.25rem;
+      gap: 0.7rem;
+    }
+    .step-modal-body ol {
+      gap: 0.35rem;
+    }
+    .step-modal-body li {
+      font-size: 0.92rem;
+      line-height: 1.42;
+    }
+    .step-modal-figure {
+      padding: 0.45rem;
+    }
+    .step-modal-figure img {
+      max-height: 46vh;
+      width: auto;
+      max-width: 100%;
+      margin: 0 auto;
+    }
 
     /* Mockups & SVG Animations (Slide 8 & 9) */
     .ui-mockup {
@@ -127,12 +216,15 @@
       background: rgba(74, 222, 128, 0.12);
       border-color: var(--accent-green);
     }
-    header { padding: 12px 24px; gap: 12px; }
-    header .brand { font-size: 16px; }
-    header .controls { gap: 8px; flex-wrap: wrap; }
-    header button, header select { font-size: 14px; padding: 7px 12px; }
-    header .badge { font-size: 13px; padding: 4px 12px; }
-    footer { font-size: 14px; padding: 9px 24px; }
+    .slide.compact-4b {
+      margin-top: -0.65rem;
+    }
+    header { padding: 10px 20px; gap: 10px; }
+    header .brand { font-size: 15px; white-space: nowrap; }
+    header .controls { gap: 6px; flex-wrap: nowrap; }
+    header button, header select { font-size: 13.5px; padding: 6px 10px; }
+    header .badge { font-size: 13px; padding: 4px 10px; }
+    footer { font-size: 14px; padding: 8px 24px; }
   </style>
 </head>
 <body>
@@ -445,29 +537,231 @@ Leggi attentamente il materiale di partenza reale caricato nella cartella "01_Ma
     </section>
 
     <!-- SLIDE 11 -->
-    <section class="slide" data-block="Blocco 2 · Area 2 (02:10–04:00)" data-badge="b2" data-title="11. Lavoro 4 - Fase 4B (Google Modulo)">
-      <div class="slide-header">
-        <div class="slide-kicker">🛠️ LAVORO PRATICO 4 · FASE 4B (55 Minuti · Area 2)</div>
-        <h1>Realizza il tuo Google Modulo Quiz Inclusivo</h1>
+    <section class="slide compact-4b" data-block="Blocco 2 · Area 2 (02:10–04:00)" data-badge="b2" data-title="11. Lavoro 4 - Fase 4B (Google Modulo)">
+      <div class="slide-header" style="margin-bottom:0.55rem; padding-bottom:0.35rem;">
+        <div class="slide-kicker">🛠️ LAVORO PRATICO 4 · FASE 4B · Guida Passo-Passo con Screenshot (Area 2)</div>
+        <h1 style="font-size:1.65rem;">Realizza il tuo Google Modulo Quiz Inclusivo (4 Step)</h1>
       </div>
-      <div class="grid-2">
-        <div class="card highlight-green">
-          <h2>🟢 BINARIO BASE</h2>
-          <ol>
-            <li>Crea un <strong>Google Modulo</strong> dentro <code>03_Esercizi_e_Verifiche</code> del tuo argomento → <strong>Impostazioni → Trasforma in un quiz</strong>.</li>
-            <li>Inserisci 6 quesiti dalla tabella prodotta in Fase 4A con <strong>Suggerimento</strong> nella descrizione (<code>⋮ → Descrizione</code>) e <strong>Feedback Formativo</strong> nella chiave di risposta.</li>
-            <li>Aggiungi almeno <strong>2 immagini</strong> di supporto.</li>
-          </ol>
+
+      <div class="steps-grid-4b">
+        <!-- STEP 4B.1 -->
+        <div class="step-card step-green">
+          <div class="step-card-top">
+            <span class="step-num">Step 4B.1 · 🟢 Base</span>
+            <span class="step-time">Setup Quiz</span>
+          </div>
+          <h2>1. Crea il Modulo in Drive &amp; Impostazioni Quiz</h2>
+          <div class="step-card-body-split">
+            <ol class="step-mini-list">
+              <li>Apri in Drive <code>03_Esercizi_e_Verifiche</code> → <strong>+ Nuovo → Moduli Google</strong> e rinomina il file.</li>
+              <li>Vai in <strong>Impostazioni</strong> → attiva <strong>Trasforma in un quiz</strong>.</li>
+              <li>Imposta <strong>Pubblicazione voti: Subito dopo ogni invio</strong>.</li>
+              <li>In <strong>Presentazione</strong> attiva <em>Barra di avanzamento</em> (lascia <strong>OFF</strong> ordine casuale).</li>
+            </ol>
+            <button type="button" class="shot-thumb-btn" onclick="openStepModal('modal-step-4b1', this)" title="Ingrandisci screenshot e guida Step 4B.1">
+              <img src="../Materiali_Trasversali/assets_lavoro4/01_step4b1_drive_nuovo_modulo_quiz.png" alt="Screenshot guida Step 4B.1: impostazioni quiz Google Moduli" />
+              <span class="shot-thumb-cap">🔍 Ingrandisci screenshot &amp; dettagli</span>
+            </button>
+          </div>
         </div>
-        <div class="card highlight-blue">
-          <h2>🔵 APPROFONDIMENTO</h2>
-          <ol>
-            <li>Costruisci nel Modulo <strong>1 percorso ramificato a 3–4 Sezioni</strong> (<code>⋮ → Vai alla sezione in base alla risposta</code>).</li>
-            <li>Testa l'importazione dei quesiti in <strong>Wordwall</strong> o <strong>Quizizz</strong> (con <em>Timer Off</em>).</li>
-          </ol>
+
+        <!-- STEP 4B.2 -->
+        <div class="step-card step-green">
+          <div class="step-card-top">
+            <span class="step-num">Step 4B.2 · 🟢 Base</span>
+            <span class="step-time">6 Quesiti UDL</span>
+          </div>
+          <h2>2. Domande, Suggerimenti, Immagini &amp; Feedback</h2>
+          <div class="step-card-body-split">
+            <ol class="step-mini-list">
+              <li>Inserisci <strong>6 quesiti</strong> dalla Fase 4A (<em>Scelta multipla</em>, 3 opzioni A/B/C, <strong>Obbligatorio ON</strong>).</li>
+              <li>Clicca <strong><code>⋮</code> → Descrizione</strong> e incolla il <strong>Suggerimento</strong>.</li>
+              <li>Clicca <strong>🖼️</strong> per aggiungere almeno <strong>2 immagini</strong> di supporto.</li>
+              <li>Apri <strong>☑️ Chiave di risposta</strong> → assegna punti, spunta la corretta → <strong>Aggiungi feedback</strong> (<em>Risposte errate</em>) → <strong>Salva</strong>.</li>
+            </ol>
+            <button type="button" class="shot-thumb-btn" onclick="openStepModal('modal-step-4b2', this)" title="Ingrandisci screenshot e guida Step 4B.2">
+              <img src="../Materiali_Trasversali/assets_lavoro4/02_step4b2_domanda_scaffolding_feedback.png" alt="Screenshot guida Step 4B.2: suggerimento, immagine e feedback formativo" />
+              <span class="shot-thumb-cap">🔍 Ingrandisci screenshot &amp; dettagli</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 4B.3 -->
+        <div class="step-card step-blue">
+          <div class="step-card-top">
+            <span class="step-num">Step 4B.3 · 🔵 Approfondimento</span>
+            <span class="step-time">Ramificazione</span>
+          </div>
+          <h2>3. Percorso Condizionale (3 Sezioni LOTS → HOTS)</h2>
+          <div class="step-card-body-split">
+            <ol class="step-mini-list">
+              <li>Clicca <strong><code>〓</code> Aggiungi sezione</strong> per creare: <em>Sez. 1 Filtro</em>, <em>Sez. 2 Rinforzo</em>, <em>Sez. 3 Sfida HOTS</em>.</li>
+              <li>Sulla domanda filtro clicca <strong><code>⋮</code> → Vai alla sezione in base alla risposta</strong>.</li>
+              <li>Collega: <strong>Corretta → Sezione 3</strong> · <strong>Errate → Sezione 2</strong>.</li>
+              <li>Verifica che dopo la <em>Sez. 2</em> prosegua alla <strong>Sezione 3</strong>.</li>
+            </ol>
+            <button type="button" class="shot-thumb-btn" onclick="openStepModal('modal-step-4b3', this)" title="Ingrandisci screenshot e guida Step 4B.3">
+              <img src="../Materiali_Trasversali/assets_lavoro4/03_step4b3_ramificazione_sezioni.png" alt="Screenshot guida Step 4B.3: ramificazione sezioni in Google Moduli" />
+              <span class="shot-thumb-cap">🔍 Ingrandisci screenshot &amp; dettagli</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 4B.4 -->
+        <div class="step-card step-purple">
+          <div class="step-card-top">
+            <span class="step-num">Step 4B.4 · 🤝 Collaudo &amp; Extra</span>
+            <span class="step-time">Test + Giochi</span>
+          </div>
+          <h2>4. Collaudo in Coppia &amp; Wordwall / Quizizz</h2>
+          <div class="step-card-body-split">
+            <ol class="step-mini-list">
+              <li>Clicca <strong>👁️ Anteprima</strong> (o invia il <strong>🔗 Link</strong> al collega di banco).</li>
+              <li>Compila <strong>sbagliando apposta</strong> la domanda filtro per verificare il salto alla <em>Sez. 2</em> e il <strong>Feedback</strong>.</li>
+              <li><em>Opzionale:</em> incolla i quesiti in <strong>Wordwall</strong> (<em>Cambia formato</em>) o <strong>Quizizz</strong> (<strong>⏱️ Timer OFF</strong> + <strong>🔊 Read Aloud ON</strong>).</li>
+            </ol>
+            <button type="button" class="shot-thumb-btn" onclick="openStepModal('modal-step-4b4', this)" title="Ingrandisci screenshot e guida Step 4B.4">
+              <img src="../Materiali_Trasversali/assets_lavoro4/04_step4b4_collaudo_anteprima_quizizz.png" alt="Screenshot guida Step 4B.4: anteprima collaudo e impostazioni Wordwall Quizizz" />
+              <span class="shot-thumb-cap">🔍 Ingrandisci screenshot &amp; dettagli</span>
+            </button>
+          </div>
         </div>
       </div>
-      <div class="timer-widget" data-minutes="55" data-label="Timer Laboratorio Fase 4B"></div>
+
+      <!-- MODAL STEP 4B.1 -->
+      <div id="modal-step-4b1" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-4b1" aria-hidden="true">
+        <div class="step-modal-dialog">
+          <div class="step-modal-header">
+            <div class="step-modal-title-wrap">
+              <span class="step-modal-kicker">Lavoro Pratico 4 · Fase 4B · Binario Base</span>
+              <h3 id="modal-title-4b1">🟢 Step 4B.1 — Crea il Google Modulo in Drive &amp; Attiva Modalità Quiz</h3>
+            </div>
+            <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+          </div>
+          <div class="step-modal-body">
+            <ol>
+              <li><strong>Apri la cartella corretta su Google Drive</strong>: entra nella sottocartella <code>03_Esercizi_e_Verifiche</code> dell'argomento preparato nella Fase 4A.</li>
+              <li><strong>Crea il file</strong>: clicca in alto a sinistra su <strong><code>+ Nuovo</code> → <code>Moduli Google</code> → <code>Modulo vuoto</code></strong> e assegna un titolo chiaro in alto a sinistra (es. <code>Quiz_Formativo_[Argomento]_2B</code>).</li>
+              <li><strong>Attiva la Modalità Quiz</strong>: clicca sulla scheda centrale <strong><code>Impostazioni</code></strong> e sposta su <strong>ON</strong> l'interruttore <strong><code>Trasforma in un quiz</code></strong>.</li>
+              <li><strong>Configura il feedback immediato</strong>: sotto <em>Pubblicazione dei voti</em> seleziona <strong><code>Subito dopo ogni invio</code></strong> e verifica che in <em>Impostazioni per gli intervistati</em> siano attive <strong>Domande senza risposta</strong>, <strong>Risposte corrette</strong> e <strong>Valori in punti</strong>.</li>
+              <li><strong>Imposta la Presentazione inclusiva</strong>: apri la sezione <strong><code>Presentazione</code></strong>, attiva <strong><code>Mostra barra di avanzamento</code></strong> (aiuta DSA/ADHD a orientarsi nel compito) e lascia <strong>DISATTIVATO</strong> <em>Ordina domande in modo casuale</em> per non alterare la scala <code>LOTS → HOTS</code> e le sezioni.</li>
+            </ol>
+            <figure class="step-modal-figure">
+              <img src="../Materiali_Trasversali/assets_lavoro4/01_step4b1_drive_nuovo_modulo_quiz.png" alt="Screenshot dettagliato Step 4B.1: creazione Google Modulo e configurazione scheda Impostazioni Quiz" />
+              <figcaption>Guida visiva Step 4B.1 — Scheda Impostazioni: Trasforma in un quiz, Subito dopo ogni invio e barra di avanzamento.</figcaption>
+            </figure>
+          </div>
+          <div class="step-modal-footer">
+            <span style="font-size:0.84rem; color:var(--muted);">Premi <code>Esc</code> o clicca fuori per chiudere</span>
+            <div class="step-modal-nav">
+              <button type="button" onclick="switchStepModal('modal-step-4b2')">Step 4B.2 ▶</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MODAL STEP 4B.2 -->
+      <div id="modal-step-4b2" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-4b2" aria-hidden="true">
+        <div class="step-modal-dialog">
+          <div class="step-modal-header">
+            <div class="step-modal-title-wrap">
+              <span class="step-modal-kicker">Lavoro Pratico 4 · Fase 4B · Binario Base</span>
+              <h3 id="modal-title-4b2">🟢 Step 4B.2 — Inserisci 6 Quesiti con Scaffolding, Immagini &amp; Feedback</h3>
+            </div>
+            <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+          </div>
+          <div class="step-modal-body">
+            <ol>
+              <li><strong>Inserisci 6 quesiti graduati</strong>: torna nella scheda <strong><code>Domande</code></strong> e copia dalla tabella della Fase 4A 6 quesiti bilanciati (<code>2 LOTS</code>, <code>2 Ponte</code>, <code>2 HOTS</code>), mantenendo il tipo <strong><code>Scelta multipla</code></strong> con 3 opzioni brevi (A, B, C) e l'interruttore <strong><code>Obbligatorio</code></strong> attivo.</li>
+              <li><strong>Aggiungi il Suggerimento (Scaffolding)</strong>: clicca sui tre puntini <strong><code>⋮</code></strong> in basso a destra nella scheda della domanda → spunta <strong><code>Descrizione</code></strong> → incolla l'aiuto breve nella riga che appare sotto al titolo.</li>
+              <li><strong>Aggiungi il supporto visivo UDL</strong>: in almeno <strong>2 quesiti</strong> clicca sull'icona <strong>🖼️ (Immagine)</strong> accanto al titolo della domanda per inserire una carta, uno schema o un grafico di supporto.</li>
+              <li><strong>Imposta la Chiave di risposta</strong>: clicca in basso a sinistra su <strong><code>☑️ Chiave di risposta</code></strong>, assegna il punteggio (es. <code>2 punti</code>) e seleziona l'unica opzione corretta.</li>
+              <li><strong>Inserisci il Feedback Formativo</strong>: nella stessa schermata clicca <strong><code>Aggiungi feedback sulla risposta</code></strong>, incolla nella scheda <strong><code>Risposte errate</code></strong> la spiegazione incoraggiante (e in <em>Risposte corrette</em> un breve rinforzo positivo), poi clicca <strong><code>Salva</code></strong> e <strong><code>Fine</code></strong>.</li>
+            </ol>
+            <figure class="step-modal-figure">
+              <img src="../Materiali_Trasversali/assets_lavoro4/02_step4b2_domanda_scaffolding_feedback.png" alt="Screenshot dettagliato Step 4B.2: descrizione scaffolding, immagine UDL e pannello feedback sulla risposta" />
+              <figcaption>Guida visiva Step 4B.2 — Come attivare Descrizione (⋮), inserire un'immagine (🖼️) e compilare il Feedback Formativo.</figcaption>
+            </figure>
+          </div>
+          <div class="step-modal-footer">
+            <div class="step-modal-nav">
+              <button type="button" onclick="switchStepModal('modal-step-4b1')">◀ Step 4B.1</button>
+            </div>
+            <div class="step-modal-nav">
+              <button type="button" onclick="switchStepModal('modal-step-4b3')">Step 4B.3 ▶</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MODAL STEP 4B.3 -->
+      <div id="modal-step-4b3" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-4b3" aria-hidden="true">
+        <div class="step-modal-dialog">
+          <div class="step-modal-header">
+            <div class="step-modal-title-wrap">
+              <span class="step-modal-kicker">Lavoro Pratico 4 · Fase 4B · Binario Approfondimento</span>
+              <h3 id="modal-title-4b3">🔵 Step 4B.3 — Costruisci il Percorso Ramificato a 3 Sezioni (LOTS → HOTS)</h3>
+            </div>
+            <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+          </div>
+          <div class="step-modal-body">
+            <ol>
+              <li><strong>Crea 3 Sezioni</strong>: usa l'ultimo pulsante <strong><code>〓</code> (Aggiungi sezione)</strong> nella barra flottante a destra per strutturare il blocco adattivo:
+                <strong>Sezione 1</strong> (<em>Domanda Filtro — Ponte C3</em>), <strong>Sezione 2</strong> (<em>Rinforzo Guidato con schema visivo + domanda semplice</em>) e <strong>Sezione 3</strong> (<em>Sfida HOTS C5 per tutti</em>).</li>
+              <li><strong>Attiva la logica condizionale</strong>: clicca sulla domanda filtro nella <em>Sezione 1</em> → apri il menu <strong><code>⋮</code></strong> in basso a destra → spunta <strong><code>Vai alla sezione in base alla risposta</code></strong>.</li>
+              <li><strong>Collega ogni opzione al suo bivio</strong>: usa i menu a tendina che compaiono a destra di ogni risposta:
+                opzione corretta (es. <strong>A</strong>) → <strong><code>Vai alla sezione 3 (Sfida HOTS)</code></strong>;
+                opzioni errate (<strong>B</strong> e <strong>C</strong>) → <strong><code>Vai alla sezione 2 (Rinforzo Guidato)</code></strong>.</li>
+              <li><strong>Ricongiungi il percorso</strong>: in fondo alla <em>Sezione 2</em> controlla che il menu riporti <strong><code>Dopo la sezione 2: Continua alla sezione successiva</code></strong>, così chi ha completato il rinforzo affronta comunque la <em>Sezione 3</em>!</li>
+            </ol>
+            <figure class="step-modal-figure">
+              <img src="../Materiali_Trasversali/assets_lavoro4/03_step4b3_ramificazione_sezioni.png" alt="Screenshot dettagliato Step 4B.3: pulsante Aggiungi sezione e menu Vai alla sezione in base alla risposta" />
+              <figcaption>Guida visiva Step 4B.3 — Aggiungi sezione (〓), attivazione dei bivi (⋮) e ricongiungimento verso la Sezione 3 HOTS.</figcaption>
+            </figure>
+          </div>
+          <div class="step-modal-footer">
+            <div class="step-modal-nav">
+              <button type="button" onclick="switchStepModal('modal-step-4b2')">◀ Step 4B.2</button>
+            </div>
+            <div class="step-modal-nav">
+              <button type="button" onclick="switchStepModal('modal-step-4b4')">Step 4B.4 ▶</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MODAL STEP 4B.4 -->
+      <div id="modal-step-4b4" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-4b4" aria-hidden="true">
+        <div class="step-modal-dialog">
+          <div class="step-modal-header">
+            <div class="step-modal-title-wrap">
+              <span class="step-modal-kicker">Lavoro Pratico 4 · Fase 4B · Collaudo &amp; Gamification</span>
+              <h3 id="modal-title-4b4">🤝 Step 4B.4 — Collaudo "Lato Studente" in Coppia &amp; Wordwall / Quizizz</h3>
+            </div>
+            <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+          </div>
+          <div class="step-modal-body">
+            <ol>
+              <li><strong>Apri l'Anteprima o condividi il link</strong>: clicca sull'icona occhio <strong><code>👁️ Anteprima</code></strong> in alto a destra (oppure <strong><code>Pubblica / Invia</code> → icona 🔗 Link</strong>) e scambia il link con il collega di banco.</li>
+              <li><strong>Testa sbagliando apposta</strong>: compila il quiz del collega selezionando <strong>volutamente un'opzione errata</strong> nella domanda filtro; verifica che si apra la <em>Sezione 2 (Rinforzo)</em> e che, cliccando <strong><code>Invia → Visualizza punteggio</code></strong>, il <strong>Feedback Formativo</strong> risulti chiaro, leggibile e incoraggiante.</li>
+              <li><strong>Wordwall (opzionale)</strong>: su <a href="https://wordwall.net/it" target="_blank" rel="noopener noreferrer">wordwall.net ↗</a> crea un <em>Quiz</em>, incolla le domande della tabella e prova <strong><code>Cambia formato</code></strong> (<em>Abbinamento, Carte, Cloze</em>) per profili BES/DSA/NAI.</li>
+              <li><strong>Quizizz (opzionale)</strong>: su <a href="https://quizizz.com/" target="_blank" rel="noopener noreferrer">quizizz.com ↗</a> usa <code>Crea → Quiz → Importa foglio di calcolo</code> e, prima di avviare, apri <em>Impostazioni</em> per configurare sempre <strong>⏱️ Timer: OFF</strong> e <strong>🔊 Read Aloud: ON</strong>.</li>
+            </ol>
+            <figure class="step-modal-figure">
+              <img src="../Materiali_Trasversali/assets_lavoro4/04_step4b4_collaudo_anteprima_quizizz.png" alt="Screenshot dettagliato Step 4B.4: anteprima studente con feedback automatico e impostazioni inclusive Wordwall e Quizizz" />
+              <figcaption>Guida visiva Step 4B.4 — Verifica "lato studente" dei bivi/feedback e regole d'oro per Wordwall e Quizizz inclusivi.</figcaption>
+            </figure>
+          </div>
+          <div class="step-modal-footer">
+            <div class="step-modal-nav">
+              <button type="button" onclick="switchStepModal('modal-step-4b3')">◀ Step 4B.3</button>
+            </div>
+            <div class="step-modal-nav">
+              <button type="button" onclick="closeStepModal()">✅ Ho completato la Fase 4B</button>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- SLIDE 12 -->

@@ -123,14 +123,29 @@ Dalla tabella di quesiti generata in Fase 4A possiamo creare in 2 minuti attivit
 
 ---
 
-### SLIDE 10 — 🛠️ LAVORO PRATICO 4 · FASE 4B (`02:50 – 03:45` · 55 minuti)
-### *Costruisci il tuo Google Modulo Inclusivo con Feedback (e Ramificazione)*
-* **🟢 BINARIO BASE ("Pronti Via")**:
-  1. Crea un nuovo **Google Modulo** dentro `03_Esercizi_e_Verifiche` del tuo argomento e attiva **"Trasforma in un quiz"**.
-  2. Inserisci 6 quesiti dalla tabella prodotta in Fase 4A completi di **Suggerimento** nella descrizione, **Feedback Formativo** nella chiave di risposta e almeno **2 immagini di supporto**.
-* **🔵 BINARIO APPROFONDIMENTO**:
-  1. Aggiungi al tuo Google Modulo un **blocco condizionale ramificato a 3 Sezioni** (`⋮ → Vai alla sezione in base alla risposta`) che porti chi sbaglia a una sezione di *scaffolding* e chi indovina alla sfida HOTS.
-  2. Importa la tabella di quesiti anche in **Wordwall** o **Quizizz** (senza timer).
+### SLIDE 10 — 🛠️ LAVORO PRATICO 4 · FASE 4B (`02:50 – 03:45` · Guida Passo-Passo in 4 Step)
+### *Costruisci il tuo Google Modulo Quiz Inclusivo con Screenshot Esplicativi*
+
+* **🟢 Step 4B.1 (Base) — Crea il Modulo in Drive & Impostazioni Quiz**:
+  1. Entra su Google Drive nella cartella `03_Esercizi_e_Verifiche` del tuo argomento → **`+ Nuovo` → `Moduli Google` → `Modulo vuoto`** e rinomina il file.
+  2. Apri la scheda **`Impostazioni`** → attiva **`Trasforma in un quiz`** → seleziona **`Subito dopo ogni invio`** (con *Risposte corrette* e *Valori in punti* attivi).
+  3. In **`Presentazione`** attiva **`Mostra barra di avanzamento`** e lascia **OFF** *Ordina domande in modo casuale*.
+  * ![Guida visiva Step 4B.1](../Materiali_Trasversali/assets_lavoro4/01_step4b1_drive_nuovo_modulo_quiz.png)
+* **🟢 Step 4B.2 (Base) — Inserisci 6 Quesiti con Suggerimento, Immagini & Feedback Formativo**:
+  1. Torna in **`Domande`** e incolla **6 quesiti** dalla Fase 4A (*Scelta multipla*, 3 opzioni A/B/C, **Obbligatorio ON**).
+  2. Clicca sui tre puntini **`⋮` → `Descrizione`** e incolla il **Suggerimento (*Scaffolding*)**.
+  3. Clicca sull'icona **🖼️ (Immagine)** accanto al titolo per aggiungere almeno **2 immagini** di supporto.
+  4. Clicca **`☑️ Chiave di risposta`** → assegna i punti, spunta l'opzione corretta → **`Aggiungi feedback sulla risposta`** → incolla la spiegazione in **`Risposte errate`** → **`Salva`** e **`Fine`**.
+  * ![Guida visiva Step 4B.2](../Materiali_Trasversali/assets_lavoro4/02_step4b2_domanda_scaffolding_feedback.png)
+* **🔵 Step 4B.3 (Approfondimento) — Percorso Condizionale Ramificato a 3 Sezioni (`LOTS → HOTS`)**:
+  1. Usa **`〓 Aggiungi sezione`** (barra laterale destra) per creare *Sezione 1 (Filtro)*, *Sezione 2 (Rinforzo Guidato)* e *Sezione 3 (Sfida HOTS)*.
+  2. Sulla domanda filtro clicca **`⋮` → `Vai alla sezione in base alla risposta`** e collega: **Corretta → Sezione 3** · **Errate → Sezione 2**.
+  3. Verifica in fondo alla *Sezione 2* l'impostazione **`Continua alla sezione successiva (Sezione 3)`**.
+  * ![Guida visiva Step 4B.3](../Materiali_Trasversali/assets_lavoro4/03_step4b3_ramificazione_sezioni.png)
+* **🤝 Step 4B.4 (Collaudo & Extra) — Collaudo "Lato Studente" in Coppia & Wordwall / Quizizz**:
+  1. Clicca **`👁️ Anteprima`** (o condividi il **`🔗 Link`** con il collega di banco) e **sbaglia apposta** la domanda filtro per verificare il salto alla *Sezione 2* e il **Feedback Formativo** dopo `Invia → Visualizza punteggio`.
+  2. *(Opzionale)* Importa i quesiti in **Wordwall** (*Cambia formato*) o **Quizizz** con **⏱️ Timer OFF** e **🔊 Read Aloud ON**.
+  * ![Guida visiva Step 4B.4](../Materiali_Trasversali/assets_lavoro4/04_step4b4_collaudo_anteprima_quizizz.png)
 
 ---
 
