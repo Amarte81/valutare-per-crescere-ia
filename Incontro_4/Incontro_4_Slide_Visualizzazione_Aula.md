@@ -86,35 +86,36 @@ Prima di produrre materiali, organizziamo su **Google Drive** un'architettura or
 
 ---
 
-## ☕ PAUSA CENTRALE (`01:50 – 02:10` · 20 minuti)
-*Pausa di 20 minuti! Al rientro (`02:10`): Area 2 — Google Moduli inclusivi e ramificati, Wordwall, Quizizz e Fase 4B.*
+## ☕ PAUSA CENTRALE — SLIDE 7 (`01:50 – 02:10` · 20 minuti)
+*Pausa di 20 minuti! Al rientro (`02:10`): Area 2 — Esempio guida KSM 40-40-20, Google Moduli ramificato, Fase 4B e Report risposte simulate.*
 
 ---
 
 ## 🔵 BLOCCO 2 · AREA 2 (`02:10 – 04:00` · 110 min / 2h nominali)
-### *Quiz Digitali per la Valutazione: Google Moduli Ramificati, Wordwall, Quizizz e Fase 4B (55')*
+### *Quiz Digitali per la Valutazione: Esempio Guida KSM 40-40-20, Google Moduli Ramificati, Fase 4B e Report Risultati*
 
 ---
 
-### SLIDE 7 — Le 4 Impostazioni Inclusive in Google Moduli
-1. **Impostazioni → Trasforma in un quiz** → Pubblicazione voti *"Subito dopo ogni invio"* (per dare feedback immediato).
-2. **`⋮ → Descrizione` sotto la domanda**: incolla il **Suggerimento (*Scaffolding*)** generato in Fase 4A.
-3. **Icona Immagine**: affianca una carta, uno schema o un'illustrazione (canale visivo UDL).
-4. **`Chiave di risposta → Aggiungi feedback sulla risposta`**: incolla il **Feedback Formativo** per trasformare ogni errore in una spiegazione immediata!
+### SLIDE 8 — Esempio Guida KSM 40-40-20 in Google Moduli (*Percentuali e Sconti nella Vita Reale*)
+* **Perché questo argomento**: è intuitivo per i docenti di ogni disciplina e mostra con estrema chiarezza come creare **sezioni dedicate alle risposte sbagliate** basate su errori reali.
+* **Bilanciamento KSM `40% – 40% – 20%` (Totale 10 punti)**:
+  * **📘 Asse K — Knowledge (`40% = 4 pt`)**: `Q1 + Q2` in Sezione 1 (*significato di 25% = 1/4* e *barra da 10 quadretti*).
+  * **🛠️ Asse S — Skills (`40% = 4 pt`)**: `Q3 Filtro` (*zaino da 60 € scontato del 20%*) + `Q4` (*percentuale da tabella*).
+  * **🧠 Asse M — Mindset & Mastery (`20% = 2 pt`)**: `Q5 Sfida HOTS` (*Caccia all'errore sul doppio sconto `-20%` e poi `-10% ≠ -30%`*).
+* **Sezioni a 0 punti per le risposte sbagliate su Q3**:
+  * **A (`48 €` — Corretta)** → salta direttamente alla **Sezione 3** (`Q4 + Q5`).
+  * **B (`12 €` — Solo sconto)** → va alla **Sezione 2A (0 pt: `60 € − 12 €`)** e poi alla Sezione 3.
+  * **C (`40 €` — Tolti 20 € fissi)** → va alla **Sezione 2B (0 pt: barra a 10 quadretti)** e poi alla Sezione 3.
 
 ---
 
-### SLIDE 8 — Il Quiz Adattivo Ramificato in Google Moduli (`Vai alla sezione in base alla risposta`)
-Come funziona il percorso ramificato **LOTS → HOTS** (vedi [Esempio #10 — Matematica](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-10)):
-* **Sezione 1 (Domanda Filtro)**: es. *"Zaino da 60 € scontato del 20%: quanto paghi?"*
-  * Se risponde **A (48 € — Corretta)** → salta direttamente alla **Sezione 3 (Sfida HOTS)**!
-  * Se risponde **B (12 € — Ha calcolato lo sconto ma non l'ha sottratto)** → va alla **Sezione 2A (Scaffolding mirato con schema visivo)** e poi alla Sezione 3.
-  * Se risponde **C (40 € — Ha tolto 20 € fissi)** → va alla **Sezione 2B (Barra a 10 quadretti)** e poi alla Sezione 3.
-* **Come si attiva**: pulsante `〓 Aggiungi sezione` + menu `⋮` in basso a destra sulla domanda → **"Vai alla sezione in base alla risposta"**.
+### SLIDE 9 — Animazione: Il Quiz Adattivo Ramificato (`Vai alla sezione in base alla risposta`)
+* Visualizzazione animata del flusso `Sezione 1 → Sezione 2A / 2B (Scaffolding a 0 pt) → Sezione 3 (Sfida HOTS C5)`.
+* **Come si attiva in 2 clic**: pulsante `〓 Aggiungi sezione` + menu `⋮` in basso a destra sulla domanda filtro → **"Vai alla sezione in base alla risposta"**.
 
 ---
 
-### SLIDE 9 — Wordwall e Quizizz: 2 Regole d'Oro per l'Inclusione
+### SLIDE 10 — Wordwall e Quizizz: 2 Regole d'Oro per l'Inclusione
 Dalla tabella di quesiti generata in Fase 4A possiamo creare in 2 minuti attività gamificate gratuite:
 * **Wordwall (`wordwall.net`)**: incolli le colonne della tabella e con 1 clic su *Cambia formato* passi da **Quiz** ad **Abbinamento**, **Carte** o **Completa la frase (Cloze)** (perfetto per BES/DSA/NAI).
 * **Quizizz (`quizizz.com`)**: importa il Foglio Google e ricorda sempre due impostazioni:
@@ -123,34 +124,42 @@ Dalla tabella di quesiti generata in Fase 4A possiamo creare in 2 minuti attivit
 
 ---
 
-### SLIDE 10 — 🛠️ LAVORO PRATICO 4 · FASE 4B (`02:50 – 03:45` · Guida Passo-Passo in 4 Step)
-### *Costruisci il tuo Google Modulo Quiz Inclusivo con Screenshot Esplicativi*
-
+### SLIDE 11 — 🛠️ LAVORO PRATICO 4 · FASE 4B (Guida Passo-Passo in 4 Step con Esempio KSM 40-40-20)
+* **Modello di riferimento pronto (sola lettura per tutti)**: [📘 Esempio Completo Quiz KSM 40-40-20 (Percentuali e Sconti)](https://docs.google.com/document/d/1w88YITe3iGcdE8LIwI5FqOVZZ-OOiOKql0kJp4PeyM8/edit?usp=sharing)
 * **🟢 Step 4B.1 (Base) — Crea il Modulo in Drive & Impostazioni Quiz**:
-  1. Entra su Google Drive nella cartella `03_Esercizi_e_Verifiche` del tuo argomento → **`+ Nuovo` → `Moduli Google` → `Modulo vuoto`** e rinomina il file.
-  2. Apri la scheda **`Impostazioni`** → attiva **`Trasforma in un quiz`** → seleziona **`Subito dopo ogni invio`** (con *Risposte corrette* e *Valori in punti* attivi).
-  3. In **`Presentazione`** attiva **`Mostra barra di avanzamento`** e lascia **OFF** *Ordina domande in modo casuale*.
+  1. Entra in `03_Esercizi_e_Verifiche` → **`+ Nuovo` → `Moduli Google` → `Modulo vuoto`** e rinomina il file.
+  2. In **`Impostazioni`** attiva **`Trasforma in un quiz`** → **`Subito dopo ogni invio`**; in **`Presentazione`** attiva **`Mostra barra di avanzamento`** e lascia **OFF** *Ordina domande in modo casuale*.
   * ![Guida visiva Step 4B.1](../Materiali_Trasversali/assets_lavoro4/01_step4b1_drive_nuovo_modulo_quiz.png)
-* **🟢 Step 4B.2 (Base) — Inserisci 6 Quesiti con Suggerimento, Immagini & Feedback Formativo**:
-  1. Torna in **`Domande`** e incolla **6 quesiti** dalla Fase 4A (*Scelta multipla*, 3 opzioni A/B/C, **Obbligatorio ON**).
-  2. Clicca sui tre puntini **`⋮` → `Descrizione`** e incolla il **Suggerimento (*Scaffolding*)**.
-  3. Clicca sull'icona **🖼️ (Immagine)** accanto al titolo per aggiungere almeno **2 immagini** di supporto.
-  4. Clicca **`☑️ Chiave di risposta`** → assegna i punti, spunta l'opzione corretta → **`Aggiungi feedback sulla risposta`** → incolla la spiegazione in **`Risposte errate`** → **`Salva`** e **`Fine`**.
+* **🟢 Step 4B.2 (Base) — Quesiti KSM 40-40-20, Aiuti, Immagini & Feedback**:
+  1. Inserisci **5 quesiti da 2 pt (`10 pt`)**: `2 K (40%)` + `2 S (40%)` + `1 M (20%)`, 3 opzioni A/B/C, **Obbligatorio ON**.
+  2. Attiva **`⋮` → `Descrizione`** (*Suggerimento*), inserisci almeno **2 immagini** (`🖼️`) e compila **`☑️ Chiave di risposta` → `Aggiungi feedback sulla risposta`** (*Risposte errate*).
   * ![Guida visiva Step 4B.2](../Materiali_Trasversali/assets_lavoro4/02_step4b2_domanda_scaffolding_feedback.png)
-* **🔵 Step 4B.3 (Approfondimento) — Percorso Condizionale Ramificato a 3 Sezioni (`LOTS → HOTS`)**:
-  1. Usa **`〓 Aggiungi sezione`** (barra laterale destra) per creare *Sezione 1 (Filtro)*, *Sezione 2 (Rinforzo Guidato)* e *Sezione 3 (Sfida HOTS)*.
-  2. Sulla domanda filtro clicca **`⋮` → `Vai alla sezione in base alla risposta`** e collega: **Corretta → Sezione 3** · **Errate → Sezione 2**.
-  3. Verifica in fondo alla *Sezione 2* l'impostazione **`Continua alla sezione successiva (Sezione 3)`**.
+* **🔵 Step 4B.3 (Approfondimento) — Sezioni per Risposte Sbagliate (`2A / 2B` a 0 pt)**:
+  1. Con **`〓 Aggiungi sezione`** crea *Sezione 2A* (errore B) e *Sezione 2B* (errore C) a **0 punti**, seguite dalla *Sezione 3 HOTS*.
+  2. Su Q3 attiva **`⋮` → `Vai alla sezione in base alla risposta`** (`A → Sez. 3`, `B → Sez. 2A`, `C → Sez. 2B`) e imposta fine *Sez. 2A / 2B* su **`Vai alla sezione 3`**.
   * ![Guida visiva Step 4B.3](../Materiali_Trasversali/assets_lavoro4/03_step4b3_ramificazione_sezioni.png)
-* **🤝 Step 4B.4 (Collaudo & Extra) — Collaudo "Lato Studente" in Coppia & Wordwall / Quizizz**:
-  1. Clicca **`👁️ Anteprima`** (o condividi il **`🔗 Link`** con il collega di banco) e **sbaglia apposta** la domanda filtro per verificare il salto alla *Sezione 2* e il **Feedback Formativo** dopo `Invia → Visualizza punteggio`.
-  2. *(Opzionale)* Importa i quesiti in **Wordwall** (*Cambia formato*) o **Quizizz** con **⏱️ Timer OFF** e **🔊 Read Aloud ON**.
+* **🤝 Step 4B.4 (Collaudo & Extra) — Collaudo in Coppia & Wordwall / Quizizz**:
+  1. Clicca **`👁️ Anteprima`** (o invia il **`🔗 Link`** al collega) e **sbaglia apposta Q3** per verificare bivi `2A/2B` e **Feedback Formativo**.
+  2. *(Opzionale)* Importa i quesiti in **Wordwall** (*Cambia formato*) o **Quizizz** (**⏱️ Timer OFF** + **🔊 Read Aloud ON**).
   * ![Guida visiva Step 4B.4](../Materiali_Trasversali/assets_lavoro4/04_step4b4_collaudo_anteprima_quizizz.png)
 
 ---
 
-### SLIDE 11 — Lettura delle Statistiche d'Errore e Chiusura Incontro 4 (`03:45 – 04:00` · 15 min)
-* In Google Moduli → **`Risposte → Riepilogo`**: il grafico **"Domande in cui si riscontrano spesso errori"** ti mostra subito quale concetto riprendere in classe il giorno dopo!
+### SLIDE 12 — Statistiche d'Errore (*Item Analysis*) & Link all'Esempio Completo (Sola Lettura)
+* In Google Moduli → **`Risposte → Riepilogo`**: il box **"Domande in cui si riscontrano spesso errori"** segnala subito i quesiti sotto il 50% (nell'esempio: **Q3 Filtro 45%** e **Q5 HOTS 40%**).
+* 🔓 **Link pubblico in sola lettura per tutti (collegato alle Schermate 8 e 11)**:
+  * **[📘 Apri Esempio Quiz KSM 40-40-20 (Google Doc — Sola Lettura)](https://docs.google.com/document/d/1w88YITe3iGcdE8LIwI5FqOVZZ-OOiOKql0kJp4PeyM8/edit?usp=sharing)**
+
+---
+
+### SLIDE 13 — Report Risposte Simulate (20 Alunni) & Assegnazione Differenziata in Classroom
+* 📈 **Link pubblico in sola lettura per tutti (Report con 20 risposte simulate e Dashboard KSM 40-40-20)**:
+  * **[📊 Apri Report Analisi Risposte Simulate KSM 40-40-20 (Google Fogli — Sola Lettura)](https://docs.google.com/spreadsheets/d/147-IY1wIRDeLmbGJGeISsyXsq80YQ3z9zfTMcIV1gyM/edit?usp=sharing)**
+  * Mostra la media per assi (`K 83%`, `S 58%`, `M 40%`), l'efficacia dei bivi `2A/2B` (**10 studenti su 11 recuperano subito!**) e la suddivisione automatica nei **3 sottogruppi per Google Classroom** (`5 Rinforzo K`, `6 Consolidamento S/M`, `9 Potenziamento HOTS`) da assegnare senza stigma con `Per: Studenti selezionati`.
+
+---
+
+### SLIDE 14 — Checklist Finale & Ponte verso l'Incontro 5 (`03:50 – 04:00`)
 * **Checklist di fine Incontro 4**:
   - [x] Struttura di cartelle su Google Drive organizzata per **classi e argomenti**;
   - [x] **Argomento completo** (materiale di partenza reale + versioni semplificate e multimediali + compiti di verifica) creato in modo organico con Antigravity;

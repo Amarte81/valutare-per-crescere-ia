@@ -219,6 +219,89 @@
     .slide.compact-4b {
       margin-top: -0.65rem;
     }
+    .ksm-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.7rem;
+      margin-top: 0.75rem;
+    }
+    @media (max-width: 820px) {
+      .ksm-strip { grid-template-columns: 1fr; }
+    }
+    .ksm-pill {
+      background: #020617;
+      border: 1.5px solid var(--border);
+      border-radius: 0.7rem;
+      padding: 0.55rem 0.8rem;
+      font-size: 0.86rem;
+      line-height: 1.38;
+    }
+    .ksm-pill.k { border-color: var(--accent); }
+    .ksm-pill.s { border-color: var(--accent-green); }
+    .ksm-pill.m { border-color: var(--accent-purple); }
+    .ksm-pill-head {
+      font-weight: 800;
+      font-size: 0.9rem;
+      margin-bottom: 0.18rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .ksm-pill.k .ksm-pill-head { color: var(--accent); }
+    .ksm-pill.s .ksm-pill-head { color: var(--accent-green); }
+    .ksm-pill.m .ksm-pill-head { color: var(--accent-purple); }
+    .example-link-box {
+      margin-top: 0.75rem;
+      background: linear-gradient(95deg, rgba(56, 189, 248, 0.13), rgba(74, 222, 128, 0.13));
+      border: 1.5px solid var(--accent);
+      border-radius: 0.8rem;
+      padding: 0.75rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .example-link-box.amber {
+      background: linear-gradient(95deg, rgba(251, 191, 36, 0.14), rgba(56, 189, 248, 0.12));
+      border-color: var(--accent-amber);
+    }
+    .pub-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--accent);
+      color: #020617;
+      font-weight: 800;
+      font-size: 0.88rem;
+      padding: 0.48rem 0.9rem;
+      border-radius: 0.55rem;
+      text-decoration: none;
+      white-space: nowrap;
+      border: none;
+      cursor: pointer;
+    }
+    .pub-btn:hover { background: #7dd3fc; color: #020617; text-decoration: none; }
+    .pub-btn.green { background: var(--accent-green); color: #052e16; }
+    .pub-btn.green:hover { background: #86efac; }
+    .pub-btn.ghost {
+      background: #020617;
+      color: var(--accent);
+      border: 1.5px solid var(--accent);
+    }
+    .pub-btn.ghost:hover { background: rgba(56, 189, 248, 0.18); color: #fff; }
+    .mini-example-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      background: rgba(56, 189, 248, 0.11);
+      border: 1px solid var(--accent);
+      border-radius: 0.6rem;
+      padding: 0.36rem 0.75rem;
+      margin-bottom: 0.45rem;
+      font-size: 0.82rem;
+    }
     header { padding: 10px 20px; gap: 10px; }
     header .brand { font-size: 15px; white-space: nowrap; }
     header .controls { gap: 6px; flex-wrap: nowrap; }
@@ -445,30 +528,51 @@ Leggi attentamente il materiale di partenza reale caricato nella cartella "01_Ma
       </div>
     </section>
 
-    <!-- SLIDE 8 (MOCKUP SCHERMATA GOOGLE MODULI) -->
-    <section class="slide" data-block="Blocco 2 · Area 2 (02:10–04:00)" data-badge="b2" data-title="8. Schermata: Google Moduli Inclusivo">
-      <div class="kicker">Blocco 2 (`02:10 – 04:00`) · Area 2: Quiz Digitali per la Valutazione</div>
-      <h1>Schermata di una Domanda Inclusiva in Google Moduli</h1>
-      <div class="ui-mockup">
-        <div class="ui-top">
-          <span>📝 Google Moduli · Modalità Quiz ("Pubblica voti: Subito dopo ogni invio")</span>
-          <span class="pulse-badge">Punti: 2</span>
+    <!-- SLIDE 8 (ESEMPIO GUIDA KSM 40-40-20 + MOCKUP GOOGLE MODULI) -->
+    <section class="slide" data-block="Blocco 2 · Area 2 (02:10–04:00)" data-badge="b2" data-title="8. Esempio Guida KSM 40-40-20 in Google Moduli">
+      <div class="kicker">Blocco 2 (`02:10 – 04:00`) · Caso Guida Trasversale KSM 40-40-20 · Percentuali e Sconti nella Vita Reale</div>
+      <h1>Esempio Guida: Quiz Adattivo KSM 40-40-20 (10 pt)</h1>
+
+      <div class="ksm-strip" role="region" aria-label="Ripartizione KSM 40-40-20 dell'esempio">
+        <div class="ksm-pill k">
+          <div class="ksm-pill-head"><span>📘 K — Knowledge</span><span>40% · 4 pt</span></div>
+          <div><strong>Q1 + Q2 (Sez. 1 · LOTS)</strong>: significato di <code>25% = 1/4</code> e lettura barra da 10 quadretti.</div>
         </div>
-        <div style="padding:1.3rem 1.6rem;">
-          <p style="font-weight:800; font-size:calc(1.5rem * var(--scale));">Domanda 3 · Uno zaino costa 60 € ed è scontato del 20%. Quanto paghi alla cassa?</p>
-          <p style="color:var(--blue); font-size:calc(1.25rem * var(--scale)); margin:0.35rem 0 0.8rem;">💡 <em>Descrizione (Scaffolding): Calcola prima lo sconto (20% di 60 €) e poi toglilo dal prezzo iniziale!</em></p>
-          <div class="grid-2" style="margin-top:0.4rem;">
-            <div>
-              <p>🔘 <strong>A) 48 €</strong> → <em>Vai alla Sezione 3 (Sfida HOTS)</em></p>
-              <p>⚪ <strong>B) 12 €</strong> → <em>Vai alla Sezione 2A (Rinforzo: hai trovato lo sconto!)</em></p>
-              <p>⚪ <strong>C) 40 €</strong> → <em>Vai alla Sezione 2B (Rinforzo: barra 10 quadretti)</em></p>
+        <div class="ksm-pill s">
+          <div class="ksm-pill-head"><span>🛠️ S — Skills</span><span>40% · 4 pt</span></div>
+          <div><strong>Q3 Filtro + Q4 (Ponte)</strong>: calcolo prezzo scontato (con <strong>bivi 2A/2B a 0 pt</strong>) e % da tabella.</div>
+        </div>
+        <div class="ksm-pill m">
+          <div class="ksm-pill-head"><span>🧠 M — Mindset</span><span>20% · 2 pt</span></div>
+          <div><strong>Q5 Sfida HOTS (Sez. 3)</strong>: <em>Caccia all'errore</em> sul doppio sconto (<code>-20%</code> e poi <code>-10% ≠ -30%</code>).</div>
+        </div>
+      </div>
+
+      <div class="ui-mockup" style="margin-top:0.75rem;">
+        <div class="ui-top">
+          <span>📝 Sezione 1 · Domanda Filtro Q3 (Asse S · Ponte C3 · "Subito dopo ogni invio")</span>
+          <span class="pulse-badge">Punti: 2 / 10</span>
+        </div>
+        <div style="padding:1rem 1.35rem;">
+          <p style="font-weight:800; font-size:calc(1.38rem * var(--scale));">Q3 · Uno zaino costa 60 € ed è scontato del 20%. Quanto paghi alla cassa?</p>
+          <p style="color:var(--blue); font-size:calc(1.14rem * var(--scale)); margin:0.25rem 0 0.65rem;">💡 <em>Descrizione (Scaffolding): Calcola prima lo sconto (20% di 60 €) e poi toglilo dal prezzo iniziale!</em></p>
+          <div class="grid-2" style="margin-top:0.3rem;">
+            <div style="font-size:0.95rem;">
+              <p>🔘 <strong>A) 48 €</strong> → <em>Salta alla <strong>Sezione 3</strong> (Q4 + Sfida HOTS Q5)</em></p>
+              <p>⚪ <strong>B) 12 €</strong> <em>(solo sconto)</em> → <em><strong>Sez. 2A</strong> (0 pt: 60 € − 12 €) → Sez. 3</em></p>
+              <p>⚪ <strong>C) 40 €</strong> <em>(−20 € fissi)</em> → <em><strong>Sez. 2B</strong> (0 pt: barra 10 quadretti) → Sez. 3</em></p>
             </div>
-            <div style="background:var(--green-bg); border:2px solid var(--green); border-radius:0.75rem; padding:0.85rem;">
-              <p style="font-size:calc(1.25rem * var(--scale)); font-weight:700; color:var(--green);">☑️ Chiave di risposta → Feedback automatico</p>
-              <p style="font-size:calc(1.15rem * var(--scale));">Incolla qui la colonna <strong>Feedback Formativo</strong> del tuo Foglio Google!</p>
+            <div style="background:var(--green-bg); border:2px solid var(--green); border-radius:0.75rem; padding:0.7rem 0.85rem;">
+              <p style="font-size:0.96rem; font-weight:700; color:var(--green);">☑️ Perché funziona per ogni docente</p>
+              <p style="font-size:0.88rem; margin-top:0.2rem;">Ogni risposta errata apre subito una <strong>sezione specifica a 0 punti</strong> costruita sull'errore reale, senza abbassare il voto finale!</p>
             </div>
           </div>
         </div>
+      </div>
+
+      <div class="example-link-box" style="margin-top:0.65rem; padding:0.55rem 0.9rem;">
+        <span style="font-size:0.9rem;">🔗 <strong>Esempio completo pronto (4 Sezioni + tutti i quesiti KSM 40-40-20):</strong> collegato in <strong>Schermata 12</strong> (sola lettura per tutti).</span>
+        <button type="button" class="pub-btn ghost" onclick="jumpToSlide(11)">Vai a Schermata 12 ▶</button>
       </div>
     </section>
 
@@ -538,9 +642,12 @@ Leggi attentamente il materiale di partenza reale caricato nella cartella "01_Ma
 
     <!-- SLIDE 11 -->
     <section class="slide compact-4b" data-block="Blocco 2 · Area 2 (02:10–04:00)" data-badge="b2" data-title="11. Lavoro 4 - Fase 4B (Google Modulo)">
-      <div class="slide-header" style="margin-bottom:0.55rem; padding-bottom:0.35rem;">
-        <div class="slide-kicker">🛠️ LAVORO PRATICO 4 · FASE 4B · Guida Passo-Passo con Screenshot (Area 2)</div>
-        <h1 style="font-size:1.65rem;">Realizza il tuo Google Modulo Quiz Inclusivo (4 Step)</h1>
+      <div class="slide-header" style="margin-bottom:0.35rem; padding-bottom:0.3rem; display:flex; align-items:flex-end; justify-content:space-between; gap:0.75rem; flex-wrap:nowrap;">
+        <div>
+          <div class="slide-kicker">🛠️ LAVORO PRATICO 4 · FASE 4B · Guida Passo-Passo con Esempio KSM 40-40-20</div>
+          <h1 style="font-size:1.52rem;">Realizza il tuo Google Modulo Quiz Inclusivo (4 Step)</h1>
+        </div>
+        <a class="pub-btn" style="padding:0.36rem 0.72rem; font-size:0.8rem; flex-shrink:0;" href="https://docs.google.com/document/d/1w88YITe3iGcdE8LIwI5FqOVZZ-OOiOKql0kJp4PeyM8/edit?usp=sharing" target="_blank" rel="noopener noreferrer">📘 Modello KSM 40-40-20 (Sola Lettura) ↗</a>
       </div>
 
       <div class="steps-grid-4b">
@@ -569,15 +676,15 @@ Leggi attentamente il materiale di partenza reale caricato nella cartella "01_Ma
         <div class="step-card step-green">
           <div class="step-card-top">
             <span class="step-num">Step 4B.2 · 🟢 Base</span>
-            <span class="step-time">6 Quesiti UDL</span>
+            <span class="step-time">KSM 40-40-20</span>
           </div>
-          <h2>2. Domande, Suggerimenti, Immagini &amp; Feedback</h2>
+          <h2>2. Quesiti 40-40-20, Aiuti, Immagini &amp; Feedback</h2>
           <div class="step-card-body-split">
             <ol class="step-mini-list">
-              <li>Inserisci <strong>6 quesiti</strong> dalla Fase 4A (<em>Scelta multipla</em>, 3 opzioni A/B/C, <strong>Obbligatorio ON</strong>).</li>
+              <li>Inserisci <strong>5 quesiti da 2 pt (10 pt)</strong>: <code>2 K (40%)</code> + <code>2 S (40%)</code> + <code>1 M (20%)</code>.</li>
               <li>Clicca <strong><code>⋮</code> → Descrizione</strong> e incolla il <strong>Suggerimento</strong>.</li>
-              <li>Clicca <strong>🖼️</strong> per aggiungere almeno <strong>2 immagini</strong> di supporto.</li>
-              <li>Apri <strong>☑️ Chiave di risposta</strong> → assegna punti, spunta la corretta → <strong>Aggiungi feedback</strong> (<em>Risposte errate</em>) → <strong>Salva</strong>.</li>
+              <li>Clicca <strong>🖼️</strong> per aggiungere almeno <strong>2 immagini</strong> (es. barra 10 quadretti).</li>
+              <li>In <strong>☑️ Chiave di risposta</strong> assegna <code>2 pt</code> → <strong>Aggiungi feedback</strong> (<em>Risposte errate</em>).</li>
             </ol>
             <button type="button" class="shot-thumb-btn" onclick="openStepModal('modal-step-4b2', this)" title="Ingrandisci screenshot e guida Step 4B.2">
               <img src="../Materiali_Trasversali/assets_lavoro4/02_step4b2_domanda_scaffolding_feedback.png" alt="Screenshot guida Step 4B.2: suggerimento, immagine e feedback formativo" />
@@ -590,15 +697,15 @@ Leggi attentamente il materiale di partenza reale caricato nella cartella "01_Ma
         <div class="step-card step-blue">
           <div class="step-card-top">
             <span class="step-num">Step 4B.3 · 🔵 Approfondimento</span>
-            <span class="step-time">Ramificazione</span>
+            <span class="step-time">Sezioni Errori</span>
           </div>
-          <h2>3. Percorso Condizionale (3 Sezioni LOTS → HOTS)</h2>
+          <h2>3. Sezioni per Risposte Sbagliate (2A / 2B a 0 pt)</h2>
           <div class="step-card-body-split">
             <ol class="step-mini-list">
-              <li>Clicca <strong><code>〓</code> Aggiungi sezione</strong> per creare: <em>Sez. 1 Filtro</em>, <em>Sez. 2 Rinforzo</em>, <em>Sez. 3 Sfida HOTS</em>.</li>
-              <li>Sulla domanda filtro clicca <strong><code>⋮</code> → Vai alla sezione in base alla risposta</strong>.</li>
-              <li>Collega: <strong>Corretta → Sezione 3</strong> · <strong>Errate → Sezione 2</strong>.</li>
-              <li>Verifica che dopo la <em>Sez. 2</em> prosegua alla <strong>Sezione 3</strong>.</li>
+              <li>Con <strong><code>〓</code> Aggiungi sezione</strong> crea <em>Sez. 2A</em> (errore B: <code>12 €</code>) e <em>Sez. 2B</em> (errore C: <code>40 €</code>) a <strong>0 pt</strong> + <em>Sez. 3 HOTS</em>.</li>
+              <li>Su Q3 clicca <strong><code>⋮</code> → Vai alla sezione in base alla risposta</strong>.</li>
+              <li>Collega: <strong>A → Sez. 3</strong> · <strong>B → Sez. 2A</strong> · <strong>C → Sez. 2B</strong>.</li>
+              <li>Imposta fine <em>Sez. 2A / 2B</em> → <strong>Vai alla sezione 3</strong>.</li>
             </ol>
             <button type="button" class="shot-thumb-btn" onclick="openStepModal('modal-step-4b3', this)" title="Ingrandisci screenshot e guida Step 4B.3">
               <img src="../Materiali_Trasversali/assets_lavoro4/03_step4b3_ramificazione_sezioni.png" alt="Screenshot guida Step 4B.3: ramificazione sezioni in Google Moduli" />
@@ -617,7 +724,7 @@ Leggi attentamente il materiale di partenza reale caricato nella cartella "01_Ma
           <div class="step-card-body-split">
             <ol class="step-mini-list">
               <li>Clicca <strong>👁️ Anteprima</strong> (o invia il <strong>🔗 Link</strong> al collega di banco).</li>
-              <li>Compila <strong>sbagliando apposta</strong> la domanda filtro per verificare il salto alla <em>Sez. 2</em> e il <strong>Feedback</strong>.</li>
+              <li>Compila <strong>sbagliando apposta Q3</strong> (<code>12 €</code> o <code>40 €</code>) per testare i bivi <em>2A/2B</em> e i <strong>Feedback</strong>.</li>
               <li><em>Opzionale:</em> incolla i quesiti in <strong>Wordwall</strong> (<em>Cambia formato</em>) o <strong>Quizizz</strong> (<strong>⏱️ Timer OFF</strong> + <strong>🔊 Read Aloud ON</strong>).</li>
             </ol>
             <button type="button" class="shot-thumb-btn" onclick="openStepModal('modal-step-4b4', this)" title="Ingrandisci screenshot e guida Step 4B.4">
@@ -665,18 +772,17 @@ Leggi attentamente il materiale di partenza reale caricato nella cartella "01_Ma
         <div class="step-modal-dialog">
           <div class="step-modal-header">
             <div class="step-modal-title-wrap">
-              <span class="step-modal-kicker">Lavoro Pratico 4 · Fase 4B · Binario Base</span>
-              <h3 id="modal-title-4b2">🟢 Step 4B.2 — Inserisci 6 Quesiti con Scaffolding, Immagini &amp; Feedback</h3>
+              <span class="step-modal-kicker">Lavoro Pratico 4 · Fase 4B · Binario Base (KSM 40-40-20)</span>
+              <h3 id="modal-title-4b2">🟢 Step 4B.2 — Inserisci i Quesiti KSM 40-40-20 con Scaffolding, Immagini &amp; Feedback</h3>
             </div>
             <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
           </div>
           <div class="step-modal-body">
             <ol>
-              <li><strong>Inserisci 6 quesiti graduati</strong>: torna nella scheda <strong><code>Domande</code></strong> e copia dalla tabella della Fase 4A 6 quesiti bilanciati (<code>2 LOTS</code>, <code>2 Ponte</code>, <code>2 HOTS</code>), mantenendo il tipo <strong><code>Scelta multipla</code></strong> con 3 opzioni brevi (A, B, C) e l'interruttore <strong><code>Obbligatorio</code></strong> attivo.</li>
-              <li><strong>Aggiungi il Suggerimento (Scaffolding)</strong>: clicca sui tre puntini <strong><code>⋮</code></strong> in basso a destra nella scheda della domanda → spunta <strong><code>Descrizione</code></strong> → incolla l'aiuto breve nella riga che appare sotto al titolo.</li>
-              <li><strong>Aggiungi il supporto visivo UDL</strong>: in almeno <strong>2 quesiti</strong> clicca sull'icona <strong>🖼️ (Immagine)</strong> accanto al titolo della domanda per inserire una carta, uno schema o un grafico di supporto.</li>
-              <li><strong>Imposta la Chiave di risposta</strong>: clicca in basso a sinistra su <strong><code>☑️ Chiave di risposta</code></strong>, assegna il punteggio (es. <code>2 punti</code>) e seleziona l'unica opzione corretta.</li>
-              <li><strong>Inserisci il Feedback Formativo</strong>: nella stessa schermata clicca <strong><code>Aggiungi feedback sulla risposta</code></strong>, incolla nella scheda <strong><code>Risposte errate</code></strong> la spiegazione incoraggiante (e in <em>Risposte corrette</em> un breve rinforzo positivo), poi clicca <strong><code>Salva</code></strong> e <strong><code>Fine</code></strong>.</li>
+              <li><strong>Bilancia i quesiti con KSM 40-40-20 (10 punti)</strong>: come nell'<a href="https://docs.google.com/document/d/1w88YITe3iGcdE8LIwI5FqOVZZ-OOiOKql0kJp4PeyM8/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Esempio Guida (Percentuali &amp; Sconti) ↗</a>, inserisci <strong>5 quesiti da 2 punti</strong>: <code>Q1+Q2 Asse K (40% = 4 pt)</code>, <code>Q3 Filtro + Q4 Asse S (40% = 4 pt)</code> e <code>Q5 HOTS Asse M (20% = 2 pt)</code>, tutti a 3 opzioni (A, B, C) con <strong>Obbligatorio ON</strong>.</li>
+              <li><strong>Aggiungi il Suggerimento (Scaffolding)</strong>: clicca sui tre puntini <strong><code>⋮</code></strong> in basso a destra nella scheda della domanda → spunta <strong><code>Descrizione</code></strong> → incolla l'aiuto breve sotto al titolo.</li>
+              <li><strong>Aggiungi il supporto visivo UDL</strong>: in almeno <strong>2 quesiti</strong> clicca sull'icona <strong>🖼️ (Immagine)</strong> accanto al titolo per inserire uno schema o una barra visiva.</li>
+              <li><strong>Imposta Chiave di risposta &amp; Feedback Formativo</strong>: clicca <strong><code>☑️ Chiave di risposta</code></strong>, assegna <code>2 punti</code>, spunta la risposta esatta, clicca <strong><code>Aggiungi feedback sulla risposta</code></strong> e incolla la spiegazione in <strong><code>Risposte errate</code></strong> → <strong><code>Salva</code></strong>.</li>
             </ol>
             <figure class="step-modal-figure">
               <img src="../Materiali_Trasversali/assets_lavoro4/02_step4b2_domanda_scaffolding_feedback.png" alt="Screenshot dettagliato Step 4B.2: descrizione scaffolding, immagine UDL e pannello feedback sulla risposta" />
@@ -700,19 +806,15 @@ Leggi attentamente il materiale di partenza reale caricato nella cartella "01_Ma
           <div class="step-modal-header">
             <div class="step-modal-title-wrap">
               <span class="step-modal-kicker">Lavoro Pratico 4 · Fase 4B · Binario Approfondimento</span>
-              <h3 id="modal-title-4b3">🔵 Step 4B.3 — Costruisci il Percorso Ramificato a 3 Sezioni (LOTS → HOTS)</h3>
+              <h3 id="modal-title-4b3">🔵 Step 4B.3 — Sezioni Dedicate alle Risposte Sbagliate (2A / 2B a 0 pt → Sez. 3 HOTS)</h3>
             </div>
             <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
           </div>
           <div class="step-modal-body">
             <ol>
-              <li><strong>Crea 3 Sezioni</strong>: usa l'ultimo pulsante <strong><code>〓</code> (Aggiungi sezione)</strong> nella barra flottante a destra per strutturare il blocco adattivo:
-                <strong>Sezione 1</strong> (<em>Domanda Filtro — Ponte C3</em>), <strong>Sezione 2</strong> (<em>Rinforzo Guidato con schema visivo + domanda semplice</em>) e <strong>Sezione 3</strong> (<em>Sfida HOTS C5 per tutti</em>).</li>
-              <li><strong>Attiva la logica condizionale</strong>: clicca sulla domanda filtro nella <em>Sezione 1</em> → apri il menu <strong><code>⋮</code></strong> in basso a destra → spunta <strong><code>Vai alla sezione in base alla risposta</code></strong>.</li>
-              <li><strong>Collega ogni opzione al suo bivio</strong>: usa i menu a tendina che compaiono a destra di ogni risposta:
-                opzione corretta (es. <strong>A</strong>) → <strong><code>Vai alla sezione 3 (Sfida HOTS)</code></strong>;
-                opzioni errate (<strong>B</strong> e <strong>C</strong>) → <strong><code>Vai alla sezione 2 (Rinforzo Guidato)</code></strong>.</li>
-              <li><strong>Ricongiungi il percorso</strong>: in fondo alla <em>Sezione 2</em> controlla che il menu riporti <strong><code>Dopo la sezione 2: Continua alla sezione successiva</code></strong>, così chi ha completato il rinforzo affronta comunque la <em>Sezione 3</em>!</li>
+              <li><strong>Crea le Sezioni con <code>〓 Aggiungi sezione</code></strong>: sull'esempio dello zaino da 60 € scontato del 20% (<a href="https://docs.google.com/document/d/1w88YITe3iGcdE8LIwI5FqOVZZ-OOiOKql0kJp4PeyM8/edit?usp=sharing" target="_blank" rel="noopener noreferrer">apri testi pronti ↗</a>), crea <strong>Sezione 2A</strong> (per chi risponde <code>12 €</code>: ricorda di sottrarre <code>60 − 12</code>) e <strong>Sezione 2B</strong> (per chi risponde <code>40 €</code>: barra da 10 quadretti) impostate a <strong>0 punti</strong>, seguite dalla <strong>Sezione 3</strong> (Q4 + Sfida HOTS Q5).</li>
+              <li><strong>Attiva i bivi sulla Domanda Filtro (Q3)</strong>: clicca <strong><code>⋮</code> → <code>Vai alla sezione in base alla risposta</code></strong> e imposta: <strong>A (48 €) → Vai alla sezione 3</strong> · <strong>B (12 €) → Vai alla sezione 2A</strong> · <strong>C (40 €) → Vai alla sezione 2B</strong>.</li>
+              <li><strong>Ricongiungi tutte le sezioni di rinforzo alla Sezione 3</strong>: sotto la <em>Sezione 2A</em> e sotto la <em>Sezione 2B</em> imposta il menu finale su <strong><code>Vai alla sezione 3</code></strong> (evitando che chi fa 2A finisca anche in 2B!).</li>
             </ol>
             <figure class="step-modal-figure">
               <img src="../Materiali_Trasversali/assets_lavoro4/03_step4b3_ramificazione_sezioni.png" alt="Screenshot dettagliato Step 4B.3: pulsante Aggiungi sezione e menu Vai alla sezione in base alla risposta" />
@@ -743,7 +845,7 @@ Leggi attentamente il materiale di partenza reale caricato nella cartella "01_Ma
           <div class="step-modal-body">
             <ol>
               <li><strong>Apri l'Anteprima o condividi il link</strong>: clicca sull'icona occhio <strong><code>👁️ Anteprima</code></strong> in alto a destra (oppure <strong><code>Pubblica / Invia</code> → icona 🔗 Link</strong>) e scambia il link con il collega di banco.</li>
-              <li><strong>Testa sbagliando apposta</strong>: compila il quiz del collega selezionando <strong>volutamente un'opzione errata</strong> nella domanda filtro; verifica che si apra la <em>Sezione 2 (Rinforzo)</em> e che, cliccando <strong><code>Invia → Visualizza punteggio</code></strong>, il <strong>Feedback Formativo</strong> risulti chiaro, leggibile e incoraggiante.</li>
+              <li><strong>Testa sbagliando apposta</strong>: compila il quiz del collega selezionando <strong>volutamente un'opzione errata</strong> nella domanda filtro; verifica che si apra la sezione di rinforzo dedicata e che, cliccando <strong><code>Invia → Visualizza punteggio</code></strong>, il <strong>Feedback Formativo</strong> risulti chiaro, leggibile e incoraggiante.</li>
               <li><strong>Wordwall (opzionale)</strong>: su <a href="https://wordwall.net/it" target="_blank" rel="noopener noreferrer">wordwall.net ↗</a> crea un <em>Quiz</em>, incolla le domande della tabella e prova <strong><code>Cambia formato</code></strong> (<em>Abbinamento, Carte, Cloze</em>) per profili BES/DSA/NAI.</li>
               <li><strong>Quizizz (opzionale)</strong>: su <a href="https://quizizz.com/" target="_blank" rel="noopener noreferrer">quizizz.com ↗</a> usa <code>Crea → Quiz → Importa foglio di calcolo</code> e, prima di avviare, apri <em>Impostazioni</em> per configurare sempre <strong>⏱️ Timer: OFF</strong> e <strong>🔊 Read Aloud: ON</strong>.</li>
             </ol>
@@ -765,36 +867,58 @@ Leggi attentamente il materiale di partenza reale caricato nella cartella "01_Ma
     </section>
 
     <!-- SLIDE 12 -->
-    <section class="slide" data-block="Blocco 2 · Area 2 (02:10–04:00)" data-badge="b2" data-title="12. Statistiche Errori (Item Analysis)">
-      <div class="slide-header">
-        <div class="slide-kicker">Dal Quiz al Recupero in Classe · 10 Minuti</div>
-        <h1>Leggere le Statistiche di Google Moduli</h1>
+    <section class="slide" data-block="Blocco 2 · Area 2 (02:10–04:00)" data-badge="b2" data-title="12. Statistiche Errori & Link Esempio KSM">
+      <div class="slide-header" style="margin-bottom:0.85rem; padding-bottom:0.6rem;">
+        <div class="slide-kicker">Dal Quiz al Recupero in Classe · Collegamento all'Esempio delle Schermate 8 e 11</div>
+        <h1>Statistiche d'Errore &amp; Esempio Completo (Sola Lettura)</h1>
       </div>
-      <div class="card highlight-amber">
-        <h2>📊 Scheda <code>Risposte → Riepilogo</code></h2>
-        <ul>
-          <li>Il box automatico <strong>"Domande in cui si riscontrano spesso errori"</strong> ti segnala subito i quesiti sotto il 50% di risposte esatte.</li>
-          <li>Guardando quale <strong>distrattore</strong> è stato scelto di più, scopri in 30 secondi quale misconcezione rispiegare in classe il giorno dopo!</li>
-        </ul>
+      <div class="grid-2">
+        <div class="card highlight-amber">
+          <h2>📊 Scheda <code>Risposte → Riepilogo</code></h2>
+          <ul>
+            <li>Il box <strong>"Domande in cui si riscontrano spesso errori"</strong> segnala subito i quesiti sotto il 50% (nell'esempio: <strong>Q3 Filtro 45%</strong> e <strong>Q5 HOTS 40%</strong>).</li>
+            <li>Guardando il <strong>distrattore più scelto</strong> (es. <code>12 €</code> = calcola lo sconto ma non lo sottrae), sai in 30 secondi cosa riprendere in aula in 10 minuti!</li>
+          </ul>
+        </div>
+        <div class="card highlight-blue">
+          <h2>📘 Esempio Completo (Schermate 8 &amp; 11)</h2>
+          <p style="font-size:0.94rem;">Architettura completa su <strong>Percentuali e Sconti</strong> con <strong>KSM 40%–40%–20% (10 pt)</strong>, 4 Sezioni ramificate (<code>2A</code> e <code>2B</code> per le risposte sbagliate a 0 pt), tutti i testi, suggerimenti e feedback pronti da copiare:</p>
+          <div style="margin-top:0.75rem;">
+            <a class="pub-btn" href="https://docs.google.com/document/d/1w88YITe3iGcdE8LIwI5FqOVZZ-OOiOKql0kJp4PeyM8/edit?usp=sharing" target="_blank" rel="noopener noreferrer">🔓 Apri Esempio Quiz KSM 40-40-20 (Sola Lettura per Tutti) ↗</a>
+          </div>
+        </div>
       </div>
       <div class="trainer-note">
-        💡 <strong>Routine in aula (10 min):</strong> il giorno seguente proietta alla LIM solo il grafico aggregato della domanda critica (senza nomi degli alunni) e smonta insieme alla classe il ragionamento dietro al distrattore più votato.
+        💡 <strong>Routine in aula (10 min):</strong> il giorno seguente proietta alla LIM solo il grafico aggregato della domanda critica (zero nomi!) e smonta insieme alla classe il ragionamento dietro al distrattore più votato.
       </div>
     </section>
 
     <!-- SLIDE 13 -->
-    <section class="slide" data-block="Blocco 2 · Area 2 (02:10–04:00)" data-badge="b2" data-title="13. Assegnazione Differenziata in Classroom">
-      <div class="slide-header">
-        <div class="slide-kicker">Inclusione Senza Stigma</div>
-        <h1>Assegnare il Modulo in Google Classroom</h1>
+    <section class="slide" data-block="Blocco 2 · Area 2 (02:10–04:00)" data-badge="b2" data-title="13. Report Risposte Simulate & Classroom">
+      <div class="slide-header" style="margin-bottom:0.85rem; padding-bottom:0.6rem;">
+        <div class="slide-kicker">Dal Report Risultati ai Sottogruppi Classroom · Inclusione Senza Stigma</div>
+        <h1>Report Risposte Simulate &amp; Assegnazione in Classroom</h1>
       </div>
-      <div class="card highlight-green">
-        <h2>🎯 3 Passi per Personalizzare Senza Esporre Nessuno</h2>
-        <ol>
-          <li><strong>Duplica il Modulo (<code>⋮ → Crea una copia</code>)</strong>: crea prima una copia del tuo Google Modulo per preparare la variante adattata (es. meno quesiti o più immagini/suggerimenti per PDP/PEI).</li>
-          <li><strong>Crea il compito</strong>: in Google Classroom vai su <strong>Lavori del corso → Crea → Compito con quiz</strong> e allega la versione desiderata.</li>
-          <li><strong>Seleziona gli studenti</strong>: nel menu in alto a destra <strong><code>Per: Tutti gli studenti ▾</code></strong>, deseleziona "Tutti" e assegna ciascuna versione al relativo sottogruppo <strong>senza che nessuno in classe veda cosa hanno ricevuto i compagni</strong>!</li>
-        </ol>
+      <div class="grid-2">
+        <div class="card highlight-blue">
+          <h2>📈 Report Simulato KSM 40-40-20 (20 Alunni)</h2>
+          <ul style="font-size:0.93rem;">
+            <li><strong>Dashboard automatica</strong>: media <code>6,4/10</code> (<strong>K 83%</strong> · <strong>S 58%</strong> · <strong>M 40%</strong>) + conteggio scelte per opzione A/B/C.</li>
+            <li><strong>Efficacia bivi 2A/2B</strong>: <strong>10 alunni su 11</strong> che sbagliano Q3 recuperano subito grazie allo scaffolding mirato!</li>
+            <li><strong>3 gruppi automatici</strong>: <code>5 Rinforzo K</code> · <code>6 Consolidamento S/M</code> · <code>9 Potenziamento HOTS</code>.</li>
+          </ul>
+          <div style="margin-top:0.7rem;">
+            <a class="pub-btn green" href="https://docs.google.com/spreadsheets/d/147-IY1wIRDeLmbGJGeISsyXsq80YQ3z9zfTMcIV1gyM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">📊 Apri Report Risposte Simulate (Sola Lettura per Tutti) ↗</a>
+          </div>
+        </div>
+        <div class="card highlight-green">
+          <h2>🎯 3 Passi in Classroom dai Dati del Report</h2>
+          <ol style="font-size:0.93rem;">
+            <li><strong>Duplica il Modulo (<code>⋮ → Crea una copia</code>)</strong>: prepara la variante adattata per il gruppo <em>Rinforzo K</em> (4 quesiti con barra visiva).</li>
+            <li><strong>Crea il compito</strong>: vai su <strong>Lavori del corso → Crea → Compito con quiz</strong> e allega la versione mirata.</li>
+            <li><strong>Assegna senza esporre nessuno</strong>: in <strong><code>Per: Tutti gli studenti ▾</code></strong> spunta solo i destinatari emersi dal report!</li>
+          </ol>
+        </div>
       </div>
     </section>
 
