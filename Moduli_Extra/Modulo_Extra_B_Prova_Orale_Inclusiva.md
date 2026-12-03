@@ -95,3 +95,60 @@ La seguente griglia di valutazione della prova orale è strutturata rigorosament
 1. **Cosa ha funzionato bene oggi nella mia esposizione orale?** *(Es. Ho spiegato bene l'esempio / Ho usato bene la mia mappa senza blocchi...)*
 2. **La mappa o la scaletta che avevo preparato mi ha aiutato nei punti giusti, oppure la prossima volta voglio cambiarle qualcosa?**
 3. **Un consiglio che mi do per la prossima interrogazione orale è:** `[____________________________________________________]`
+
+---
+
+## 6. Dalla Valutazione alla Conversazione: Colloquio di Feedback, Famiglie e Role-Play con l'IA
+
+> [!NOTE]
+> **Perché questa sezione?** Una valutazione fa crescere solo se viene *comunicata* bene. Dopo l'orale (e dopo ogni verifica) c'è un secondo "orale", quello del docente: il colloquio di feedback con lo studente e il dialogo con la famiglia. Questa sezione usa Gemini come **partner di allenamento**, mai come sostituto del docente.
+
+### 6.1 Il Colloquio di Feedback con lo Studente (5 minuti, 11–14 anni)
+
+Struttura consigliata, in 4 mosse:
+
+1. **Partire da lui/lei**: *"Come pensi sia andata? Cosa ha funzionato?"* (riprende la Mini-Scheda di Autovalutazione del §5).
+2. **Un punto di forza concreto** riferito a un indicatore della griglia (es. *"Hai usato bene un esempio per spiegare la causa"*), non un'etichetta generica (*"bravo"*).
+3. **Un solo obiettivo di miglioramento** (feed-forward): *"La prossima volta prova a..."*, formulato in azione osservabile.
+4. **Patto finale**: lo studente ripete con parole sue l'obiettivo e decide con te il primo passo.
+
+Regole d'oro: si commenta il **compito e il processo**, non la persona; si evita il confronto con i compagni; si ammette che l'errore è un'informazione utile.
+
+### 6.2 Il Colloquio con la Famiglia dopo un Esito Negativo
+
+* Aprire con un dato osservabile e un punto di forza, poi l'area da sviluppare, poi **cosa farà la scuola** e **cosa si chiede a casa** (una sola richiesta, realistica).
+* Evitare gergo (*LOTS/HOTS, KSM*): tradurre in *"sa ripetere ma fatica a spiegare con parole sue"*.
+* Non inserire mai nei servizi cloud nomi reali o dati sensibili: usare profili **anonimizzati** (vedi Kit Privacy GDPR).
+
+### 6.3 Role-Play con Gemini: Allenarsi prima del Colloquio Vero
+
+> [!WARNING]
+> Usare solo **casi fittizi o anonimizzati**. L'IA simula una reazione plausibile, non quella reale di quella persona: serve ad allenare il tono e le formulazioni, non a prevedere l'esito.
+
+#### Prompt Template 3 — Simulare il Colloquio di Feedback (Gemini nel ruolo dello studente)
+
+```text
+[R] Agisci come un ragazzo/una ragazza di [ETÀ, es. 13 anni] di Scuola Secondaria di Primo Grado che ha appena fatto un'interrogazione orale andata male su "[ARGOMENTO]". Il tuo carattere: [es. timido e ansioso / sulla difensiva / demotivato].
+[C] Io sono il docente e voglio esercitarmi in un colloquio di feedback di circa 5 minuti. Il caso è completamente fittizio.
+[N] Rispondi come risponderebbe davvero un ragazzo di quell'età: frasi brevi, qualche resistenza, e apriti solo se il docente (1) parte dalla tua autovalutazione, (2) cita un punto di forza concreto, (3) propone un solo obiettivo chiaro.
+[A] Fai una battuta alla volta e aspetta la mia risposta. Dopo 6-8 scambi, esci dal ruolo.
+[F] Poi dammi una mini-analisi con: 2 cose che ho fatto bene; 2 frasi che avrebbero potuto demotivare, con una riformulazione costruttiva; 1 suggerimento per la prossima volta. Segnala se ho giudicato la persona anziché il compito.
+```
+
+#### Prompt Template 4 — Simulare il Colloquio con il Genitore
+
+```text
+[R] Agisci come il genitore di un ragazzo/una ragazza di [ETÀ] che ha ricevuto un'insufficienza in [MATERIA]. Atteggiamento: [es. preoccupato / critico verso la scuola / molto collaborativo].
+[C] Io sono il docente e mi alleno a un colloquio di 10 minuti. Il caso è fittizio, nessun dato reale.
+[N] Reagisci in modo realistico e non caricaturale; fai 2 domande difficili (es. "Perché questo voto?", "Che cosa devo fare io a casa?").
+[A] Una battuta alla volta, attendendo la mia risposta. Al termine esci dal ruolo.
+[F] Valuta la mia comunicazione su 4 criteri: chiarezza senza gergo tecnico, equilibrio tra punti di forza e criticità, concretezza delle azioni proposte, empatia. Per ciascun criterio dammi un esempio dal dialogo e una riformulazione migliore.
+```
+
+### 6.4 Mini-Checklist del Docente (da stampare)
+
+- [ ] Ho chiesto prima allo studente come è andata?
+- [ ] Ho citato un punto di forza **concreto** legato a un indicatore?
+- [ ] Ho dato **un solo** obiettivo di miglioramento, in forma di azione?
+- [ ] Con la famiglia ho evitato il gergo e proposto **una** richiesta realistica?
+- [ ] Ho verificato di non aver usato dati personali reali nell'IA?
