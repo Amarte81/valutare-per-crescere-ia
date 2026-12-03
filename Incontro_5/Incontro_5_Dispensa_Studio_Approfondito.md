@@ -1,7 +1,7 @@
 # Dispensa di Studio e Approfondimento — Incontro 5 di 5 (4 ore)
 
 ## VALUTARE PER CRESCERE
-### *Area 3 — Verifiche integrate a contenuti video e materiali (`2/20`) e VerifichIAmo con l'IA (Parte III · `2h su 10/20`): da Google NotebookLM, Moduli+YouTube ed Edpuzzle all'Orchestrazione in Google Classroom e alla Peer-Review del Kit Valutativo Inclusivo*
+### *Area 3 — Verifiche integrate a contenuti video e materiali (`2/20`) e VerifichIAmo con l'IA (Parte III · `2h su 10/20`): da Google NotebookLM, Moduli+YouTube, Gemini Canvas, Gem Tutor e Google Vids all'Orchestrazione in Google Classroom e alla Peer-Review del Kit Valutativo Inclusivo*
 
 > [!NOTE]
 > **Come utilizzare questa dispensa**  
@@ -32,10 +32,10 @@ Prima di caricare un link YouTube in NotebookLM o in Google Moduli, applica ques
 
 ---
 
-## Capitolo 2 — I 3 Percorsi Online (+ 1 Locale Offline): Confronto, Scelta e Piano B Tecnico
+## Capitolo 2 — I 4 Percorsi IA nell'Ecosistema Google: Confronto, Scelta e Piano B Tecnico
 
 ### 2.1 Percorso 1 — Google NotebookLM Multimodale (Incrociare PDF + Slide + Video YouTube)
-**[Google NotebookLM](https://notebooklm.google/)**, introdotto nell'Incontro 1 per lo studio, rivela nell'Area 3 la sua massima potenza per la progettazione di **verifiche multimodali ancorate a più fonti (*Multi-Source Grounding*)** tramite architettura **[RAG (*Retrieval-Augmented Generation*)](https://cloud.google.com/use-cases/retrieval-augmented-generation?hl=it)**.
+**[Google NotebookLM](https://notebooklm.google/)**, introdotto nell'Incontro 1 per lo studio, rivela nell'Area 3 la sua massima potenza per la progettazione di **verifiche multimodali ancorate a più fonti (*Multi-Source Grounding*)** tramite architettura **[RAG (*Retrieval-Augmented Generation*)](https://cloud.google.com/use-cases/retrieval-augmented-generation?hl=it)**, coperto dai termini di Google Workspace for Education.
 
 Il docente può caricare nello stesso taccuino:
 1. la propria **dispensa in PDF o Google Documenti**;
@@ -44,42 +44,41 @@ Il docente può caricare nello stesso taccuino:
 
 A questo punto può chiedere a NotebookLM di progettare una **verifica integrata KSM `40/40/20`** che metta in dialogo il video e il testo scritto (vedi [Capitolo 3 — Esempio Guida Storia](#capitolo-3--esempio-guida-completo-dalla-a-alla-z-storia-3ª-media-il-novecento)):
 * NotebookLM legge automaticamente la **trascrizione temporizzata del video YouTube** e la incrocia con i paragrafi della dispensa;
-* genera domande con l'indicazione del **minutaggio del video** per i quesiti `K / LOTS` di osservazione e comprensione, domande `S / Ponte` di confronto tra video e dispensa, e domande `M / HOTS` di valutazione critica delle fonti;
-* permette inoltre di allegare alla verifica l'**Audio Overview** o la **Mappa Mentale PNG** come supporto compensativo!
+* genera domande con l'indicazione del **minutaggio del video** per i quesiti `K / LOTS`, domande `S / Ponte` di confronto tra video e dispensa, e domande `M / HOTS` di valutazione critica delle fonti;
+* mette a disposizione anche **Quiz interattivi con suggerimenti (*hints*)**, **Mappa Mentale PNG**, **Audio Overview** e **Video Overview** (video-riepilogo narrato con slide generate dalle fonti del docente)!
 
-### 2.2 Percorso 2 — Google Moduli con Video YouTube Integrato (100% interno a Google Workspace)
-Quando la scuola preferisce non utilizzare piattaforme esterne a Google Workspace for Education, la soluzione più pulita, stabile e conforme al **[GDPR](https://www.garanteprivacy.it/regolamentoue)** è combinare **NotebookLM / [Google Gemini](https://gemini.google.com/)** + **[Google Moduli](https://support.google.com/docs/answer/6281888?hl=it)**:
+### 2.2 Percorso 2 — Google Moduli con Video YouTube Integrato (Binario Base · 100% Workspace)
+La soluzione più rapida, stabile e conforme al **[GDPR](https://www.garanteprivacy.it/regolamentoue)** per tutta la classe combina **NotebookLM / [Google Gemini](https://gemini.google.com/)** + **[Google Moduli](https://support.google.com/docs/answer/6281888?hl=it)**:
 1. il docente genera su NotebookLM (o Gemini) **5 quesiti KSM `40/40/20` (2 pt ciascuno = 10 pt)** in crescendo `LOTS → Ponte → HOTS` con minutaggio, suggerimento (*Descrizione*) e feedback formativo;
 2. dentro Google Moduli clicca sull'icona **`🎬 Aggiungi video`** nella barra laterale destra e incolla l'URL di YouTube;
 3. inserisce subito sotto il video i 5 quesiti: lo studente guarda il video direttamente dentro la pagina del Modulo (potendo mettere in pausa o tornare al minuto suggerito) e riceve il feedback immediato al termine!
 
-### 2.3 Percorso 3 — Edpuzzle collegato a Google Classroom
-**[Edpuzzle](https://edpuzzle.com/)** *(piano gratuito fino a 20 video interattivi)* è la piattaforma specifica più diffusa per trasformare un video YouTube in un **[video interattivo](https://en.wikipedia.org/wiki/Interactive_video)** in cui la riproduzione **si mette in pausa automaticamente** nel secondo esatto scelto dal docente per far comparire sullo schermo:
-* una **Nota Vocale o Testuale del docente** (*Scaffolding* pre-ascolto: *"Fai attenzione nei prossimi 40 secondi ai due schieramenti..."*);
-* una domanda a scelta multipla con correzione immediata;
-* una domanda aperta finale di livello **HOTS** (supportata da *sentence starters*).
-Edpuzzle si collega con un clic a **Google Classroom**, importando le classi senza che gli studenti debbano creare password separate *(verifica sempre l'autorizzazione d'istituto prima dell'uso con gli alunni)*.
+### 2.3 Percorso 3 — Gemini Canvas + Gem "Tutor del Video" (Approfondimento Interattivo)
+Restando **100% dentro l'ecosistema Google AI** (zero account di terze parti per gli studenti), due strumenti ampliano enormemente le possibilità inclusive:
+* **[Gemini Canvas](https://gemini.google.com/) (Video-Verifica Web-App)**: incollando i 5 quesiti KSM e il link YouTube in *Canvas* (già incontrato nell'Incontro 3), il docente genera una vera **web-app video-interattiva su misura** — con player integrato, tappe per minutaggio, pulsanti di suggerimento, *sentence starters* e feedback immediato — condivisibile con gli studenti tramite **link diretto** o come **singolo file `.html`** allegato in Classroom.
+* **Gem "Tutor del Video" (Scaffolding Socratico)**: creando un **Gem** personalizzato su Gemini (assegnabile anche da Google Classroom) istruito sulle fonti della lezione, lo studente può chiedere aiuto mentre guarda il video (*"Non capisco cosa cambia nel 1917"*) e il Gem lo guida con domande socratiche e rimandi al minutaggio esatto (**senza mai svelare la risposta pronta**).
 
-### 2.4 La Soluzione Locale e Offline per il PC Personale: Lumi Education (H5P Desktop)
-Per i docenti che desiderano creare un video interattivo o una verifica multimodale **100% sul proprio PC personale (senza account esterni né cloud di terze parti)**, l'applicazione gratuita open-source **[Lumi Education](https://app.lumi.education/)** permette di utilizzare il modulo ***Interactive Video*** dello standard **[H5P](https://h5p.org/)**:
-* si inserisce il link al video YouTube (o un file video `.mp4` locale) e si incollano lungo la timeline le domande generate da NotebookLM/Gemini;
-* si esporta l'attività come **singolo file `.html` autonomo** (*All-in-one HTML*) e lo si carica come allegato in un compito di Google Classroom!
+### 2.4 Percorso 4 — Google Vids (Crea tu il Video Didattico dalla tua Dispensa)
+**[Google Vids](https://workspace.google.com/products/vids/)** *(disponibile in tutte le edizioni Google Workspace for Education, inclusa Fundamentals)* è l'alleato ideale quando su YouTube **non esiste il video giusto** per il proprio argomento o per il livello linguistico della classe (BES, DSA, NAI):
+* a partire dalla propria dispensa Easy-to-Read o da Google Presentazioni, il docente crea in pochi minuti un **micro-video didattico di 2–3 minuti** con storyboard ordinato, **voce narrante chiara senza musica invadente** e **sottotitoli puliti**;
+* il video resta al 100% in Google Drive e può essere assegnato direttamente in Google Classroom o abbinato a una verifica su Google Moduli!
 
-### 2.5 Tabella Decisionale: Quale Strumento Scelgo Lunedì in Classe?
+### 2.5 Tabella Decisionale: Quale Strumento Google AI Scelgo Lunedì in Classe?
 
-| Strumento | Account Studenti / Login | GDPR & Google Workspace | Pausa Automatica sul Video | Funziona Offline | Ideale per… |
-| :--- | :--- | :--- | :---: | :---: | :--- |
-| **1. Google NotebookLM** | Solo docente *(per progettare e creare materiali)* | ✅ Account Google Workspace scolastico | — *(genera domande + audio + mappa)* | ❌ Online | Incrociare **Dispensa PDF + Slide + Video YouTube** senza allucinazioni e creare mappe/audio di studio. |
-| **2. Google Moduli + Video YouTube** *(Binario Base)* | ✅ Solo account scolastico Google | ✅ **100% interno a Workspace** | ❌ Manuale *(guidata dal minutaggio)* | ❌ Online | **Scelta più sicura e immediata** per verifiche formative, recuperi e compiti in classe con zero attrito GDPR. |
-| **3. Edpuzzle + Classroom** *(Approfondimento)* | Account Google via Classroom *(previa autorizzazione scuola)* | ⚠️ Piattaforma esterna *(verificare DPO/istituto)* | ✅ **Sì** + *Prevent Skipping* + Note Vocali | ❌ Online | **ADHD** e **Flipped Classroom**: la pausa automatica e la voce del docente guidano l'attenzione passo-passo. |
-| **4. Lumi Education (H5P Desktop)** *(Locale)* | ✅ **Nessun account studenti** | ✅ **100% locale sul PC** *(zero server esterni)* | ✅ **Sì** *(timeline H5P)* | ✅ **Sì** *(file `.html` + `.mp4`)* | Laboratori con connessione instabile o scuole con policy restrittive sui tool web esterni. |
+| Strumento Google AI | Account Studenti / Login | GDPR & Google Workspace | Interattività / Ruolo | Ideale per… |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Google NotebookLM** | Solo docente *(o condivisione taccuino)* | ✅ Workspace for Education | Domande KSM + Quiz + Mappa + Audio & **Video Overview** | Incrociare **Dispensa PDF + Slide + Video YouTube** senza allucinazioni. |
+| **2. Google Moduli + Video YouTube** *(Binario Base)* | ✅ Solo account scolastico Google | ✅ **100% interno a Workspace** | Video integrato + minutaggi in *Descrizione* + feedback auto | **Scelta più rapida e sicura** per verifiche formative, recuperi e compiti in classe. |
+| **3. Gemini Canvas** *(Approfondimento)* | ✅ **Link condivisibile o file `.html`** | ✅ **Zero account terzi** | Web-app video-quiz su misura + *sentence starters* | Verifiche/allenamenti video-interattivi personalizzati in aula o Classroom. |
+| **4. Gem "Tutor del Video"** *(Approfondimento)* | ✅ Account Google scuola / Classroom | ✅ Workspace for Education | Dialogo guidato socratico (mai risposta pronta) | **Scaffolding autonomo** durante lo studio e la *Flipped Classroom* a casa. |
+| **5. Google Vids** *(Crea il video)* | Solo visione su Drive / Classroom | ✅ **100% interno a Workspace** | Crea micro-video (2–3') da dispensa/slide con sottotitoli | **Piano B creativo** quando non trovi un video adatto su YouTube (o per BES/NAI). |
 
 ### 2.6 Trappole Tecniche di NotebookLM + YouTube & Piano B Immediato
 
 > [!WARNING]
 > **Come funziona davvero il caricamento di un video YouTube in NotebookLM?**  
 > NotebookLM **non "guarda" i fotogrammi muti né "ascolta" la musica strumentale**: estrae la **trascrizione testuale parlata (sottotitoli CC)** del video YouTube. Per evitare blocchi durante la lezione o il laboratorio, tieni sempre pronto questo **Piano B in 3 casi**:
-> 1. **Il video YouTube non ha sottotitoli / trascrizione disabilitata** → NotebookLM restituisce errore all'importazione. **Piano B**: scegli un video con tasto `CC` attivo dalla [Mini-Playlist Video Testati](../Materiali_Trasversali/04_Kit_Materiali_Campione_Pronti_Aula.md#parte-3) oppure incolla in Gemini una tua breve scaletta di 5 righe del contenuto del video.
+> 1. **Il video YouTube non ha sottotitoli / trascrizione disabilitata** → NotebookLM restituisce errore all'importazione. **Piano B**: scegli un video con tasto `CC` attivo dalla [Mini-Playlist Video Testati](../Materiali_Trasversali/04_Kit_Materiali_Campione_Pronti_Aula.md#parte-3) oppure **crea tu un micro-video di 2–3 minuti con Google Vids** a partire dalla tua dispensa!
 > 2. **Video di Musica strumentale (es. *La Primavera* di Vivaldi) o di Ed. Fisica muto/con sola musica di fondo** → non essendoci parlato, NotebookLM non ricava minutaggi utili. **Piano B**: usa una **video-lezione commentata** (es. *La Primavera raccontata ai ragazzi*) oppure usa **Gemini** compilando il blocco `[M - MINUTAGGI CHIAVE]` presente negli esempi [#27 Musica](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-27) e [#29 Ed. Fisica](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-29).
 > 3. **I minutaggi generati dall'IA sfasano di 10–15 secondi** → fai sempre un controllo *Human-in-the-Loop* veloce (20 secondi) spostando il cursore di YouTube sui 3 punti chiave prima di assegnare il Modulo agli studenti.
 
@@ -173,7 +172,7 @@ flowchart TB
     K2["2. Incontro 2 · Verifica UDL Multilivello<br/>(Versione A Facilitata, B Standard, C Potenziamento + Skill)"]
     K3["3. Incontro 3 · Rubrica KSM 40/40/20 & Feedback<br/>(Griglia K 40% · S 40% · M 20% + Autovalutazione + Feed-Forward)"]
     K4["4. Incontro 4 · Progetto Organico & Quiz Adattivo<br/>(Cartelle Drive per Classi / Antigravity + Mini-Modulo Quiz Ramificato)"]
-    K5["5. Incontro 5 · Verifica Multimodale & Regia Classroom<br/>(NotebookLM + Moduli/Video o Edpuzzle + Peer-Review 5 Semafori)"]
+    K5["5. Incontro 5 · Verifica Multimodale & Regia Classroom<br/>(NotebookLM + Moduli/Canvas/Gem/Vids + Peer-Review 5 Semafori)"]
     K1 --> K2 --> K3 --> K4 --> K5
 ```
 
@@ -198,12 +197,13 @@ Nell'ultima parte dell'Incontro 5 (`Fase 5B`), dopo aver generato la **Scheda di
 | **Apprendimento Multimediale (Teoria di Mayer)** | Modello delle scienze cognitive secondo cui gli studenti apprendono più efficacemente quando parole e immagini/video sono integrate in modo coerente, breve (*Segmenting*) e segnalato (*Signaling*). | [Wikipedia IT — Apprendimento multimediale](https://it.wikipedia.org/wiki/Apprendimento_multimediale) |
 | **Assegnazione Differenziata & *Riutilizza post* in Classroom** | Funzioni di Google Classroom che permettono di inviare versioni parallele (A/B/C) a singoli studenti in modo riservato, duplicando titolo e griglia in pochi secondi. | [Guida di Google Classroom — Assegnare compiti a singoli studenti](https://support.google.com/edu/classroom/answer/6020260?hl=it) |
 | **Flipped Classroom (Insegnamento Capovolto)** | Metodologia didattica che sposta la prima fruizione del contenuto (es. tramite breve video interattivo con domande guida) prima della lezione, liberando il tempo d'aula per laboratorio e recupero. | [Wikipedia IT — Insegnamento capovolto](https://it.wikipedia.org/wiki/Insegnamento_capovolto) |
-| **H5P & Lumi Education** | Framework gratuito e open-source basato su HTML5 per creare video interattivi e oggetti didattici; con Lumi Desktop si lavora offline sul PC esportando un singolo file `.html`. | [H5P.org — Interactive Video](https://h5p.org/interactive-video) · [Lumi Education](https://app.lumi.education/) |
-| **Multi-Source Grounding (RAG)** | Capacità di strumenti come NotebookLM di rispondere e generare verifiche ancorandosi *esclusivamente* alle fonti caricate (PDF + trascrizione video YouTube), con citazioni numerate verificabili. | [Google Cloud — Retrieval-Augmented Generation (RAG)](https://cloud.google.com/use-cases/retrieval-augmented-generation?hl=it) |
+| **Gemini Canvas (Web-App Didattiche)** | Spazio di lavoro interattivo integrato in Google Gemini che permette al docente di generare, rifinire e condividere via link (o `.html`) una video-verifica interattiva senza scrivere codice a mano. | [Google Gemini](https://gemini.google.com/) |
+| **Gem "Tutor del Video" (Gemini Gems)** | Assistente IA personalizzato dal docente su specifiche fonti e regole pedagogiche (assegnabile in Classroom) che guida lo studente con domande socratiche senza svelare la risposta pronta. | [Google Workspace for Education — Gemini & Gems](https://edu.google.com/intl/ALL_it/workspace-for-education/editions/overview/) |
+| **Google Vids** | Applicazione di creazione video integrata in Google Workspace for Education che trasforma dispense o slide in brevi video didattici (2–3') con voce narrante e sottotitoli sincronizzati. | [Google Vids — Panoramica](https://workspace.google.com/products/vids/) |
+| **Multi-Source Grounding (RAG) & Video Overview** | Capacità di NotebookLM di generare verifiche, quiz e video-riepiloghi narrati ancorandosi *esclusivamente* alle fonti caricate (PDF + trascrizione YouTube), con citazioni numerate verificabili. | [Google Cloud — Retrieval-Augmented Generation (RAG)](https://cloud.google.com/use-cases/retrieval-augmented-generation?hl=it) |
 | **Peer Review / Valutazione tra Pari** | Processo di revisione collaborativa e strutturata in cui due pari (studenti o docenti) esaminano reciprocamente un elaborato utilizzando una checklist di criteri condivisi. | [Wikipedia IT — Valutazione tra pari](https://it.wikipedia.org/wiki/Valutazione_tra_pari) |
 | **Teoria della Doppia Codifica (Paivio)** | Teoria cognitiva che dimostra come l'attivazione simultanea del canale verbale e del canale visivo/iconico potenzi la comprensione e il recupero mnestico. | [Wikipedia EN — Dual-coding theory](https://en.wikipedia.org/wiki/Dual-coding_theory) |
 | **Timestamp (Marca temporale / Minutaggio)** | Indicazione precisa del minuto e secondo di un file video o audio (es. `02:05 – 02:45`); nelle video-verifiche funge da *scaffolding* attentivo per BES, DSA e ADHD. | [Wikipedia IT — Marca temporale](https://it.wikipedia.org/wiki/Marca_temporale) |
-| **Video Interattivo (*Interactive Video*)** | Video digitale arricchito da domande a comparsa, note vocali e pause automatiche che trasformano la visione da passiva ad attiva e autovalutativa. | [Wikipedia EN — Interactive video](https://en.wikipedia.org/wiki/Interactive_video) |
 
 ---
 
@@ -214,6 +214,6 @@ Tutte le fonti esterne citate nella presente dispensa sono valutate lungo i tre 
 | Fonte / Riferimento Esterno | Criterio K — Knowledge `[A5, B5]` (40%) | Criterio S — Skills & Metodo `[C4, C5]` (40%) | Criterio M — Mindset & Triangolazione `[B4, D5]` (20%) | Livello KSM |
 | :--- | :--- | :--- | :--- | :---: |
 | **Normattiva, MIM & Garante Privacy** (*D.Lgs. 62/2017, L. 170/2010, GDPR UE 2016/679*) | **[A5/B5]** Fonti normative primarie vigenti su valutazione nel primo ciclo, strumenti compensativi e protezione dei dati. | **[C5]** Regole vincolanti per l'uso di piattaforme digitali e multimediali in ambito scolastico. | **[D5]** Piena ufficialità istituzionale. | **Livello A** *(Primaria / Gold Standard)* |
-| **Documentazione Ufficiale Google Workspace, Google NotebookLM, H5P.org e Lumi Education** | **[A5/B4]** Documentazione tecnica ufficiale su taccuini multimodali, inserimento video in Google Moduli, assegnazione in Classroom e standard aperto H5P. | **[C4/C5]** Procedure tecniche direttamente riproducibili in laboratorio e sul PC personale. | **[B4/D5]** Fonti primarie dei rispettivi progetti tecnologici (commerciali e open-source), triangolate con i requisiti GDPR della scuola. | **Livello B** *(Qualificata / Ufficiale)* |
+| **Documentazione Ufficiale Google Workspace for Education, NotebookLM, Gemini (Canvas & Gems) e Google Vids** | **[A5/B4]** Documentazione tecnica ufficiale su taccuini multimodali, inserimento video in Google Moduli, web-app Canvas, Gems tutor, creazione micro-video e assegnazione in Classroom. | **[C4/C5]** Procedure tecniche 100% interne all'ecosistema Google, direttamente riproducibili in laboratorio. | **[B4/D5]** Fonti primarie ufficiali, allineate ai requisiti GDPR di Google Workspace for Education. | **Livello B** *(Qualificata / Ufficiale)* |
 | **Canali Didattici Editoriali & Istituzionali** (*HUB Scuola, Zanichelli, British Council LearnEnglish Teens*) | **[A4/B4]** Risorse audiovisive curricolari coerenti con le Indicazioni Nazionali della Secondaria di I grado. | **[C4]** Video brevi, con parlato chiaro e sottotitoli `CC` verificabili per l'incrocio multimodale. | **[B4/D4]** Fonti didattiche autorevoli, sempre da validare con controllo *Human-in-the-Loop* prima della somministrazione. | **Livello B** *(Didattica Verificata)* |
-| **Voci Enciclopediche Scientifiche e Psicopedagogiche (Wikipedia IT/EN)** (*Apprendimento multimediale, Dual-coding theory di Paivio, Flipped Classroom, Valutazione tra pari, Interactive video*) | **[A2/B4]** Sintesi teoriche accurate che rimandano agli studi classici di Mayer e Paivio. | **[C3/C4]** Chiara esposizione dei principi cognitivi applicati alla progettazione multimediale. | **[B4/D3]** Scopo informativo aperto, integrato nella cornice UDL del corso. | **Livello B / C** *(Qualificata / Divulgativa verificata)* |
+| **Voci Enciclopediche Scientifiche e Psicopedagogiche (Wikipedia IT/EN)** (*Apprendimento multimediale, Dual-coding theory di Paivio, Flipped Classroom, Valutazione tra pari*) | **[A2/B4]** Sintesi teoriche accurate che rimandano agli studi classici di Mayer e Paivio. | **[C3/C4]** Chiara esposizione dei principi cognitivi applicati alla progettazione multimediale. | **[B4/D3]** Scopo informativo aperto, integrato nella cornice UDL del corso. | **Livello B / C** *(Qualificata / Divulgativa verificata)* |
