@@ -340,48 +340,48 @@ Leggi attentamente il materiale di partenza reale caricato nella cartella "01_Ma
 ### Fase 5A (Blocco 1 · Area 3 · `50 min` · 3 Micro-Step Unificati) — Dal Video + Dispensa alla Verifica Multimodale
 
 * **Step 5A.1 — Selezione del Video Didattico (`5 min`)**:
-  1. Usa il link di un tuo breve video YouTube (3–6 minuti, con sottotitoli attivi) oppure scegli subito uno dei video già verificati nella [Mini-Playlist Video Testati](04_Kit_Materiali_Campione_Pronti_Aula.md#parte-3).
-* **Step 5A.2 — Generazione Unificata delle Domande con Minutaggio su NotebookLM (`20 min`)**:
-  1. Apri il tuo taccuino **NotebookLM** (creato all'Incontro 1), aggiungi l'**URL del video YouTube** come nuova fonte accanto alla tua dispensa e lancia il prompt qui sotto:
+  1. Usa il link di un tuo breve video YouTube (3–5 minuti, con sottotitoli **CC** attivi) oppure scegli subito uno dei **6 video verificati** nella [Mini-Playlist Video Testati](04_Kit_Materiali_Campione_Pronti_Aula.md#parte-3) (per replicare l'**Esempio Guida di Storia sul Novecento**, trovi lì sia il link YouTube HUB Scuola sia la Mini-Dispensa pronta).
+* **Step 5A.2 — Generazione Unificata delle Domande KSM 40/40/20 con Minutaggio su NotebookLM (`20 min`)**:
+  1. Apri il tuo taccuino **NotebookLM** (creato all'Incontro 1), aggiungi l'**URL del video YouTube** come nuova fonte accanto alla tua dispensa *(Piano B: se il video è solo strumentale/muto, passa i minutaggi chiave `[M]` a Gemini)* e lancia il prompt qui sotto:
 
 ```text
-Incrociando esclusivamente la dispensa e il video YouTube caricati in questo taccuino (riportando sempre le citazioni delle fonti):
-1. Genera una micro-verifica multimodale di 5 quesiti in crescendo cognitivo LOTS -> HOTS:
-   - Q1 e Q2 (LOTS - Comprensione [A2, B2]): domande sul contenuto del video con indicazione dell'intervallo di minuti esatto da guardare "[Guarda dal minuto ... al minuto ...]";
-   - Q3 e Q4 (Ponte - Applicazione e Analisi [C3, B4]): domande che mettono in relazione un esempio mostrato nel video con una regola spiegata nella dispensa;
-   - Q5 (HOTS - Valutazione critica [B5, C5]): domanda di riflessione o "caccia all'errore" supportata da 2 frasi-avvio (sentence starters) per alunni BES/DSA.
-2. Aggiungi il correttorio sintetico per il docente.
+Incrociando esclusivamente la dispensa e il video YouTube caricati in questo taccuino (riportando sempre le citazioni puntuali — minuto esatto del video e/o paragrafo della dispensa):
+1. Genera una micro-verifica multimodale KSM 40/40/20 (5 quesiti da 2 punti = 10 punti) in crescendo cognitivo LOTS -> Ponte -> HOTS:
+   - Q1 e Q2 (Asse K · 40% · LOTS [A2, B2]): 2 domande a scelta multipla (3 opzioni A, B, C, zero doppie negazioni) sul contenuto del video con intervallo esatto "[Guarda dal minuto ... al minuto ...]";
+   - Q3 e Q4 (Asse S · 40% · Ponte [C3, B4]): 2 domande a scelta multipla che mettono in relazione un esempio mostrato nel video con un concetto/regola della dispensa (citando minuto e paragrafo);
+   - Q5 (Asse M · 20% · HOTS [B5, C5]): 1 domanda aperta di riflessione o "caccia all'errore" supportata da 2 frasi-avvio (sentence starters) per alunni BES/DSA.
+2. Per ogni quesito inserisci: Suggerimento breve (campo Descrizione di Google Moduli), risposta esatta e feedback formativo (sia per risposta esatta sia per risposta errata con rimando al minuto del video da rivedere).
 ```
 
 * **Step 5A.3 — Messa in Opera Interattiva a Doppio Binario (`25 min`)**:
-  * 🟢 **Binario Base — Google Moduli + Video YouTube (100% interno a Workspace)**: crea un nuovo **Google Modulo** in `05_Incontro5_Verifica_Multimodale_e_Kit_Finale`, clicca su **"Aggiungi video"** nella barra laterale, incolla l'URL YouTube e inserisci sotto le 5 domande con minutaggio-guida e feedback formativo automatico.
+  * 🟢 **Binario Base — Google Moduli + Video YouTube (100% interno a Workspace)**: crea un nuovo **Google Modulo** in `05_Incontro5_Verifica_Multimodale_e_Kit_Finale`, clicca su **`🎬 Aggiungi video`** nella barra laterale destra, incolla l'URL YouTube e inserisci sotto i 5 quesiti (2 pt ciascuno) con campo *Descrizione* (minutaggio-guida) e feedback formativo automatico.
   * 🔵 **Binario Approfondimento — Edpuzzle (oppure Lumi Education H5P)**: accedi a `edpuzzle.com` con l'account Google scolastico, incolla il video YouTube e posiziona sulla timeline le domande LOTS → HOTS + 1 nota vocale di orientamento (in alternativa, testa l'esportazione offline `.html` in **Lumi H5P**).
 
 ---
 
 ### Fase 5B (Blocco 2 · VerifichIAmo Parte III · `45 min` · 3 Micro-Step) — Scheda Regia, Simulazione Classroom e Peer-Review
 
-* **Step 5B.1 — Crea la "Scheda Regia in 1 Pagina" con Gemini (`10 min`)** *(opzionale: aggiungi la Scaletta "Semi-Muta" per l'orale dal Modulo Extra B)*:
+* **Step 5B.1 — Crea la "Scheda Regia in 1 Pagina" con Gemini (`10 min`)** *(opzionale: aggiungi la Scaletta "Semi-Muta" per l'orale dal Modulo Extra B o il Patto per la Flipped dal Modulo Extra A)*:
   ```text
-  Agisci come coordinatore didattico esperto in inclusione e Google Classroom.
+  Agisci come coordinatore didattico esperto in inclusione UDL e Google Classroom.
   Ho realizzato per la mia classe [1ª/2ª/3ª] media su [ARGOMENTO] un Kit Valutativo Inclusivo composto da 5 elementi:
   1. Pacchetto di Studio Accessibile (Scheda Easy-to-Read + Mappa Mentale e Audio Overview di NotebookLM);
-  2. Verifica scritta UDL a 3 livelli (Facilitata, Standard, Potenziamento) sulla scala LOTS -> HOTS;
-  3. Rubrica di valutazione KSM + Scheda di Autovalutazione e Feedback formativi;
-  4. Banca quesiti in Fogli + Quiz digitale in Google Moduli;
-  5. Micro-verifica multimodale integrata a video.
-  Genera una "Scheda di Regia Didattica in 1 Pagina" che indichi passo-passo come distribuire e usare questi 5 strumenti in classe lungo una settimana di lavoro (Prima della verifica -> Durante la verifica con assegnazione differenziata su Classroom -> Dopo la verifica per l'autovalutazione e il recupero).
+  2. Verifica scritta UDL a 3 livelli (A Facilitata, B Standard, C Potenziamento) sulla scala LOTS -> HOTS;
+  3. Rubrica di valutazione KSM 40/40/20 + Scheda di Autovalutazione e Feedback formativi Feed-Forward;
+  4. Cartella Drive organica per classe/argomento (progetto organico con materiali semplificati/multimediali) + Mini-Modulo Quiz ramificato in Google Moduli;
+  5. Micro-verifica multimodale integrata a video YouTube e dispensa (KSM 40/40/20).
+  Genera una "Scheda di Regia Didattica in 1 Pagina" che indichi passo-passo come distribuire e usare questi 5 strumenti in classe lungo una settimana di lavoro (Prima della verifica -> Durante la verifica con assegnazione differenziata invisibile su Classroom e Riutilizza post -> Dopo la verifica per autovalutazione e micro-recupero da 10 minuti).
   ```
 * **Step 5B.2 — Simulazione Pratica in Google Classroom ("Assegnazione Differenziata Invisibile" · `15 min`)**:
   1. Entra nella **Google Classroom di prova** predisposta dal formatore (o crea un corso di prova personale con 2 account studente fittizi).
-  2. Crea un compito allegando la **Versione A (Facilitata)** e spuntando nel menu *"Per → Tutti gli studenti"* **solo lo studente destinatario**, poi ripeti l'operazione per la **Versione B (Standard)** con la stessa intestazione/titolo: verifica dal vivo come l'assegnazione risulti completamente discreta e priva di stigma!
+  2. Crea un compito allegando la **Versione A (Facilitata)** + **Griglia KSM 40/40/20 da Fogli** e spuntando nel menu *"Per → Tutti gli studenti"* **solo lo studente destinatario**; poi usa **`＋ Crea → Riutilizza post`** per duplicarlo in 10 secondi per la **Versione B (Standard)** mantenendo lo **stesso titolo**: verifica dal vivo come l'assegnazione risulti completamente discreta e priva di stigma!
 * **Step 5B.3 — Validazione Incrociata tra Colleghi (*Peer-Review* · `20 min`)**:
-  In coppia con un collega dello stesso dipartimento (o affine), aprite le rispettive cartelle Google Drive `Corso_Valutare_Per_Crescere` e verificate i 5 lavori con questa **Checklist Finale in 5 Semafori**:
+  In coppia con un collega dello stesso dipartimento (o affine), aprite le rispettive cartelle Google Drive e verificate i 5 lavori con questa **Checklist Finale in 5 Semafori**:
 
-| N. | Sottocartella e Lavoro Pratico | Criterio di Qualità Inclusiva da Verificare | Esito (`✅ / 🔧`) |
+| N. | Sottocartella e Lavoro Pratico | Criterio di Qualità Inclusiva da Verificare | Esito (`🟢 / 🟡 / 🔴`) |
 | :---: | :--- | :--- | :---: |
 | **1** | `01_Incontro1_Studio_Accessibile` *(Lavoro 1)* | Testo *Easy-to-Read* (frasi brevi, font *Lexend*, parole chiave in grassetto, glossario) + **Mappa Mentale / Audio Overview** di NotebookLM. | `[ ]` |
 | **2** | `02_Incontro2_Verifica_UDL_Multilivello` *(Lavoro 2)* | 3 versioni parallele (A Facilitata, B Standard, C Potenziamento) bilanciate **LOTS → HOTS** con almeno 1 quesito **HOTS (*"Caccia all'errore"*)** dotato di *scaffolding*. | `[ ]` |
 | **3** | `03_Incontro3_Rubrica_KSM_e_Feedback` *(Lavoro 3)* | Rubrica strutturata sui 3 assi **K (40%), S (40%), M (20%)** con codici `[A-D][1-6]`, verbi osservabili, scheda di autovalutazione studente e feedback *feed-forward* + 1 micro-recupero. | `[ ]` |
 | **4** | `Didattica_AS_2025_26 / [Classe]` *(Lavoro 4)* | Struttura cartelle Google Drive per classi + **Argomento completo organico** (materiale reale, versioni semplificate/multimediali, compiti di verifica) + Mini-Modulo Pilota ramificato e collaudato in coppia. | `[ ]` |
-| **5** | `05_Incontro5_Verifica_Multimodale_e_Kit_Finale` *(Lavoro 5)* | Verifica integrata a video/materiali in crescendo **LOTS → HOTS** + simulazione Classroom + pieno rispetto del **GDPR** (zero nomi o dati clinici in tutti i 5 lavori). | `[ ]` |
+| **5** | `05_Incontro5_Verifica_Multimodale_e_Kit_Finale` *(Lavoro 5)* | Verifica integrata a video/materiali in crescendo **LOTS → HOTS** (KSM `40/40/20`) + simulazione Classroom + pieno rispetto del **GDPR** (zero nomi o dati clinici in tutti i 5 lavori). | `[ ]` |

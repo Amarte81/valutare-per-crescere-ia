@@ -1,679 +1,1040 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VALUTARE PER CRESCERE — Incontro 5 (Presentazione d'Aula PC & Animazioni)</title>
+  <title>VALUTARE PER CRESCERE — Incontro 5 di 5 (4 ore · Presentazione d'Aula)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lexend:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/presentazione.css" />
   <style>
     :root {
-      --scale: 0.85;
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --text: #0f172a;
-      --muted: #334155;
-      --border: #cbd5e1;
-      --blue: #0369a1;
-      --blue-bg: #e0f2fe;
-      --green: #15803d;
-      --green-bg: #dcfce7;
-      --amber: #b45309;
-      --amber-bg: #fef3c7;
-      --purple: #6d28d9;
-      --purple-bg: #f3e8ff;
-      --red: #b91c1c;
-      --red-bg: #fee2e2;
-      --bar-bg: #0f172a;
-      --bar-text: #ffffff;
+      --scale: 0.9;
+      --surface: var(--card);
+      --blue: var(--accent);
+      --green: var(--accent-green);
+      --green-bg: rgba(74, 222, 128, 0.14);
+      --amber-bg: rgba(251, 191, 36, 0.14);
+      --purple-bg: rgba(192, 132, 252, 0.14);
+      --red-bg: rgba(248, 113, 113, 0.14);
     }
-    body.dark {
-      --bg: #0b1120;
-      --surface: #1e293b;
-      --text: #ffffff;
-      --muted: #e2e8f0;
-      --border: #475569;
-      --blue: #38bdf8;
-      --blue-bg: #0c4a6e;
-      --green: #4ade80;
-      --green-bg: #14532d;
-      --amber: #fbbf24;
-      --amber-bg: #78350f;
-      --purple: #c084fc;
-      --purple-bg: #4c1d95;
-      --red: #f87171;
-      --red-bg: #7f1d1d;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Atkinson Hyperlegible', 'Lexend', system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      height: 100vh;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      line-height: 1.42;
-    }
-    header {
-      background: var(--bar-bg);
-      color: var(--bar-text);
-      padding: 0.5rem 1.2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      flex-shrink: 0;
-    }
-    .brand { display: flex; align-items: center; gap: 0.65rem; font-weight: 700; font-size: 1rem; }
-    .pill {
-      padding: 0.25rem 0.75rem;
-      border-radius: 999px;
-      font-size: 0.88rem;
-      font-weight: 700;
-      background: #1e293b;
-      color: #38bdf8;
-      border: 2px solid #38bdf8;
-    }
-    .pill.b1 { color: #4ade80; border-color: #4ade80; }
-    .pill.b2 { color: #38bdf8; border-color: #38bdf8; }
-    .pill.pausa { color: #fbbf24; border-color: #fbbf24; }
-    .controls { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
-    .controls button, .controls select {
-      font-family: inherit;
-      background: #1e293b;
-      color: #ffffff;
-      border: 2px solid #475569;
-      padding: 0.45rem 0.85rem;
-      border-radius: 0.55rem;
-      cursor: pointer;
-      font-size: 0.95rem;
-      font-weight: 700;
-      min-height: 40px;
-    }
-    .controls button:hover, .controls select:hover { background: #334155; border-color: #38bdf8; }
-    .nav-touch { background: #0284c7 !important; border-color: #38bdf8 !important; padding: 0.45rem 1.15rem !important; font-size: 1.05rem !important; }
-    #progress-container { width: 100%; height: 6px; background: #1e293b; flex-shrink: 0; }
-    #progress-bar { height: 100%; background: #0284c7; width: 6%; transition: width 0.25s ease; }
+    header { padding: 10px 20px; gap: 10px; }
+    header .brand { font-size: 15px; white-space: nowrap; }
+    header .controls { gap: 6px; flex-wrap: nowrap; }
+    header button, header select { font-size: 13.5px; padding: 6px 10px; white-space: nowrap; }
+    header select { max-width: 340px; text-overflow: ellipsis; }
+    header .badge { font-size: 13px; padding: 4px 10px; }
+    footer { font-size: 14px; padding: 8px 24px; }
 
-    main {
-      flex: 1;
-      overflow-y: auto;
-      padding: 1.4rem 2.2rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .slide { display: none; width: 100%; max-width: 1320px; margin: auto; animation: slideIn 0.3s ease; }
-    @keyframes slideIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
     .kicker {
-      font-family: 'Lexend', sans-serif;
-      font-size: calc(1.05rem * var(--scale));
-      font-weight: 800;
+      font-size: 0.88rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      color: var(--blue);
-      margin-bottom: 0.35rem;
-    }
-    h1 {
-      font-family: 'Lexend', sans-serif;
-      font-size: calc(2.6rem * var(--scale));
-      font-weight: 800;
-      color: var(--text);
-      line-height: 1.18;
-      margin-bottom: 1.1rem;
-      border-bottom: 4px solid var(--blue);
-      padding-bottom: 0.55rem;
-    }
-    h2 {
-      font-family: 'Lexend', sans-serif;
-      font-size: calc(1.62rem * var(--scale));
+      color: var(--accent);
       font-weight: 700;
-      margin-bottom: 0.65rem;
-      color: var(--blue);
+      margin-bottom: 0.28rem;
     }
-    p, li { font-size: calc(1.52rem * var(--scale)); color: var(--text); }
-    ul, ol { padding-left: 1.6rem; display: flex; flex-direction: column; gap: 0.7rem; }
-    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.35rem; margin-top: 0.8rem; }
-    .card {
-      background: var(--surface);
-      border: 3px solid var(--border);
-      border-radius: 1rem;
-      padding: 1.3rem 1.55rem;
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.07);
-    }
-    .card.blue { border-left: 10px solid var(--blue); }
-    .card.green { border-left: 10px solid var(--green); }
-    .card.amber { border-left: 10px solid var(--amber); }
-    .card.purple { border-left: 10px solid var(--purple); }
-    .card.red { border-left: 10px solid var(--red); }
-    .card.green h2 { color: var(--green); }
-    .card.amber h2 { color: var(--amber); }
-    .card.purple h2 { color: var(--purple); }
-    .card.red h2 { color: var(--red); }
-
-    .callout {
-      margin-top: 1rem;
-      padding: 0.95rem 1.35rem;
-      border-radius: 0.85rem;
-      background: var(--blue-bg);
-      border: 3px solid var(--blue);
-      font-size: calc(1.42rem * var(--scale));
-      font-weight: 700;
-    }
-    .callout.green { background: var(--green-bg); border-color: var(--green); }
-    .callout.amber { background: var(--amber-bg); border-color: var(--amber); }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 0.75rem;
-      background: var(--surface);
-      border: 3px solid var(--border);
-      border-radius: 0.85rem;
-      overflow: hidden;
-    }
-    th, td {
-      padding: 0.78rem 1.1rem;
-      text-align: left;
+    .slide > h1 {
+      margin-bottom: 1rem;
       border-bottom: 2px solid var(--border);
-      font-size: calc(1.34rem * var(--scale));
+      padding-bottom: 0.65rem;
     }
-    th { background: var(--blue); color: #ffffff; font-family: 'Lexend', sans-serif; font-weight: 700; }
     code {
-      font-family: 'Atkinson Hyperlegible', monospace;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-weight: 700;
-      background: var(--blue-bg);
-      color: var(--blue);
-      padding: 0.1rem 0.4rem;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      padding: 0.08rem 0.38rem;
       border-radius: 0.35rem;
+      font-size: 0.92em;
     }
-    a { color: var(--blue); font-weight: 700; text-decoration: underline; }
-    .big-copy-btn {
+    .callout {
+      margin-top: 0.9rem;
+      padding: 0.8rem 1.15rem;
+      border-radius: 0.75rem;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1.5px solid var(--accent);
+      font-size: 0.98rem;
+      font-weight: 600;
+    }
+    .callout.green { background: var(--green-bg); border-color: var(--accent-green); }
+    .callout.amber { background: var(--amber-bg); border-color: var(--accent-amber); }
+    .callout.red { background: var(--red-bg); border-color: var(--danger); }
+
+    .pub-btn {
       display: inline-flex;
       align-items: center;
-      gap: 0.5rem;
-      margin-top: 0.95rem;
-      padding: 0.85rem 1.55rem;
-      font-family: 'Lexend', sans-serif;
-      font-size: calc(1.28rem * var(--scale));
-      font-weight: 700;
-      background: var(--blue);
-      color: #ffffff;
+      gap: 0.4rem;
+      background: var(--accent);
+      color: #020617;
+      font-weight: 800;
+      font-size: 0.88rem;
+      padding: 0.48rem 0.92rem;
+      border-radius: 0.55rem;
+      text-decoration: none;
+      white-space: nowrap;
       border: none;
-      border-radius: 0.75rem;
       cursor: pointer;
     }
-    .hidden-prompt { display: none; }
-    .pause-box {
-      text-align: center;
-      padding: 3rem 2rem;
-      background: var(--amber-bg);
-      border: 6px solid var(--amber);
-      border-radius: 1.5rem;
+    .pub-btn:hover { background: #7dd3fc; color: #020617; text-decoration: none; }
+    .pub-btn.green { background: var(--accent-green); color: #052e16; }
+    .pub-btn.green:hover { background: #86efac; }
+    .pub-btn.amber { background: var(--accent-amber); color: #451a03; }
+    .pub-btn.amber:hover { background: #fde047; }
+    .pub-btn.ghost {
+      background: #020617;
+      color: var(--accent);
+      border: 1.5px solid var(--accent);
     }
-    .pause-box h1 { border: none; font-size: calc(3.5rem * var(--scale)); color: var(--amber); margin-bottom: 0.8rem; }
+    .pub-btn.ghost:hover { background: rgba(56, 189, 248, 0.18); color: #ffffff; }
 
-    /* Video Timeline & Kit Visuals */
+    /* KSM 40/40/20 Strip */
+    .ksm-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.7rem;
+      margin-top: 0.65rem;
+    }
+    @media (max-width: 860px) { .ksm-strip { grid-template-columns: 1fr; } }
+    .ksm-pill {
+      background: #020617;
+      border: 1.5px solid var(--border);
+      border-radius: 0.7rem;
+      padding: 0.55rem 0.85rem;
+      font-size: 0.86rem;
+      line-height: 1.38;
+    }
+    .ksm-pill.k { border-color: var(--accent); }
+    .ksm-pill.s { border-color: var(--accent-green); }
+    .ksm-pill.m { border-color: var(--accent-purple); }
+    .ksm-pill-head {
+      font-weight: 800;
+      font-size: 0.9rem;
+      margin-bottom: 0.2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .ksm-pill.k .ksm-pill-head { color: var(--accent); }
+    .ksm-pill.s .ksm-pill-head { color: var(--accent-green); }
+    .ksm-pill.m .ksm-pill-head { color: var(--accent-purple); }
+
+    /* Mayer 4 rules grid */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.8rem;
+      margin-top: 0.85rem;
+    }
+    @media (max-width: 960px) { .grid-4 { grid-template-columns: 1fr 1fr; } }
+    .mayer-card {
+      background: #020617;
+      border: 1.5px solid var(--border);
+      border-top: 4px solid var(--accent-amber);
+      border-radius: 0.75rem;
+      padding: 0.75rem 0.9rem;
+      font-size: 0.88rem;
+      line-height: 1.4;
+    }
+    .mayer-card strong { color: var(--accent-amber); display: block; margin-bottom: 0.25rem; font-size: 0.94rem; }
+
+    /* Video Timeline Mockup */
     .video-player-mock {
-      background: #0f172a;
+      background: #020617;
       color: #ffffff;
-      border-radius: 1.1rem;
-      padding: 1.3rem 1.6rem;
-      border: 4px solid #334155;
-      margin-top: 0.8rem;
+      border-radius: 1rem;
+      padding: 1.2rem 1.45rem;
+      border: 2px solid var(--border);
+      margin-top: 0.6rem;
     }
     .timeline-track {
       position: relative;
-      height: 16px;
+      height: 14px;
       background: #334155;
       border-radius: 999px;
-      margin: 2.2rem 0 1.2rem;
+      margin: 2.3rem 0 1.4rem;
     }
     .timeline-fill {
       height: 100%;
-      background: linear-gradient(90deg, #22c55e, #38bdf8, #c084fc);
+      background: linear-gradient(90deg, #4ade80, #38bdf8, #c084fc);
       border-radius: 999px;
       width: 100%;
-      animation: fillTimeline 1.4s ease-out forwards;
+      animation: fillTimeline 1.3s ease-out forwards;
       transform-origin: left;
     }
     @keyframes fillTimeline { from { transform: scaleX(0); } to { transform: scaleX(1); } }
     .pin {
       position: absolute;
-      top: -14px;
+      top: -16px;
       transform: translateX(-50%);
-      padding: 0.3rem 0.7rem;
+      padding: 0.28rem 0.72rem;
       border-radius: 999px;
       font-weight: 800;
-      font-size: 1rem;
-      color: #0f172a;
-      animation: bouncePin 1.6s infinite;
+      font-size: 0.84rem;
+      color: #020617;
+      white-space: nowrap;
+      animation: bouncePin 1.9s ease-in-out infinite;
     }
     @keyframes bouncePin {
       0%, 100% { transform: translateX(-50%) translateY(0); }
-      50% { transform: translateX(-50%) translateY(-6px); }
+      50% { transform: translateX(-50%) translateY(-5px); }
     }
+
+    /* UI Mockups */
+    .ui-mockup {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 0.9rem;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(2, 6, 23, 0.38);
+      margin-top: 0.7rem;
+    }
+    .ui-top {
+      background: #673ab7;
+      color: #ffffff;
+      padding: 0.5rem 1.05rem;
+      font-weight: 700;
+      font-size: 0.94rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .ui-top.cls { background: #15803d; }
+
+    /* Screenshot thumbnails & compact step layout */
+    .shot-thumb-btn {
+      padding: 0.24rem;
+      background: #020617;
+      border: 1.5px solid var(--border);
+      border-radius: 0.55rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      cursor: pointer;
+      width: 100%;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .shot-thumb-btn:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .shot-thumb-btn img { width: 100%; height: auto; border-radius: 0.38rem; display: block; }
+    .shot-thumb-cap { font-size: 0.75rem; font-weight: 700; color: var(--accent); text-align: center; padding: 0.08rem 0; }
+    .step-mini-list {
+      padding-left: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.28rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.38;
+    }
+    .step-mini-list strong { color: var(--text); }
+    .step-modal-dialog { max-width: 1080px; max-height: 92vh; }
+    .step-modal-figure img { max-height: 48vh; width: auto; max-width: 100%; margin: 0 auto; }
+
+    /* Kit 5-folder grid */
     .kit-grid {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
       gap: 0.75rem;
-      margin-top: 1rem;
+      margin-top: 0.85rem;
     }
+    @media (max-width: 980px) { .kit-grid { grid-template-columns: 1fr 1fr; } }
     .kit-folder {
       border-radius: 0.9rem;
-      padding: 1rem;
+      padding: 0.95rem 0.85rem;
       color: #ffffff;
-      font-weight: 700;
-      text-align: center;
-      animation: popIn 0.5s ease backwards;
+      border: 1.5px solid rgba(255,255,255,0.18);
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      animation: popIn 0.45s ease backwards;
     }
-    @keyframes popIn { from { opacity: 0; transform: scale(0.88); } to { opacity: 1; transform: scale(1); } }
-    .ui-mockup {
-      background: var(--surface);
-      border: 3px solid var(--border);
-      border-radius: 1rem;
-      overflow: hidden;
+    @keyframes popIn { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: scale(1); } }
+    .kit-folder .k-num { font-size: 0.82rem; font-weight: 800; text-transform: uppercase; opacity: 0.9; }
+    .kit-folder .k-title { font-size: 1.02rem; font-weight: 800; line-height: 1.25; }
+    .kit-folder .k-desc { font-size: 0.82rem; line-height: 1.38; opacity: 0.94; }
+
+    /* Interactive Peer-Review Traffic Lights */
+    .peer-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.55rem;
+      background: #020617;
+      border: 1.5px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 0.55rem 0.95rem;
     }
-    .ui-top {
-      background: #15803d;
-      color: #ffffff;
-      padding: 0.55rem 1.1rem;
-      font-weight: 700;
-      font-size: 1.05rem;
+    .peer-stats { display: flex; align-items: center; gap: 0.65rem; font-size: 0.9rem; font-weight: 700; flex-wrap: wrap; }
+    .light-btn, .light-btn:hover {
+      min-width: 146px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      padding: 0.4rem 0.75rem;
+      border-radius: 999px;
+      border: 2px solid var(--accent-green);
+      background: rgba(74, 222, 128, 0.16);
+      color: #bbf7d0;
+      cursor: pointer;
     }
+    .light-btn[data-state="yellow"], .light-btn[data-state="yellow"]:hover {
+      border-color: var(--accent-amber);
+      background: rgba(251, 191, 36, 0.16);
+      color: #fde68a;
+    }
+    .light-btn[data-state="red"], .light-btn[data-state="red"]:hover {
+      border-color: var(--danger);
+      background: rgba(248, 113, 113, 0.18);
+      color: #fecaca;
+    }
+
+    /* Example accordion inside Slide 6 */
+    .qa-list {
+      padding: 0.85rem 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      font-size: 0.88rem;
+      line-height: 1.44;
+    }
+    .qa-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 0.6rem;
+      padding: 0.6rem 0.85rem;
+    }
+    .qa-item strong.tag-k { color: var(--accent); }
+    .qa-item strong.tag-s { color: var(--accent-green); }
+    .qa-item strong.tag-m { color: var(--accent-purple); }
+    .compact-table th, .compact-table td { padding: 0.52rem 0.75rem; font-size: 0.88rem; }
   </style>
 </head>
-<body class="dark">
+<body>
   <header>
     <div class="brand">
-      <span>📺 LIM · Incontro 5 di 5 (4h)</span>
-      <span id="block-badge" class="pill b1">Blocco 1 · Area 3 (00:00–01:50)</span>
+      <span>🎓 VALUTARE PER CRESCERE · Incontro 5 di 5 (4h)</span>
     </div>
     <div class="controls">
-      <button onclick="changeScale(-0.1)" title="Riduci testo">A−</button>
-      <button onclick="resetScale()" title="Ripristina testo">100%</button>
-      <button onclick="changeScale(0.1)" title="Ingrandisci testo">A+</button>
-      <button id="theme-btn" onclick="toggleTheme()" title="Cambia contrasto Chiaro/Scuro">☀️ Chiaro (LIM)</button>
-      <button class="nav-touch" onclick="prevSlide()">◀ Prec</button>
-      <select id="slide-select" onchange="jumpToSlide(this.value)" aria-label="Vai alla slide"></select>
-      <span id="counter" class="pill">1 / 14</span>
-      <button class="nav-touch" onclick="nextSlide()">Succ ▶</button>
-      <button onclick="toggleFullScreen()">⛶</button>
+      <button type="button" onclick="changeScale(-0.1)" title="Riduci dimensione testo (-)">A−</button>
+      <button type="button" id="scale-reset-btn" onclick="resetScale()" title="Ripristina dimensione testo al 100%">100%</button>
+      <button type="button" onclick="changeScale(0.1)" title="Ingrandisci dimensione testo (+)">A+</button>
+      <button id="prev-btn" onclick="prevSlide()" title="Slide precedente (Freccia Sinistra)">◀ Prec</button>
+      <select id="slide-select" onchange="jumpToSlide(this.value)" aria-label="Seleziona slide"></select>
+      <span id="counter" class="badge">Slide 1 / 16</span>
+      <button id="next-btn" onclick="nextSlide()" title="Slide successiva (Freccia Destra / Spazio)">Succ ▶</button>
+      <button onclick="toggleFullScreen()" title="Schermo intero">⛶ Schermo Intero</button>
     </div>
   </header>
   <div id="progress-container"><div id="progress-bar"></div></div>
 
   <main>
     <!-- SLIDE 1 -->
-    <section class="slide" data-block="Blocco 1 · Area 3 (00:00–01:50)" data-badge="b1" data-title="1. Incontro 5: Area 3 + Chiusura">
-      <div class="kicker">Incontro 5 di 5 (4 ore) · Area 3 (2/20) + VerifichIAmo Parte III (2h su 10/20)</div>
-      <h1>Verifiche Integrate a Video/Materiali & Kit Finale</h1>
+    <section class="slide" data-block="Blocco 1 · Area 3 (00:00–01:50)" data-badge="b1" data-title="1. Incontro 5: Area 3 + Kit Finale">
+      <div class="kicker">Incontro 5 di 5 (4 ore · Giornata Conclusiva) · Area 3 (2/20) + VerifichIAmo Parte III (2h su 10/20)</div>
+      <h1>Verifiche Integrate a Video/Materiali &amp; Kit Finale</h1>
       <div class="grid-2">
-        <div class="card green">
+        <div class="card highlight-green">
           <h2>🎯 Cosa costruiamo oggi</h2>
           <ul>
-            <li><strong>Blocco 1 (Area 3)</strong>: Verifica multimodale integrata a un video YouTube e ai materiali del docente (<em>Fase 5A</em>).</li>
-            <li><strong>Blocco 2 (VerifichIAmo III)</strong>: Orchestrazione in Classroom, <strong>Peer-Review in 5 Semafori</strong> e Showcase (<em>Fase 5B</em>).</li>
+            <li><strong>Blocco 1 (Area 3)</strong>: Verifica multimodale <strong>KSM 40/40/20</strong> integrata a un video YouTube e ai materiali del docente (<em>Esempio Guida Storia Novecento + Fase 5A in 3 Micro-Step</em>).</li>
+            <li><strong>Blocco 2 (VerifichIAmo III)</strong>: Orchestrazione in Google Classroom (<em>assegnazione invisibile + Riutilizza post</em>), <strong>Peer-Review in 5 Semafori</strong> e <strong>Showcase Finale</strong>.</li>
           </ul>
         </div>
-        <div class="card amber">
+        <div class="card highlight-amber">
           <h2>⏱️ Scansione delle 4 Ore</h2>
           <ul>
-            <li><strong><code>00:00 – 01:50</code></strong> · Blocco 1 (110' · Area 3)</li>
-            <li><strong><code>01:50 – 02:10</code></strong> · ☕ <strong>PAUSA (20')</strong></li>
-            <li><strong><code>02:10 – 04:00</code></strong> · Blocco 2 (110' · Kit Finale)</li>
+            <li><strong><code>00:00 – 01:50</code></strong> · Blocco 1 (110' · Area 3 + Fase 5A)</li>
+            <li><strong><code>01:50 – 02:10</code></strong> · ☕ <strong>PAUSA CENTRALE (20')</strong></li>
+            <li><strong><code>02:10 – 04:00</code></strong> · Blocco 2 (110' · Classroom, Fase 5B &amp; Showcase)</li>
           </ul>
         </div>
+      </div>
+      <div class="trainer-note">
+        🎬 <strong>Filo conduttore di oggi:</strong> useremo come <strong>Esempio Guida dal vivo</strong> la <strong>Storia di 3ª Media (Il Novecento — La Prima guerra mondiale)</strong>, incrociando dispensa Easy-to-Read e video YouTube HUB Scuola!
       </div>
     </section>
 
     <!-- SLIDE 2 -->
-    <section class="slide" data-block="Blocco 1 · Area 3 (00:00–01:50)" data-badge="b1" data-title="2. Perché la Valutazione Multimodale Include">
-      <div class="kicker">Area 3 · Teoria del Doppio Codice (Paivio & Mayer)</div>
-      <h1>Perché Integrare Video e Materiali Moltiplica l'Inclusione</h1>
-      <div class="grid-2">
-        <div class="card blue">
-          <h2>👁️🔊 1. Doppio Canale Cognitivo</h2>
-          <p>Unire <strong>immagini + voce + sottotitoli</strong> aggira il collo di bottiglia della sola lettura per alunni con <strong>dislessia (DSA)</strong> e <strong>Italiano L2 (NAI)</strong>.</p>
+    <section class="slide" data-block="Blocco 1 · Area 3 (00:00–01:50)" data-badge="b1" data-title="2. Valutazione Multimodale & 4 Regole Mayer">
+      <div class="kicker">Area 3 · Teoria del Doppio Codice (Paivio) &amp; Apprendimento Multimediale (Mayer)</div>
+      <h1>Perché il Video Include + 4 Regole d'Oro per Sceglierlo</h1>
+      <div class="grid-3">
+        <div class="card highlight-blue">
+          <h2>👁️🔊 Doppio Canale</h2>
+          <p>Unire <strong>immagini + voce + sottotitoli</strong> aggira il collo di bottiglia della sola lettura per <strong>DSA</strong> e <strong>Italiano L2 (NAI)</strong>.</p>
         </div>
-        <div class="card green">
-          <h2>⏱️ 2. Attenzione Segmentata</h2>
-          <p>Per studenti con <strong>ADHD</strong>, un breve video di 3–4 minuti scandito da domande con <strong>minutaggio preciso</strong> evita la perdita del filo.</p>
+        <div class="card highlight-green">
+          <h2>⏱️ Chunking Temporale</h2>
+          <p>Per studenti con <strong>ADHD</strong>, domande ancorate a un <strong>minutaggio preciso</strong> evitano di perdere il filo durante la visione.</p>
+        </div>
+        <div class="card highlight-purple">
+          <h2>🔄 Riascolto Senza Ansia</h2>
+          <p>Lo studente mette in pausa e rivede i <strong>30 secondi chiave</strong> prima di rispondere, abilitando anche recupero e <em>Flipped</em>.</p>
         </div>
       </div>
-      <div class="callout amber">🔄 <strong>3. Riascolto senza ansia:</strong> lo studente può mettere in pausa e rivedere i 30 secondi chiave prima di rispondere!</div>
+      <div class="grid-4">
+        <div class="mayer-card"><strong>1. Durata 3–5 min (Segmenting)</strong>Oltre i 6' l'attenzione cala: se il video è più lungo, indica solo l'intervallo utile.</div>
+        <div class="mayer-card"><strong>2. Sottotitoli CC attivi</strong>Verifica il tasto <code>CC</code> su YouTube: aiuta NAI/DSA ed è la base letta da NotebookLM.</div>
+        <div class="mayer-card"><strong>3. Audio pulito (Coherence)</strong>Voce chiara senza musica di sottofondo invadente, che affatica DSA e ADHD.</div>
+        <div class="mayer-card"><strong>4. Minutaggio esplicito (Signaling)</strong>Scrivi sempre <code>[02:05–02:45]</code> e il paragrafo della dispensa dentro ogni quesito.</div>
+      </div>
     </section>
 
-    <!-- SLIDE 3 (MOCKUP ANIMATO TIMELINE VIDEO-VERIFICA) -->
-    <section class="slide" data-block="Blocco 1 · Area 3 (00:00–01:50)" data-badge="b1" data-title="3. Animazione: Timeline della Video-Verifica">
-      <div class="kicker">Visualizzazione Animata · Domande in Crescendo Cognitivo lungo il Video</div>
+    <!-- SLIDE 3 (MOCKUP ANIMATO TIMELINE VIDEO-VERIFICA KSM 40/40/20) -->
+    <section class="slide" data-block="Blocco 1 · Area 3 (00:00–01:50)" data-badge="b1" data-title="3. Timeline Video-Verifica: LOTS→HOTS & KSM 40-40-20">
+      <div class="kicker">Visualizzazione Animata · 5 Quesiti × 2 Punti = 10 Punti (KSM 40/40/20)</div>
       <h1>La Timeline della Video-Verifica: LOTS → Ponte → HOTS</h1>
       <div class="video-player-mock">
-        <div style="display:flex; justify-content:space-between; align-items:center;">
-          <span style="font-size:1.35rem; font-weight:700;">🎬 Video Didattico (Durata consigliata: 3–5 minuti)</span>
-          <span style="background:#ef4444; padding:0.25rem 0.7rem; border-radius:0.4rem; font-weight:700;">▶ YouTube / Classroom</span>
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+          <span style="font-size:1.12rem; font-weight:700;">🎬 Video Didattico (Durata ideale: 3–5 minuti · Sottotitoli CC ON)</span>
+          <span style="background:#ef4444; padding:0.22rem 0.7rem; border-radius:0.4rem; font-weight:700; font-size:0.86rem;">▶ YouTube + Dispensa</span>
         </div>
         <div class="timeline-track">
           <div class="timeline-fill"></div>
-          <div class="pin" style="left:22%; background:#4ade80;">01:10 · Q1–Q2 LOTS</div>
-          <div class="pin" style="left:55%; background:#38bdf8; animation-delay:0.3s;">02:30 · Q3–Q4 Ponte</div>
-          <div class="pin" style="left:86%; background:#c084fc; animation-delay:0.6s;">03:50 · Q5 HOTS</div>
+          <div class="pin" style="left:22%; background:#38bdf8;">00:25–01:55 · Q1–Q2 (K 40%)</div>
+          <div class="pin" style="left:55%; background:#4ade80; animation-delay:0.3s;">02:05–02:55 · Q3–Q4 (S 40%)</div>
+          <div class="pin" style="left:86%; background:#c084fc; animation-delay:0.6s;">03:00–03:35 · Q5 (M 20%)</div>
         </div>
-        <div class="grid-2" style="margin-top:0.8rem;">
-          <div style="background:#1e293b; padding:0.9rem; border-radius:0.75rem;">
-            <p style="color:#4ade80; font-size:1.25rem; font-weight:700;">🟢 01:10 · Osservare e Comprendere [A2, B2]</p>
-            <p style="color:#f8fafc; font-size:1.15rem;"><em>"Guarda dal minuto 00:30 al 01:10: quale fenomeno si osserva?"</em></p>
+        <div class="ksm-strip">
+          <div class="ksm-pill k">
+            <div class="ksm-pill-head"><span>📘 K — Knowledge (LOTS)</span><span>40% · 4 pt</span></div>
+            <div><strong>Q1 + Q2 <code>[A2, B2]</code></strong>: fatti e concetti osservati direttamente nel video con minutaggio guidato.</div>
           </div>
-          <div style="background:#1e293b; padding:0.9rem; border-radius:0.75rem;">
-            <p style="color:#c084fc; font-size:1.25rem; font-weight:700;">🟣 03:50 · Valutare / Caccia all'errore [B5, C5]</p>
-            <p style="color:#f8fafc; font-size:1.15rem;"><em>"Spiega perché l'esperimento al min 03:20 smentisce questa tesi..."</em></p>
+          <div class="ksm-pill s">
+            <div class="ksm-pill-head"><span>🛠️ S — Skills (Ponte)</span><span>40% · 4 pt</span></div>
+            <div><strong>Q3 + Q4 <code>[B4, C3]</code></strong>: incrocio tra ciò che mostra il video e la regola/paragrafo della dispensa.</div>
+          </div>
+          <div class="ksm-pill m">
+            <div class="ksm-pill-head"><span>🧠 M — Mindset (HOTS)</span><span>20% · 2 pt</span></div>
+            <div><strong>Q5 <code>[A5, B5]</code></strong>: <em>Caccia all'errore</em> o valutazione della fonte con <strong>2 sentence starters</strong>.</div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- SLIDE 4 -->
-    <section class="slide" data-block="Blocco 1 · Area 3 (00:00–01:50)" data-badge="b1" data-title="4. I 3 Percorsi Online (+ Lumi H5P Locale)">
-      <div class="kicker">Scegli lo Strumento più Adatto alla Tua Materia</div>
+    <section class="slide" data-block="Blocco 1 · Area 3 (00:00–01:50)" data-badge="b1" data-title="4. I 3 Percorsi Online (+ Lumi H5P Offline)">
+      <div class="kicker">Scegli la Combinazione più Adatta alla Tua Classe</div>
       <h1>3 Percorsi Online Gratuiti (+ 1 Locale Offline)</h1>
       <div class="grid-2">
-        <div class="card green">
+        <div class="card highlight-green">
           <h2>1️⃣ Google NotebookLM Multimodale</h2>
-          <p>Carichi nello stesso taccuino <strong>Dispensa PDF + Slide + Link YouTube</strong> → genera domande che incrociano video e testo con citazioni!</p>
+          <p>Carichi nello stesso taccuino <strong>Dispensa PDF + Slide + Link YouTube</strong> → genera domande <strong>KSM 40/40/20</strong> con citazioni cliccabili, Mappa Mentale PNG e Audio Overview!</p>
         </div>
-        <div class="card blue">
-          <h2>2️⃣ Google Moduli + Video YouTube</h2>
-          <p>100% dentro Workspace (zero account esterni!): clicchi <strong><code>🎬 Aggiungi video</code></strong> nel Modulo e incolli sotto i quesiti di Gemini.</p>
+        <div class="card highlight-blue">
+          <h2>2️⃣ Google Moduli + Video YouTube (Binario Base)</h2>
+          <p><strong>100% dentro Google Workspace</strong> (zero account esterni!): clicchi <strong><code>🎬 Aggiungi video</code></strong> nel Modulo e incolli sotto i 5 quesiti con <em>Descrizione</em> e feedback automatico.</p>
         </div>
-        <div class="card amber">
-          <h2>3️⃣ Edpuzzle + Google Classroom</h2>
-          <p>Il video <strong>si ferma da solo</strong> nel secondo esatto per mostrare la domanda o far ascoltare la tua <strong>Nota Vocale</strong>.</p>
+        <div class="card highlight-amber">
+          <h2>3️⃣ Edpuzzle + Google Classroom (Approfondimento)</h2>
+          <p>Il video <strong>si ferma da solo</strong> nel secondo esatto per mostrare la domanda o far ascoltare la tua <strong>Nota Vocale</strong> di orientamento (<em>ideale per ADHD/Flipped</em>).</p>
         </div>
-        <div class="card purple">
-          <h2>4️⃣ Locale: Lumi Education (H5P)</h2>
-          <p>App desktop offline per creare video interattivi esportabili in <strong>1 singolo file <code>.html</code></strong> per Classroom.</p>
+        <div class="card highlight-purple">
+          <h2>4️⃣ Locale Offline: Lumi Education (H5P)</h2>
+          <p>App desktop open-source sul PC personale per creare video interattivi esportabili in <strong>1 singolo file <code>.html</code> autonomo</strong> da caricare su Classroom!</p>
         </div>
       </div>
     </section>
 
-    <!-- SLIDE 5 -->
-    <section class="slide" data-block="Blocco 1 · Area 3 (00:00–01:50)" data-badge="b1" data-title="5. I 6 Esempi Pronti (Incontro 5)">
-      <div class="kicker">Ricettario dei 30 Esempi · Clicca per Aprire il Prompt</div>
-      <h1>6 Modelli Pronti per il Laboratorio dell'Incontro 5</h1>
+    <!-- SLIDE 5 (NUOVA: MATRICE DECISIONALE + TRAPPOLE & PIANO B) -->
+    <section class="slide" data-block="Blocco 1 · Area 3 (00:00–01:50)" data-badge="b1" data-title="5. Quale Strumento Scelgo? + Piano B Tecnico">
+      <div class="kicker">Scelta Consapevole in Aula · GDPR, Inclusione e Soluzioni Anti-Blocco</div>
+      <h1>Quale Strumento Scelgo Lunedì? (+ Trappole &amp; Piano B)</h1>
+      <table class="compact-table">
+        <thead>
+          <tr><th>Strumento</th><th>Account Studenti</th><th>GDPR / Workspace</th><th>Pausa Auto</th><th>Offline</th><th>Ideale per…</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>NotebookLM</strong></td><td>Solo docente</td><td>✅ Workspace</td><td>— <em>(progetta)</em></td><td>❌</td><td>Incrociare PDF + Video + Audio/Mappa</td></tr>
+          <tr><td><strong>Moduli + Video</strong></td><td>✅ Solo Google scuola</td><td>✅ <strong>100% Workspace</strong></td><td>❌ <em>(minutaggi)</em></td><td>❌</td><td><strong>Scelta più rapida e sicura</strong> per tutta la classe</td></tr>
+          <tr><td><strong>Edpuzzle</strong></td><td>Google via Classroom</td><td>⚠️ Verificare istituto</td><td>✅ + Note Vocali</td><td>❌</td><td><strong>ADHD</strong> e <strong>Flipped Classroom</strong> guidata</td></tr>
+          <tr><td><strong>Lumi (H5P)</strong></td><td>✅ <strong>Nessun account</strong></td><td>✅ <strong>100% locale PC</strong></td><td>✅ Timeline H5P</td><td>✅ <strong>Sì</strong></td><td>Zero cloud esterno / rete instabile (<code>.html</code>)</td></tr>
+        </tbody>
+      </table>
+      <div class="callout amber" style="margin-top:0.8rem;">
+        ⚠️ <strong>Trappola tecnica NotebookLM + YouTube &amp; Piano B:</strong> NotebookLM legge <u>solo la trascrizione parlata (CC)</u>, non "ascolta" la musica strumentale né analizza clip mute!
+        <br>👉 <strong>Piano B immediato:</strong> (1) scegli video con tasto <code>CC</code> attivo; (2) per <strong>Musica / Ed. Fisica</strong> usa una <em>video-lezione commentata</em> oppure incolla in Gemini il blocco <code>[M - MINUTAGGI CHIAVE]</code> (Esempi #27 e #29); (3) verifica sempre i minutaggi (±15") in 20 secondi!
+      </div>
+    </section>
+
+    <!-- SLIDE 6 (NUOVA: ESEMPIO GUIDA STORIA NOVECENTO DALLA A ALLA Z) -->
+    <section class="slide" data-block="Blocco 1 · Area 3 (00:00–01:50)" data-badge="b1" data-title="6. Esempio Guida Storia: Il Novecento (Prima Guerra Mondiale)">
+      <div class="kicker">⭐ Esempio Guida Ufficiale Incontro 5 · Storia 3ª Media · Incrocio Dispensa §1–§4 + Video HUB Scuola</div>
+      <h1>Dal Video al Modulo: La Prima Guerra Mondiale (KSM 40-40-20)</h1>
+
+      <div class="ksm-strip">
+        <div class="ksm-pill k">
+          <div class="ksm-pill-head"><span>📘 K — Knowledge</span><span>40% · 4 pt</span></div>
+          <div><strong>Q1</strong> (<code>00:25–01:05</code> Sarajevo 1914) + <strong>Q2</strong> (<code>01:10–01:55</code> Guerra di trincea).</div>
+        </div>
+        <div class="ksm-pill s">
+          <div class="ksm-pill-head"><span>🛠️ S — Skills</span><span>40% · 4 pt</span></div>
+          <div><strong>Q3</strong> (<code>02:05–02:45 + §3</code> Svolta del 1917) + <strong>Q4</strong> (<code>§3–§4</code> Sequenza Caporetto → Piave → Diaz).</div>
+        </div>
+        <div class="ksm-pill m">
+          <div class="ksm-pill-head"><span>🧠 M — Mindset</span><span>20% · 2 pt</span></div>
+          <div><strong>Q5 HOTS</strong> (<code>03:00–03:35 + §4</code>): <em>Caccia all'errore</em> su Austria-Ungheria e Germania + 2 <em>sentence starters</em>.</div>
+        </div>
+      </div>
+
+      <div class="ui-mockup">
+        <div class="ui-top">
+          <span>🎬 VideoVerifica_PrimaGuerraMondiale_3A (Google Moduli + HUB Scuola · 03:46)</span>
+          <a class="pub-btn amber" style="padding:0.25rem 0.65rem; font-size:0.8rem;" href="https://www.youtube.com/watch?v=Z-WEIA1iQ1U" target="_blank" rel="noopener noreferrer">▶ Apri Video YouTube ↗</a>
+        </div>
+        <div style="padding:0.85rem 1.15rem; font-size:0.93rem;">
+          <p style="font-weight:800;">Q3 · [S · Ponte B4 · 2 pt] Perché il 1917 è considerato l'anno della svolta nel conflitto mondiale?</p>
+          <p style="color:var(--accent); font-size:0.86rem; margin:0.22rem 0 0.5rem;">💡 <em>Descrizione (Scaffolding): Confronta il video dal minuto <strong>02:05 al 02:45</strong> con il <strong>§3 della dispensa</strong>: osserva quali due grandi potenze escono ed entrano.</em></p>
+          <div class="grid-2" style="margin-top:0.25rem;">
+            <div style="font-size:0.88rem; line-height:1.5;">
+              <div>🔘 <strong>A)</strong> La Russia esce per la Rivoluzione e gli USA entrano con l'Intesa ✔</div>
+              <div>⚪ <strong>B)</strong> L'Italia firma subito la pace con la Germania</div>
+              <div>⚪ <strong>C)</strong> L'Impero Austro-Ungarico conquista Parigi</div>
+            </div>
+            <div style="background:var(--green-bg); border:1.5px solid var(--accent-green); border-radius:0.6rem; padding:0.55rem 0.75rem; font-size:0.84rem;">
+              <strong style="color:var(--accent-green);">☑️ Feedback formativo su errore:</strong> «Riguarda <strong>02:05–02:45</strong> e rileggi <strong>§3</strong>: l'uscita della Russia chiude il fronte orientale, ma l'ingresso degli USA di Wilson ribalta le forze!»
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <details class="prompt-accordion" style="margin-top:0.65rem;">
+        <summary>
+          <span>📂 Apri l'Esempio Svolto Completo (tutti i 5 quesiti KSM 40/40/20 + Sentence Starters di Q5)</span>
+          <span class="accordion-hint"></span>
+        </summary>
+        <div class="qa-list">
+          <div class="qa-item"><strong class="tag-k">Q1 · Asse K (2 pt · LOTS A2 · Video 00:25–01:05 · §1):</strong> Quale evento scatena la guerra nel giugno 1914? → <strong>A) Attentato di Sarajevo ✔</strong> / B) Ingresso USA / C) Rivoluzione d'Ottobre. <em>Feedback errore: «Riguarda 00:25–01:05: Rivoluzione russa e USA arrivano 3 anni dopo, nel 1917!»</em></div>
+          <div class="qa-item"><strong class="tag-k">Q2 · Asse K (2 pt · LOTS B2 · Video 01:10–01:55 · §2):</strong> Perché i soldati scavano chilometri di trincee? → <strong>A) Per difendersi dalle mitragliatrici quando l'avanzata si blocca ✔</strong> / B) Per nascondere i rifornimenti / C) Perché si combatte solo via mare.</div>
+          <div class="qa-item"><strong class="tag-s">Q3 · Asse S (2 pt · Ponte B4 · Video 02:05–02:45 + §3):</strong> Perché il 1917 è l'anno della svolta? → <strong>A) Uscita Russia (Rivoluzione) + ingresso USA ✔</strong> / B) Pace Italia-Germania / C) Conquista di Parigi.</div>
+          <div class="qa-item"><strong class="tag-s">Q4 · Asse S (2 pt · Ponte C3 · Video 02:30–03:15 + §3–§4):</strong> Quale sequenza sul fronte italiano è corretta? → <strong>A) Caporetto → Difesa sul Piave → Trento e Trieste ✔</strong> / B) Trento e Trieste → Piave → Caporetto / C) Armistizio → Entrata in guerra → Caporetto.</div>
+          <div class="qa-item"><strong class="tag-m">Q5 · Asse M (2 pt · HOTS A5/B5 · Caccia all'errore · Video 03:00–03:35 + §4):</strong> «Dopo il 1918 l'Impero Austro-Ungarico si ingrandì e la Germania non subì conseguenze». Individua e correggi i 2 errori.<br><em>Sentence starters:</em> «Nel video al minuto 03:10 si vede invece che l'Impero Austro-Ungarico…» · «Confrontando video e §4 capiamo che alla Germania furono imposti…»</div>
+        </div>
+      </details>
+    </section>
+
+    <!-- SLIDE 7 -->
+    <section class="slide" data-block="Blocco 1 · Area 3 (00:00–01:50)" data-badge="b1" data-title="7. I 6 Modelli nel Ricettario + Mini-Playlist">
+      <div class="kicker">Ricettario dei 30 Esempi (Aggiornati KSM 40/40/20) + Mini-Playlist Video Verificati</div>
+      <h1>6 Modelli Pronti &amp; Mini-Playlist per Partire Subito</h1>
       <div class="grid-2">
-        <div class="card blue">
+        <div class="card highlight-blue">
+          <h2>📘 Area Umanistica, Lingue &amp; STEM</h2>
           <ul>
-            <li>🇬🇧 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-13" target="_blank">#13 Inglese (3ª) ↗</a> · Video-Listening in 3 Fasi</li>
-            <li>🏛️ <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-15" target="_blank">#15 Storia (3ª) ↗</a> · NotebookLM Dispensa + Video</li>
-            <li>🔬 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-19" target="_blank">#19 Scienze (3ª) ↗</a> · Video Esperimento di Laboratorio</li>
+            <li>⭐ <strong>Storia (3ª)</strong> · <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-15" target="_blank">#15 Esempio Guida ↗</a> · NotebookLM Dispensa + <a href="https://www.youtube.com/watch?v=Z-WEIA1iQ1U" target="_blank" rel="noopener noreferrer">Video HUB Scuola ↗</a></li>
+            <li>🔬 <strong>Scienze (3ª)</strong> · <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-19" target="_blank">#19 Metodo Sperimentale ↗</a> · <a href="https://www.youtube.com/watch?v=zzM68vaqjHU" target="_blank" rel="noopener noreferrer">Video Mendel HUB Scuola ↗</a></li>
+            <li>🇬🇧 <strong>Inglese (3ª A2)</strong> · <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-13" target="_blank">#13 Word Bank + Listening ↗</a> · <a href="https://www.youtube.com/watch?v=ihC-1DJG7cw" target="_blank" rel="noopener noreferrer">Video British Council ↗</a></li>
           </ul>
         </div>
-        <div class="card green">
+        <div class="card highlight-green">
+          <h2>🎨 Area Artistica, Musicale &amp; Motoria</h2>
           <ul>
-            <li>🎨 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-25" target="_blank">#25 Arte e Imm. (3ª) ↗</a> · Verifica Visiva Avanguardie</li>
-            <li>🎵 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-27" target="_blank">#27 Musica (2ª–3ª) ↗</a> · Ascolto Guidato su Video/Audio</li>
-            <li>🏃 <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-29" target="_blank">#29 Ed. Fisica (3ª) ↗</a> · Video Gesto Motorio / Soccorso</li>
+            <li>🎨 <strong>Arte (3ª)</strong> · <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-25" target="_blank">#25 Avanguardie ↗</a> · <a href="https://www.youtube.com/watch?v=IneC5xBHeWc" target="_blank" rel="noopener noreferrer">Video Futurismo HUB Scuola ↗</a></li>
+            <li>🎵 <strong>Musica (2ª–3ª)</strong> · <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-27" target="_blank">#27 Ascolto + Piano B [M] ↗</a> · <a href="https://www.youtube.com/watch?v=CcXUjRhNqzI" target="_blank" rel="noopener noreferrer">Vivaldi commentato ↗</a></li>
+            <li>🏃 <strong>Ed. Fisica (3ª)</strong> · <a href="../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.html#esempio-29" target="_blank">#29 Gesto Motorio + [M] ↗</a> · <a href="https://www.youtube.com/watch?v=uNUMEEii4co" target="_blank" rel="noopener noreferrer">Fondamentali Pallavolo ↗</a></li>
           </ul>
+        </div>
+      </div>
+      <div class="callout green">
+        🧰 Tutti i link della <strong>Mini-Playlist Video Testati</strong> e la <strong>Mini-Dispensa pronta di Storia (§1–§4)</strong> sono nella <a href="../Materiali_Trasversali/04_Kit_Materiali_Campione_Pronti_Aula.html#parte-3" target="_blank">Parte 3 del Kit Materiali Campione ↗</a>!
+      </div>
+    </section>
+
+    <!-- SLIDE 8 (LAVORO PRATICO 5 - FASE 5A CON 3 STEP & SCREENSHOT IN MODALE) -->
+    <section class="slide" data-block="Blocco 1 · Area 3 (00:00–01:50)" data-badge="b1" data-title="8. Lavoro 5 · Fase 5A (3 Micro-Step + Screenshot)">
+      <div class="kicker">🛠️ LAVORO PRATICO 5 · FASE 5A (50 Minuti · Area 3 · 3 Micro-Step Unificati)</div>
+      <h1>Costruisci la tua Verifica Multimodale KSM 40/40/20</h1>
+
+      <div class="steps-grid">
+        <!-- STEP 5A.1–5A.2 -->
+        <div class="step-card step-green">
+          <div class="step-card-top">
+            <span class="step-num">Step 5A.1–2 · Unificato</span>
+            <span class="step-time">5' + 20'</span>
+          </div>
+          <h2>1. Video + Dispensa in NotebookLM</h2>
+          <ol class="step-mini-list">
+            <li>Scegli 1 video (3–5', <code>CC</code> ON) dalla Mini-Playlist o tuo.</li>
+            <li>Carica <strong>Dispensa + URL YouTube</strong> in NotebookLM.</li>
+            <li>Lancia il <strong>Prompt 5A</strong> → 5 quesiti KSM <code>40/40/20</code> con minutaggi e citazioni.</li>
+          </ol>
+          <button type="button" class="shot-thumb-btn" onclick="openStepModal('modal-step-5a1', this)">
+            <img src="../Materiali_Trasversali/assets_lavoro5/01_step5a1_notebooklm_youtube_dispensa.png" alt="Screenshot guida NotebookLM Multimodale" />
+            <span class="shot-thumb-cap">🔍 Ingrandisci guida NotebookLM</span>
+          </button>
+        </div>
+
+        <!-- STEP 5A.3 BASE -->
+        <div class="step-card step-blue">
+          <div class="step-card-top">
+            <span class="step-num">Step 5A.3 · 🟢 Base</span>
+            <span class="step-time">25 min</span>
+          </div>
+          <h2>2. Google Moduli + Video YouTube</h2>
+          <ol class="step-mini-list">
+            <li>Crea Modulo in <code>05_Incontro5_Verifica_Multimodale_e_Kit_Finale</code>.</li>
+            <li>Clicca <strong><code>🎬 Aggiungi video</code></strong> e incolla l'URL YouTube.</li>
+            <li>Incolla i 5 quesiti (2 pt), <em>Descrizione</em> (minutaggio) e <strong>Feedback</strong>.</li>
+          </ol>
+          <button type="button" class="shot-thumb-btn" onclick="openStepModal('modal-step-5a2', this)">
+            <img src="../Materiali_Trasversali/assets_lavoro5/02_step5a2_moduli_aggiungi_video.png" alt="Screenshot guida Google Moduli + Video YouTube" />
+            <span class="shot-thumb-cap">🔍 Ingrandisci guida Moduli + Video</span>
+          </button>
+        </div>
+
+        <!-- STEP 5A.3 APPROFONDIMENTO -->
+        <div class="step-card step-purple">
+          <div class="step-card-top">
+            <span class="step-num">Step 5A.3 · 🔵 Approf.</span>
+            <span class="step-time">Opzionale</span>
+          </div>
+          <h2>3. Edpuzzle oppure Lumi H5P</h2>
+          <ol class="step-mini-list">
+            <li><strong>Edpuzzle</strong>: pausa automatica sulla timeline + <strong>1 Nota Vocale</strong>.</li>
+            <li><strong>Lumi H5P</strong>: crea offline sul PC ed esporta <strong>1 file <code>.html</code></strong>.</li>
+            <li>Collega il file o il link in Classroom.</li>
+          </ol>
+          <button type="button" class="shot-thumb-btn" onclick="openStepModal('modal-step-5a3', this)">
+            <img src="../Materiali_Trasversali/assets_lavoro5/03_step5a3_edpuzzle_lumi_timeline.png" alt="Screenshot guida Edpuzzle e Lumi H5P" />
+            <span class="shot-thumb-cap">🔍 Ingrandisci guida Edpuzzle &amp; Lumi</span>
+          </button>
+        </div>
+      </div>
+
+      <details class="prompt-accordion" style="margin-top:0.7rem;">
+        <summary>
+          <span>📋 Prompt Fase 5A (NotebookLM — Verifica Multimodale KSM 40/40/20 · Clicca per mostrare / copiare)</span>
+          <span class="accordion-hint"></span>
+        </summary>
+        <div class="prompt-box"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt 5A</button>Incrociando esclusivamente la dispensa e il video YouTube caricati in questo taccuino (riportando sempre le citazioni puntuali — minuto esatto del video e/o paragrafo della dispensa):
+1. Genera una micro-verifica multimodale KSM 40/40/20 (5 quesiti da 2 punti = 10 punti) in crescendo cognitivo LOTS -> Ponte -> HOTS:
+   - Q1 e Q2 (Asse K · 40% · LOTS [A2, B2]): 2 domande a scelta multipla (3 opzioni A, B, C, zero doppie negazioni) sul contenuto del video con intervallo esatto "[Guarda dal minuto ... al minuto ...]";
+   - Q3 e Q4 (Asse S · 40% · Ponte [C3, B4]): 2 domande a scelta multipla che mettono in relazione un esempio mostrato nel video con un concetto/regola della dispensa (citando minuto e paragrafo);
+   - Q5 (Asse M · 20% · HOTS [B5, C5]): 1 domanda aperta di riflessione o "caccia all'errore" supportata da 2 frasi-avvio (sentence starters) per alunni BES/DSA.
+2. Per ogni quesito inserisci: Suggerimento breve (campo Descrizione di Google Moduli), risposta esatta e feedback formativo (sia per risposta esatta sia per risposta errata con rimando al minuto del video da rivedere).</div>
+      </details>
+
+      <!-- MODAL 5A.1 -->
+      <div id="modal-step-5a1" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="mt-5a1" aria-hidden="true">
+        <div class="step-modal-dialog">
+          <div class="step-modal-header">
+            <div class="step-modal-title-wrap">
+              <span class="step-modal-kicker">Fase 5A · Step 5A.1 &amp; 5A.2 (25 Minuti)</span>
+              <h3 id="mt-5a1">🟢 Incrocio Dispensa PDF + Video YouTube in Google NotebookLM</h3>
+            </div>
+            <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+          </div>
+          <div class="step-modal-body">
+            <ol>
+              <li>Apri il tuo taccuino <strong>NotebookLM</strong> (o creane uno nuovo sull'Esempio Guida Storia Novecento caricando la Mini-Dispensa §1–§4).</li>
+              <li>Clicca <strong><code>＋ Aggiungi fonte → ▶️ YouTube</code></strong> e incolla l'URL del video verificato con sottotitoli <strong>CC</strong> attivi <em>(Piano B per video muti/strumentali: usa Gemini con il blocco <code>[M - MINUTAGGI CHIAVE]</code>)</em>.</li>
+              <li>Incolla il <strong>Prompt Fase 5A</strong> in chat, verifica le citazioni cliccabili e controlla in 20 secondi i 3 minutaggi chiave sul player YouTube.</li>
+            </ol>
+            <figure class="step-modal-figure">
+              <img src="../Materiali_Trasversali/assets_lavoro5/01_step5a1_notebooklm_youtube_dispensa.png" alt="Guida dettagliata NotebookLM Multimodale" />
+              <figcaption>Step 5A.1–5A.2 — Multi-Source Grounding in NotebookLM: Dispensa PDF + Video YouTube + 5 quesiti KSM 40/40/20.</figcaption>
+            </figure>
+          </div>
+          <div class="step-modal-footer">
+            <span style="font-size:0.84rem; color:var(--muted);">Premi <code>Esc</code> o clicca fuori per chiudere</span>
+            <div class="step-modal-nav"><button type="button" onclick="switchStepModal('modal-step-5a2')">Step 5A.3 Base (Moduli) ▶</button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MODAL 5A.2 -->
+      <div id="modal-step-5a2" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="mt-5a2" aria-hidden="true">
+        <div class="step-modal-dialog">
+          <div class="step-modal-header">
+            <div class="step-modal-title-wrap">
+              <span class="step-modal-kicker">Fase 5A · Step 5A.3 — Binario Base (25 Minuti · 100% Google Workspace)</span>
+              <h3 id="mt-5a2">🔵 Costruisci la Video-Verifica in Google Moduli + Video YouTube</h3>
+            </div>
+            <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+          </div>
+          <div class="step-modal-body">
+            <ol>
+              <li>Dentro <code>05_Incontro5_Verifica_Multimodale_e_Kit_Finale</code> crea un nuovo <strong>Modulo Google</strong> → <em>Impostazioni → Trasforma in un quiz → Subito dopo ogni invio</em> (ordine casuale <strong>OFF</strong>).</li>
+              <li>Nella barra laterale destra clicca sull'icona <strong><code>🎬 Aggiungi video</code></strong> e incolla l'URL YouTube.</li>
+              <li>Incolla i 5 quesiti KSM <code>40/40/20</code> (2 pt ciascuno = 10 pt), attiva <strong><code>⋮ → Descrizione</code></strong> per il minutaggio-guida e compila il <strong>Feedback Formativo</strong> nella Chiave di risposta.</li>
+            </ol>
+            <figure class="step-modal-figure">
+              <img src="../Materiali_Trasversali/assets_lavoro5/02_step5a2_moduli_aggiungi_video.png" alt="Guida dettagliata Google Moduli + Video YouTube" />
+              <figcaption>Step 5A.3 (Base) — Video integrato con 🎬 Aggiungi video, Scaffolding in Descrizione e Feedback immediato.</figcaption>
+            </figure>
+          </div>
+          <div class="step-modal-footer">
+            <div class="step-modal-nav"><button type="button" onclick="switchStepModal('modal-step-5a1')">◀ Step 5A.1–2</button></div>
+            <div class="step-modal-nav"><button type="button" onclick="switchStepModal('modal-step-5a3')">Step 5A.3 Approf. (Edpuzzle/Lumi) ▶</button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MODAL 5A.3 -->
+      <div id="modal-step-5a3" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="mt-5a3" aria-hidden="true">
+        <div class="step-modal-dialog">
+          <div class="step-modal-header">
+            <div class="step-modal-title-wrap">
+              <span class="step-modal-kicker">Fase 5A · Step 5A.3 — Binario Approfondimento</span>
+              <h3 id="mt-5a3">🟣 Video Interattivo con Pausa Automatica: Edpuzzle o Lumi H5P</h3>
+            </div>
+            <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+          </div>
+          <div class="step-modal-body">
+            <ol>
+              <li><strong>Edpuzzle</strong> (se autorizzato dall'istituto): incolla il link YouTube, posiziona le domande sulla timeline e aggiungi <strong>1 Nota Vocale</strong> pre-ascolto per guidare attenzione e inclusione (<em>Prevent Skipping ON</em>).</li>
+              <li><strong>Lumi Education (H5P Desktop)</strong>: crea un <em>Interactive Video</em> offline sul PC personale, inserisci i quesiti ed esporta <strong>1 file <code>.html</code> autonomo</strong> da allegare su Classroom senza account esterni.</li>
+            </ol>
+            <figure class="step-modal-figure">
+              <img src="../Materiali_Trasversali/assets_lavoro5/03_step5a3_edpuzzle_lumi_timeline.png" alt="Guida dettagliata Edpuzzle e Lumi H5P" />
+              <figcaption>Step 5A.3 (Approfondimento) — Pausa automatica e Nota Vocale su Edpuzzle vs esportazione locale .html su Lumi H5P.</figcaption>
+            </figure>
+          </div>
+          <div class="step-modal-footer">
+            <div class="step-modal-nav"><button type="button" onclick="switchStepModal('modal-step-5a2')">◀ Step 5A.3 Base</button></div>
+            <div class="step-modal-nav"><button type="button" onclick="closeStepModal()">✅ Pronto per iniziare</button></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SLIDE 6 -->
-    <section class="slide" data-block="Blocco 1 · Area 3 (00:00–01:50)" data-badge="b1" data-title="6. Lavoro 5 - Fase 5A (Video-Verifica)">
-      <div class="kicker">🛠️ LAVORO PRATICO 5 · FASE 5A (50 Minuti · Area 3)</div>
-      <h1>Costruisci la tua Verifica Integrata a Video e Materiali</h1>
-      <div class="card blue">
-        <ol>
-          <li>Scegli un breve video YouTube (3–5 minuti) sul tuo argomento e aggiungilo al tuo taccuino <strong>NotebookLM</strong> (o aprilo con <strong>Gemini</strong>).</li>
-          <li>Copia e incolla il <strong>Prompt della Fase 5A</strong> col pulsante qui sotto.</li>
-          <li>Allestisci la verifica in <strong>NotebookLM</strong>, <strong>Google Moduli + Video YouTube</strong> o <strong>Edpuzzle</strong> e salvala in <code>05_Incontro5_Verifica_Multimodale_e_Kit_Finale</code>.</li>
-        </ol>
-        <button class="big-copy-btn" onclick="copyHiddenPrompt('p5a', this)">📋 Copia Prompt Fase 5A (Verifica Integrata Video + Dispensa)</button>
-        <pre id="p5a" class="hidden-prompt">Incrociando esclusivamente la dispensa e il video YouTube caricati in questo taccuino (riportando sempre le citazioni delle fonti):
-1. Genera una micro-verifica multimodale di 5 quesiti in crescendo cognitivo LOTS -> HOTS:
-   - Q1 e Q2 (LOTS - Comprensione [A2, B2]): domande sul contenuto del video con indicazione dell'intervallo di minuti esatto da guardare "[Guarda dal minuto ... al minuto ...]";
-   - Q3 e Q4 (Ponte - Applicazione e Analisi [C3, B4]): domande che mettono in relazione un esempio mostrato nel video con una regola spiegata nella dispensa;
-   - Q5 (HOTS - Valutazione critica [B5, C5]): domanda di riflessione o "caccia all'errore" supportata da 2 frasi-avvio (sentence starters) per alunni BES/DSA.
-2. Aggiungi il correttorio sintetico per il docente.</pre>
+    <!-- SLIDE 9 (PAUSA CENTRALE) -->
+    <section class="slide" data-block="Pausa Centrale · 01:50–02:10" data-badge="pausa" data-title="9. PAUSA CENTRALE (20 min)">
+      <div class="card highlight-amber" style="text-align:center; padding:2.6rem 2rem; margin-top:1.2rem;">
+        <div class="slide-kicker">01:50 – 02:10 · Ultima Pausa del Corso</div>
+        <h1 style="font-size:2.8rem; margin:0.9rem 0;"><span class="coffee-float">☕</span> PAUSA CENTRALE — 20 Minuti</h1>
+        <p style="font-size:1.22rem; color:var(--muted);">Al rientro (<code>02:10</code>): <strong>VerifichIAmo Parte III</strong> — Mappa del Kit Completo, Classroom senza stigma, Fase 5B, Peer-Review e Showcase finale!</p>
+        <div class="timer-widget" data-minutes="20" data-label="Countdown Pausa Centrale" style="max-width:560px; margin:1.6rem auto 0;"></div>
       </div>
     </section>
 
-    <!-- SLIDE 7 (PAUSA CENTRALE) -->
-    <section class="slide" data-block="Pausa Centrale · 01:50–02:10" data-badge="pausa" data-title="7. PAUSA CENTRALE (20 min)">
-      <div class="pause-box">
-        <div class="kicker" style="color:var(--amber);">01:50 – 02:10 · Ultima Pausa del Corso</div>
-        <h1>☕ PAUSA — 20 Minuti</h1>
-        <p style="font-size:calc(1.7rem * var(--scale)); font-weight:700;">Al rientro: <strong>VerifichIAmo Parte III</strong> — Orchestrazione in Classroom, Peer-Review del Kit e Showcase finale!</p>
-      </div>
-    </section>
-
-    <!-- SLIDE 8 (MAPPA ANIMATA 5 CARTELLE DEL KIT) -->
-    <section class="slide" data-block="Blocco 2 · VerifichIAmo III (02:10–04:00)" data-badge="b2" data-title="8. Animazione: Le 5 Cartelle del tuo Kit">
+    <!-- SLIDE 10 (MAPPA ANIMATA 5 COMPONENTI DEL KIT AGGIORNATA) -->
+    <section class="slide" data-block="Blocco 2 · VerifichIAmo III (02:10–04:00)" data-badge="b2" data-title="10. I 5 Componenti del tuo Kit Inclusivo">
       <div class="kicker">Blocco 2 (`02:10 – 04:00`) · Il Cerchio si Chiude (20 Ore)</div>
       <h1>I 5 Componenti del tuo Kit Valutativo Inclusivo</h1>
       <div class="kit-grid">
         <div class="kit-folder" style="background:#15803d; animation-delay:0.05s;">
-          <div style="font-size:2rem;">📁 01</div>
-          <div style="font-size:1.25rem; margin:0.4rem 0;">Incontro 1</div>
-          <div style="font-size:1.05rem; font-weight:400;">Scheda Easy-to-Read + Mappa & Audio NotebookLM</div>
+          <div class="k-num">📁 01 · Incontro 1</div>
+          <div class="k-title">Studio Accessibile</div>
+          <div class="k-desc">Scheda <em>Easy-to-Read</em> (Lexend, glossario) + <strong>Mappa Mentale PNG</strong> e <strong>Audio Overview</strong> (NotebookLM).</div>
         </div>
-        <div class="kit-folder" style="background:#0284c7; animation-delay:0.15s;">
-          <div style="font-size:2rem;">📁 02</div>
-          <div style="font-size:1.25rem; margin:0.4rem 0;">Incontro 2</div>
-          <div style="font-size:1.05rem; font-weight:400;">Verifica UDL 3 Livelli + Caccia all'errore + Skill</div>
+        <div class="kit-folder" style="background:#0369a1; animation-delay:0.12s;">
+          <div class="k-num">📁 02 · Incontro 2</div>
+          <div class="k-title">Verifica UDL 3 Livelli</div>
+          <div class="k-desc">Versioni <strong>A, B, C</strong> parallele LOTS→HOTS con <em>"Caccia all'errore"</em> + <strong>Skill</strong> disciplinare.</div>
         </div>
-        <div class="kit-folder" style="background:#6d28d9; animation-delay:0.25s;">
-          <div style="font-size:2rem;">📁 03</div>
-          <div style="font-size:1.25rem; margin:0.4rem 0;">Incontro 3</div>
-          <div style="font-size:1.05rem; font-weight:400;">Rubrica KSM in Fogli + Autovalutaz. + Feedback</div>
+        <div class="kit-folder" style="background:#6d28d9; animation-delay:0.19s;">
+          <div class="k-num">📁 03 · Incontro 3</div>
+          <div class="k-title">Rubrica KSM 40/40/20</div>
+          <div class="k-desc">Griglia <strong>K 40 · S 40 · M 20</strong> in Fogli + Autovalutazione + Feedback <em>Feed-Forward</em> &amp; Recupero 10'.</div>
         </div>
-        <div class="kit-folder" style="background:#b45309; animation-delay:0.35s;">
-          <div style="font-size:2rem;">📁 04</div>
-          <div style="font-size:1.25rem; margin:0.4rem 0;">Incontro 4</div>
-          <div style="font-size:1.05rem; font-weight:400;">Banca 10 Quesiti in Fogli + Google Modulo Quiz</div>
+        <div class="kit-folder" style="background:#b45309; animation-delay:0.26s;">
+          <div class="k-num">📁 04 · Incontro 4</div>
+          <div class="k-title">Drive Organico &amp; Quiz</div>
+          <div class="k-desc"><code>Didattica_AS_2025_26</code> (Antigravity / argomento completo) + <strong>Mini-Modulo Quiz ramificato</strong>.</div>
         </div>
-        <div class="kit-folder" style="background:#0f766e; animation-delay:0.45s;">
-          <div style="font-size:2rem;">📁 05</div>
-          <div style="font-size:1.25rem; margin:0.4rem 0;">Incontro 5</div>
-          <div style="font-size:1.05rem; font-weight:400;">Verifica Integrata Video + Regia per Classroom</div>
-        </div>
-      </div>
-      <div class="callout green">🎉 Hai costruito un'intera <strong>Unità Valutativa Inclusiva UDL</strong> pronta da usare in classe!</div>
-    </section>
-
-    <!-- SLIDE 9 (MOCKUP CLASSROOM ASSEGNAZIONE DIFFERENZIATA) -->
-    <section class="slide" data-block="Blocco 2 · VerifichIAmo III (02:10–04:00)" data-badge="b2" data-title="9. Schermata: Assegnazione Differenziata in Classroom">
-      <div class="kicker">Inclusione Senza Stigma · Visualizzazione Interfaccia</div>
-      <h1>Come Assegnare le 3 Versioni in Google Classroom</h1>
-      <div class="ui-mockup">
-        <div class="ui-top">🏫 Google Classroom · Lavori del corso → Crea → Compito</div>
-        <div class="grid-2" style="padding:1.25rem 1.5rem; margin-top:0;">
-          <div>
-            <p style="font-weight:800; color:var(--green);">1. Menu Destinatari (in alto a destra):</p>
-            <div style="border:3px solid var(--green); background:var(--green-bg); padding:0.75rem; border-radius:0.6rem; margin:0.6rem 0; font-weight:700;">
-              👥 Per: <u>Gruppo Versione A (4 studenti) ▾</u>
-            </div>
-            <p style="font-size:1.25rem;">Deseleziona <em>"Tutti gli studenti"</em> e spunta solo i destinatari della Versione A (poi ripeti con <em>"Riutilizza post"</em> per B e C).</p>
-          </div>
-          <div>
-            <p style="font-weight:800; color:var(--blue);">2. Allega la Rubrica KSM:</p>
-            <div style="border:3px solid var(--blue); background:var(--blue-bg); padding:0.75rem; border-radius:0.6rem; margin:0.6rem 0; font-weight:700;">
-              ➕ Griglia → Importa da Fogli (Rubrica KSM)
-            </div>
-            <p style="font-size:1.25rem;">👉 <strong>Nessun compagno in classe vede quale versione hanno ricevuto gli altri!</strong></p>
-          </div>
+        <div class="kit-folder" style="background:#0f766e; animation-delay:0.33s;">
+          <div class="k-num">📁 05 · Incontro 5</div>
+          <div class="k-title">Video-Verifica &amp; Regia</div>
+          <div class="k-desc">Verifica multimodale <strong>KSM 40/40/20</strong> (NotebookLM + Moduli/Edpuzzle) + <strong>Regia Classroom</strong>.</div>
         </div>
       </div>
+      <div class="callout green">🎉 Hai costruito un'intera <strong>Unità Valutativa Inclusiva UDL</strong> coerente, riusabile e conforme al GDPR!</div>
     </section>
 
-    <!-- SLIDE 10 -->
-    <section class="slide" data-block="Blocco 2 · VerifichIAmo III (02:10–04:00)" data-badge="b2" data-title="10. Modulo Extra B: La Prova Orale Inclusiva">
-      <div class="kicker">Risorsa Extra Disponibile nel Repository</div>
-      <h1>E per l'Interrogazione Orale? Il Modulo Extra B</h1>
+    <!-- SLIDE 11 (CLASSROOM ASSEGNAZIONE DIFFERENZIATA + RIUTILIZZA POST + SCREENSHOT) -->
+    <section class="slide" data-block="Blocco 2 · VerifichIAmo III (02:10–04:00)" data-badge="b2" data-title="11. Google Classroom: Inclusione Invisibile & Riutilizza post">
+      <div class="kicker">Inclusione Senza Stigma · Orchestrazione Reale su Google Classroom</div>
+      <h1>Assegnare le 3 Versioni in Classroom (+ Trucco <em>Riutilizza post</em>)</h1>
+      <div class="grid-2" style="align-items:start;">
+        <div class="card highlight-green" style="display:flex; flex-direction:column; gap:0.65rem;">
+          <h2>🏫 4 Mosse: Prima · Durante · Riutilizza · Dopo</h2>
+          <ol style="font-size:0.96rem;">
+            <li><strong>Prima della prova</strong>: pubblica per tutti il <strong>Pacchetto Studio (Inc. 1)</strong>, la <strong>Video-Verifica formativa (Inc. 5)</strong> e la <strong>Griglia KSM 40/40/20</strong>.</li>
+            <li><strong>Durante (invisibile)</strong>: crea il compito con <strong>Versione A</strong> + <strong>Importa Griglia da Fogli</strong> → apri <strong><code>Per: Tutti gli studenti ▾</code></strong> → deseleziona tutti e spunta solo i destinatari A.</li>
+            <li><strong>♻️ Trucco <code>＋ Crea → Riutilizza post</code></strong>: duplica il compito in <strong>10 secondi</strong> con lo <u>stesso titolo</u> e la stessa Griglia, cambia solo allegato (Ver. B / C) e destinatari!</li>
+            <li><strong>Dopo la prova</strong>: restituzione con Griglia + <strong>Autovalutazione (3')</strong> + <strong>Micro-Recupero mirato (10')</strong>.</li>
+          </ol>
+        </div>
+        <div class="card highlight-blue" style="display:flex; flex-direction:column; gap:0.65rem;">
+          <h2>🖼️ Schermata Guida Classroom</h2>
+          <button type="button" class="shot-thumb-btn" onclick="openStepModal('modal-step-5b-cls', this)">
+            <img src="../Materiali_Trasversali/assets_lavoro5/04_step5b_classroom_assegnazione_differenziata.png" alt="Screenshot guida assegnazione differenziata su Google Classroom" />
+            <span class="shot-thumb-cap">🔍 Clicca per ingrandire la guida Classroom a tutto schermo</span>
+          </button>
+          <p style="font-size:0.88rem; color:var(--muted);">👉 Con lo <strong>stesso titolo del compito</strong>, nessun compagno in classe sa quale versione hanno ricevuto gli altri!</p>
+        </div>
+      </div>
+
+      <!-- MODAL CLASSROOM -->
+      <div id="modal-step-5b-cls" class="step-modal" role="dialog" aria-modal="true" aria-labelledby="mt-5b-cls" aria-hidden="true">
+        <div class="step-modal-dialog">
+          <div class="step-modal-header">
+            <div class="step-modal-title-wrap">
+              <span class="step-modal-kicker">Fase 5B · Step 5B.2 — Simulazione Pratica su Google Classroom</span>
+              <h3 id="mt-5b-cls">🏫 Assegnazione Differenziata Invisibile + Trucco "Riutilizza post"</h3>
+            </div>
+            <button type="button" class="modal-close-btn" onclick="closeStepModal()">✕ Chiudi</button>
+          </div>
+          <div class="step-modal-body">
+            <ol>
+              <li>Crea il compito della <strong>Versione A</strong> allegando il file da Drive (<em>Crea una copia per ogni studente</em>) e cliccando <strong><code>＋ Griglia → Importa da Fogli</code></strong> (Rubrica KSM <code>40/40/20</code>).</li>
+              <li>Nel menu in alto a destra <strong><code>Per: Tutti gli studenti ▾</code></strong> togli la spunta da <em>Tutti gli studenti</em> e seleziona solo i destinatari della Versione A.</li>
+              <li>Clicca <strong><code>＋ Crea → Riutilizza post</code></strong>: seleziona il compito appena creato, sostituisci l'allegato con la <strong>Versione B</strong> (mantenendo lo stesso titolo e la stessa Griglia) e cambia solo i destinatari!</li>
+            </ol>
+            <figure class="step-modal-figure">
+              <img src="../Materiali_Trasversali/assets_lavoro5/04_step5b_classroom_assegnazione_differenziata.png" alt="Schermata dettagliata assegnazione differenziata Google Classroom" />
+              <figcaption>Guida visiva Step 5B.2 — Menu destinatari selettivo, importazione Griglia KSM 40/40/20 e duplicazione con Riutilizza post.</figcaption>
+            </figure>
+          </div>
+          <div class="step-modal-footer">
+            <span style="font-size:0.84rem; color:var(--muted);">Premi <code>Esc</code> o clicca fuori per chiudere</span>
+            <div class="step-modal-nav"><button type="button" onclick="closeStepModal()">✅ Tutto chiaro</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 12 (MODULI EXTRA A & B) -->
+    <section class="slide" data-block="Blocco 2 · VerifichIAmo III (02:10–04:00)" data-badge="b2" data-title="12. Moduli Extra A & B: Uso Etico & Orale Inclusivo">
+      <div class="kicker">Risorse Extra Pronte nel Repository · Chiudere il Cerchio tra Casa, Scritto e Orale</div>
+      <h1>Moduli Extra A &amp; B: Flipped Etica &amp; Prova Orale Inclusiva</h1>
       <div class="grid-2">
-        <div class="card blue">
-          <h2>🗺️ Scaletta "Semi-Muta" + NotebookLM</h2>
+        <div class="card highlight-amber">
+          <h2>📚 <a href="../Moduli_Extra/Modulo_Extra_A_Uso_Etico_IA_Alunni_Casa.html" target="_blank">Modulo Extra A — Uso Etico dell'IA a Casa ↗</a></h2>
           <ul>
-            <li>Prompt su Gemini per creare una <strong>Scaletta "Semi-Muta" per parole-gancio</strong> ammessa durante l'orale.</li>
-            <li>Allenamento a casa con <strong>Mappa Mentale + Audio Overview</strong> di NotebookLM.</li>
+            <li>Perfetto quando assegni una <strong>video-verifica <em>Flipped</em></strong> o un recupero su Classroom.</li>
+            <li>Include il <strong>Patto di Corresponsabilità IA</strong> per studenti e famiglie: l'IA fa da <em>tutor per chiarire un dubbio</em>, non sostituisce il ragionamento sulla domanda HOTS.</li>
+            <li>Suggerisce routine di verifica in aula (5 min di restituzione orale sul processo).</li>
           </ul>
         </div>
-        <div class="card purple">
-          <h2>🎓 Esame di 3ª Media + Griglia Orale KSM</h2>
+        <div class="card highlight-purple">
+          <h2>🗣️ <a href="../Moduli_Extra/Modulo_Extra_B_Prova_Orale_Inclusiva.html" target="_blank">Modulo Extra B — Prova Orale Inclusiva ↗</a></h2>
           <ul>
-            <li>Prompt per <strong>collegamenti interdisciplinari con "Frasi-Ponte"</strong> per il colloquio d'esame.</li>
-            <li><strong>Griglia di valutazione della prova orale (Anderson & Krathwohl × KSM)</strong> pronta all'uso.</li>
+            <li>Prompt su Gemini per creare la <strong>Scaletta "Semi-Muta" per parole-gancio</strong> ammessa durante l'interrogazione.</li>
+            <li>Allenamento a casa con <strong>Mappa Mentale + Audio Overview</strong> di NotebookLM.</li>
+            <li><strong>Frasi-Ponte interdisciplinari</strong> e <strong>Griglia Orale KSM 40/40/20</strong> pronta per l'<strong>Esame di 3ª Media</strong>!</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- SLIDE 11 -->
-    <section class="slide" data-block="Blocco 2 · VerifichIAmo III (02:10–04:00)" data-badge="b2" data-title="11. Lavoro 5 - Fase 5B (Scheda Regia + Peer-Review)">
-      <div class="kicker">🛠️ LAVORO PRATICO 5 · FASE 5B (45 Minuti · VerifichIAmo Parte III)</div>
-      <h1>Genera la Scheda di Regia e Fai la Peer-Review</h1>
-      <div class="card green">
-        <ol>
-          <li><strong>Primi 15 min</strong>: genera con Gemini la <strong>"Scheda di Regia Didattica in 1 Pagina"</strong> del tuo Kit usando il pulsante qui sotto e salvala in <code>05_Incontro5_Verifica_Multimodale_e_Kit_Finale</code>.</li>
-          <li><strong>Successivi 30 min</strong>: in coppia con un collega di dipartimento, verificate insieme i vostri Kit con la <strong>Checklist dei 5 Semafori</strong> (nella slide successiva)!</li>
-        </ol>
-        <button class="big-copy-btn" style="background:var(--green);" onclick="copyHiddenPrompt('p5b', this)">📋 Copia Prompt Fase 5B (Scheda di Regia per la Classe)</button>
-        <pre id="p5b" class="hidden-prompt">Agisci come coordinatore didattico esperto in inclusione e Google Classroom.
+    <!-- SLIDE 13 (LAVORO PRATICO 5 - FASE 5B IN 3 MICRO-STEP) -->
+    <section class="slide" data-block="Blocco 2 · VerifichIAmo III (02:10–04:00)" data-badge="b2" data-title="13. Lavoro 5 · Fase 5B (Regia, Classroom & Peer-Review)">
+      <div class="kicker">🛠️ LAVORO PRATICO 5 · FASE 5B (45 Minuti · VerifichIAmo Parte III · 3 Micro-Step)</div>
+      <h1>Scheda Regia, Simulazione Classroom &amp; Peer-Review</h1>
+      <div class="steps-grid">
+        <div class="step-card step-green">
+          <div class="step-card-top">
+            <span class="step-num">Step 5B.1</span>
+            <span class="step-time">10 min</span>
+          </div>
+          <h2>1. Scheda di Regia (1 Pagina)</h2>
+          <p>Copia il <strong>Prompt 5B</strong> qui sotto su Gemini per generare il piano settimanale del tuo Kit (Prima / Durante / Dopo) e salvalo in <code>05_Incontro5</code>.</p>
+        </div>
+        <div class="step-card step-blue">
+          <div class="step-card-top">
+            <span class="step-num">Step 5B.2 · Dal Vivo</span>
+            <span class="step-time">15 min</span>
+          </div>
+          <h2>2. Simulazione Classroom</h2>
+          <p>Nella <strong>Classroom di prova</strong> assegna la <strong>Ver. A</strong> a 1 solo studente + Griglia KSM, poi duplica con <strong><code>Riutilizza post</code></strong> per la <strong>Ver. B</strong>.</p>
+          <button type="button" class="step-open-btn" onclick="jumpToSlide(10)">🖼️ Rivedi guida Classroom</button>
+        </div>
+        <div class="step-card step-purple">
+          <div class="step-card-top">
+            <span class="step-num">Step 5B.3 · In Coppia</span>
+            <span class="step-time">20 min</span>
+          </div>
+          <h2>3. Peer-Review 5 Semafori</h2>
+          <p>Scambia la postazione con un collega di dipartimento e completate insieme la <strong>Checklist Interattiva</strong> nella slide successiva!</p>
+          <button type="button" class="step-open-btn" onclick="jumpToSlide(13)">🚦 Vai ai 5 Semafori ▶</button>
+        </div>
+      </div>
+
+      <details class="prompt-accordion" style="margin-top:0.75rem;">
+        <summary>
+          <span>📋 Prompt Fase 5B — Scheda di Regia Didattica in 1 Pagina (Clicca per mostrare / copiare)</span>
+          <span class="accordion-hint"></span>
+        </summary>
+        <div class="prompt-box"><button class="copy-btn" onclick="copyPrompt(this)">📋 Copia Prompt 5B</button>Agisci come coordinatore didattico esperto in inclusione UDL e Google Classroom.
 Ho realizzato per la mia classe [1ª/2ª/3ª] media su [ARGOMENTO] un Kit Valutativo Inclusivo composto da 5 elementi:
 1. Pacchetto di Studio Accessibile (Scheda Easy-to-Read + Mappa Mentale e Audio Overview di NotebookLM);
-2. Verifica scritta UDL a 3 livelli (Facilitata, Standard, Potenziamento) sulla scala LOTS -> HOTS;
-3. Rubrica di valutazione KSM + Scheda di Autovalutazione e Feedback formativi;
-4. Banca quesiti in Fogli + Quiz digitale in Google Moduli;
-5. Micro-verifica multimodale integrata a video.
-Genera una "Scheda di Regia Didattica in 1 Pagina" che indichi passo-passo come distribuire e usare questi 5 strumenti in classe lungo una settimana di lavoro (Prima della verifica -> Durante la verifica con assegnazione differenziata su Classroom -> Dopo la verifica per l'autovalutazione e il recupero).</pre>
-      </div>
+2. Verifica scritta UDL a 3 livelli (A Facilitata, B Standard, C Potenziamento) sulla scala LOTS -> HOTS;
+3. Rubrica di valutazione KSM 40/40/20 + Scheda di Autovalutazione e Feedback formativi Feed-Forward;
+4. Cartella Drive organica per classe/argomento (progetto organico con materiali semplificati/multimediali) + Mini-Modulo Quiz ramificato in Google Moduli;
+5. Micro-verifica multimodale integrata a video YouTube e dispensa (KSM 40/40/20).
+Genera una "Scheda di Regia Didattica in 1 Pagina" che indichi passo-passo come distribuire e usare questi 5 strumenti in classe lungo una settimana di lavoro (Prima della verifica -> Durante la verifica con assegnazione differenziata invisibile su Classroom e Riutilizza post -> Dopo la verifica per autovalutazione e micro-recupero da 10 minuti).</div>
+      </details>
     </section>
 
-    <!-- SLIDE 12 -->
-    <section class="slide" data-block="Blocco 2 · VerifichIAmo III (02:10–04:00)" data-badge="b2" data-title="12. Checklist Peer-Review in 5 Semafori">
-      <div class="kicker">Validazione Incrociata tra Colleghi · 30 Minuti</div>
-      <h1>I 5 Semafori di Qualità Inclusiva (Peer-Review)</h1>
-      <table>
+    <!-- SLIDE 14 (CHECKLIST INTERATTIVA PEER-REVIEW IN 5 SEMAFORI) -->
+    <section class="slide" data-block="Blocco 2 · VerifichIAmo III (02:10–04:00)" data-badge="b2" data-title="14. Checklist Interattiva Peer-Review (5 Semafori)">
+      <div class="kicker">Validazione Incrociata tra Colleghi · 20 Minuti · Clicca sui Semafori per Aggiornare lo Stato</div>
+      <h1>I 5 Semafori di Qualità Inclusiva (Peer-Review Live)</h1>
+
+      <div class="peer-toolbar">
+        <div class="peer-stats" id="peer-summary">
+          <span style="color:var(--accent-green);">🟢 OK: 5</span>
+          <span style="color:var(--accent-amber);">🟡 Da rifinire: 0</span>
+          <span style="color:var(--danger);">🔴 Manca: 0</span>
+        </div>
+        <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+          <button type="button" class="pub-btn ghost" onclick="resetPeerLights()">↺ Ripristina tutti 🟢</button>
+          <button type="button" class="pub-btn green" onclick="copyPeerChecklist(this)">📋 Copia Checklist Peer-Review</button>
+        </div>
+      </div>
+
+      <table class="compact-table" id="peer-table">
         <thead>
-          <tr><th>Semaforo</th><th>Cartella Drive</th><th>Cosa Controllare con il Collega</th></tr>
+          <tr><th>Semaforo</th><th>Cartella Drive</th><th>Cosa Controllare con il Collega</th><th style="text-align:center;">Esito (clicca)</th></tr>
         </thead>
         <tbody>
-          <tr><td>🟢 <strong>1. Studio</strong></td><td><code>01_Incontro1</code></td><td>Testo <em>Easy-to-Read</em> (Lexend, grassetto, glossario) + Mappa/Audio NotebookLM.</td></tr>
-          <tr><td>🟢 <strong>2. Verifica UDL</strong></td><td><code>02_Incontro2</code></td><td>3 versioni parallele (A, B, C) con <strong>"Caccia all'errore" HOTS</strong> + <em>scaffolding</em>.</td></tr>
-          <tr><td>🟢 <strong>3. Rubrica KSM</strong></td><td><code>03_Incontro3</code></td><td>Assi <strong>K (35%), S (40%), M (25%)</strong> con codici <code>[A-D][1-6]</code> + Autovalutazione e Feedback.</td></tr>
-          <tr><td>🟢 <strong>4. Quiz Digitale</strong></td><td><code>04_Incontro4</code></td><td>Banca in Fogli + Google Modulo con <strong>zero doppie negazioni</strong> e 3 opzioni diagnostiche.</td></tr>
-          <tr><td>🟢 <strong>5. Video & GDPR</strong></td><td><code>05_Incontro5</code></td><td>Domande LOTS→HOTS con minutaggio + <strong>ZERO nomi o dati clinici</strong> in tutte le 5 cartelle!</td></tr>
+          <tr data-label="1. Studio Accessibile (01_Incontro1)">
+            <td><strong>1. Studio</strong></td>
+            <td><code>01_Incontro1</code></td>
+            <td>Testo <em>Easy-to-Read</em> (Lexend, grassetto, glossario) + Mappa Mentale / Audio Overview NotebookLM.</td>
+            <td style="text-align:center;"><button type="button" class="light-btn" data-state="green" onclick="cycleLight(this)">🟢 OK</button></td>
+          </tr>
+          <tr data-label="2. Verifica UDL 3 Livelli (02_Incontro2)">
+            <td><strong>2. Verifica UDL</strong></td>
+            <td><code>02_Incontro2</code></td>
+            <td>3 versioni parallele (A, B, C) con <strong>"Caccia all'errore" HOTS</strong> + <em>scaffolding</em> e Skill.</td>
+            <td style="text-align:center;"><button type="button" class="light-btn" data-state="green" onclick="cycleLight(this)">🟢 OK</button></td>
+          </tr>
+          <tr data-label="3. Rubrica KSM 40/40/20 & Feedback (03_Incontro3)">
+            <td><strong>3. Rubrica KSM</strong></td>
+            <td><code>03_Incontro3</code></td>
+            <td>Assi <strong>K (40%), S (40%), M (20%)</strong> con codici <code>[A-D][1-6]</code>, verbi osservabili + Autovalutazione &amp; <em>Feed-Forward</em>.</td>
+            <td style="text-align:center;"><button type="button" class="light-btn" data-state="green" onclick="cycleLight(this)">🟢 OK</button></td>
+          </tr>
+          <tr data-label="4. Drive Organico & Quiz Digitale (Didattica_AS_2025_26)">
+            <td><strong>4. Drive &amp; Quiz</strong></td>
+            <td><code>Didattica_AS_2025_26</code></td>
+            <td>Cartelle per classi + argomento organico + Mini-Modulo ramificato con <strong>zero doppie negazioni</strong> e 3 opzioni.</td>
+            <td style="text-align:center;"><button type="button" class="light-btn" data-state="green" onclick="cycleLight(this)">🟢 OK</button></td>
+          </tr>
+          <tr data-label="5. Video-Verifica & GDPR (05_Incontro5)">
+            <td><strong>5. Video &amp; GDPR</strong></td>
+            <td><code>05_Incontro5</code></td>
+            <td>Domande KSM <code>40/40/20</code> con minutaggio + simulazione Classroom + <strong>ZERO nomi o dati clinici</strong> in tutte le cartelle!</td>
+            <td style="text-align:center;"><button type="button" class="light-btn" data-state="green" onclick="cycleLight(this)">🟢 OK</button></td>
+          </tr>
         </tbody>
       </table>
     </section>
 
-    <!-- SLIDE 13 -->
-    <section class="slide" data-block="Blocco 2 · VerifichIAmo III (02:10–04:00)" data-badge="b2" data-title="13. Showcase Finale tra Dipartimenti">
-      <div class="kicker">Condivisione Plenaria · 30 Minuti</div>
+    <!-- SLIDE 15 (SHOWCASE FINALE CON SCALETTA LAMPO 4 MINUTI) -->
+    <section class="slide" data-block="Blocco 2 · VerifichIAmo III (02:10–04:00)" data-badge="b2" data-title="15. Showcase Finale & Scaletta Lampo (4 Min)">
+      <div class="kicker">Condivisione Plenaria tra Dipartimenti · 40 Minuti</div>
       <h1>Showcase dei Kit Valutativi Inclusivi</h1>
       <div class="grid-2">
-        <div class="card blue">
-          <h2>🎤 Presentazione Lampo (4–5 Kit)</h2>
-          <ul>
-            <li>1 Kit Area Lettere (Italiano / Storia / Geografia)</li>
-            <li>1 Kit Area STEM (Matematica / Scienze)</li>
-            <li>1 Kit Area Lingue (Inglese / 2ª Lingua)</li>
-            <li>1–2 Kit Area Tecnico-Artistica, Musicale, Motoria o IRC</li>
-          </ul>
+        <div class="card highlight-blue">
+          <h2>🎤 Scaletta Lampo per Ogni Intervento (4 min)</h2>
+          <ol>
+            <li><strong>Classe e Argomento (<code>30"</code>)</strong>: quale unità didattica hai scelto.</li>
+            <li><strong>Lo strumento "salva-tempo" (<code>2'</code>)</strong>: quale passaggio del Kit ti fa risparmiare più tempo nella preparazione settimanale.</li>
+            <li><strong>Come include BES / DSA / NAI (<code>1'30"</code>)</strong>: quale scelta UDL (video, mappa, Ver. A invisibile, feedback) fa davvero la differenza in classe.</li>
+          </ol>
+          <p style="margin-top:0.55rem; font-size:0.88rem; color:var(--muted);"><em>4–5 Kit in plenaria: Lettere · STEM · Lingue · Area Tecnico-Artistica / Motoria.</em></p>
         </div>
-        <div class="card green">
-          <h2>🚀 Il Mio Impegno per la Prossima Settimana</h2>
-          <p>Qual è il <strong>primo strumento del tuo Kit</strong> che porterai subito in classe nei prossimi 7 giorni?</p>
-          <p style="margin-top:0.6rem; color:var(--green); font-weight:700;">Condividiamolo in un giro di tavolo finale!</p>
+        <div class="card highlight-green">
+          <h2>🚀 Il Mio Primo Passo in Classe (10 min)</h2>
+          <p>Giro di tavolo rapido per chiudere con un impegno concreto:</p>
+          <div class="callout green" style="margin-top:0.75rem;">
+            Qual è <strong>1 solo strumento del tuo Kit</strong> che porterai subito in classe <strong>nei prossimi 7 giorni</strong>?
+          </div>
+          <div class="timer-widget" data-minutes="4" data-label="Timer Intervento Showcase (4 min)"></div>
         </div>
       </div>
     </section>
 
-    <!-- SLIDE 14 -->
-    <section class="slide" data-block="Blocco 2 · VerifichIAmo III (02:10–04:00)" data-badge="b2" data-title="14. Conclusione del Corso (20 Ore)">
+    <!-- SLIDE 16 -->
+    <section class="slide" data-block="Blocco 2 · VerifichIAmo III (02:10–04:00)" data-badge="b2" data-title="16. Conclusione del Corso (20 Ore) & Logout">
       <div class="kicker">Conclusione del Corso · 5 Incontri × 4 Ore (20 Ore)</div>
       <h1>Grazie e Buon Lavoro con "VALUTARE PER CRESCERE"!</h1>
-      <div class="card purple" style="text-align:center; padding:2.2rem;">
-        <h2 style="font-size:calc(2rem * var(--scale)); color:var(--purple);">🌟 L'IA riduce il tempo di preparazione tecnica, così l'insegnante può dedicare più tempo alla relazione, all'osservazione e alla crescita di ogni studente.</h2>
-        <p style="margin-top:1.2rem; font-weight:700;">🔒 Ricorda di verificare che le tue 5 sottocartelle su Google Drive siano complete e di effettuare il <strong>LOGOUT finale</strong> dal PC del laboratorio!</p>
+      <div class="card highlight-purple" style="text-align:center; padding:2rem 1.8rem;">
+        <h2 style="font-size:1.55rem; color:var(--accent-purple); line-height:1.4;">🌟 L'IA riduce il tempo di preparazione tecnica, così l'insegnante può dedicare più tempo alla relazione, all'osservazione e alla crescita di ogni studente.</h2>
+      </div>
+      <div class="card highlight-green" style="margin-top:1rem;">
+        <h2>🔒 Checklist di Uscita dal Laboratorio</h2>
+        <ul>
+          <li>✔ Controlla che le 5 cartelle del tuo Kit su <strong>Google Drive</strong> siano salvate e ordinate (zero nomi reali di studenti!).</li>
+          <li>✔ Chiudi le schede di <strong>NotebookLM, Gemini, Classroom e Drive</strong>.</li>
+          <li>✔ Effettua il <strong>LOGOUT finale</strong> dall'account Google sul PC del laboratorio!</li>
+        </ul>
       </div>
     </section>
   </main>
 
+  <footer>
+    <div>Corso di Formazione Docenti: <strong>VALUTARE PER CRESCERE</strong> · 5 Incontri da 4 Ore (Incontro 5 di 5)</div>
+    <div>Usa le frecce della tastiera <code>◀</code> <code>▶</code> o <code>Spazio</code> per navigare tra le slide</div>
+  </footer>
+
+  <script src="../assets/presentazione.js"></script>
   <script>
-    const slides = document.querySelectorAll('.slide');
-    const counter = document.getElementById('counter');
-    const progressBar = document.getElementById('progress-bar');
-    const blockBadge = document.getElementById('block-badge');
-    const slideSelect = document.getElementById('slide-select');
-    const themeBtn = document.getElementById('theme-btn');
-    let currentSlide = 0;
-    let currentScale = 0.85;
+    const LIGHT_STATES = [
+      { key: 'green', label: '🟢 OK' },
+      { key: 'yellow', label: '🟡 Da rifinire' },
+      { key: 'red', label: '🔴 Manca' }
+    ];
 
-    function initSelect() {
-      slides.forEach((s, idx) => {
-        const opt = document.createElement('option');
-        opt.value = idx;
-        opt.textContent = s.dataset.title || `Slide ${idx + 1}`;
-        slideSelect.appendChild(opt);
+    function updatePeerSummary() {
+      const counts = { green: 0, yellow: 0, red: 0 };
+      document.querySelectorAll('#peer-table .light-btn').forEach((btn) => {
+        const st = btn.dataset.state || 'green';
+        if (counts[st] !== undefined) counts[st] += 1;
       });
+      const el = document.getElementById('peer-summary');
+      if (el) {
+        el.innerHTML = `
+          <span style="color:var(--accent-green);">🟢 OK: ${counts.green}</span>
+          <span style="color:var(--accent-amber);">🟡 Da rifinire: ${counts.yellow}</span>
+          <span style="color:var(--danger);">🔴 Manca: ${counts.red}</span>
+        `;
+      }
     }
 
-    function showSlide(n, slidesList, counterEl) {
-      if (n < 0) n = 0;
-      if (n >= slidesList.length) n = slidesList.length - 1;
-      currentSlide = n;
-      slidesList.forEach((slide, index) => {
-        slide.style.display = index === n ? 'block' : 'none';
+    function cycleLight(btn) {
+      const idx = LIGHT_STATES.findIndex((s) => s.key === (btn.dataset.state || 'green'));
+      const next = LIGHT_STATES[(idx + 1) % LIGHT_STATES.length];
+      btn.dataset.state = next.key;
+      btn.textContent = next.label;
+      updatePeerSummary();
+    }
+
+    function resetPeerLights() {
+      document.querySelectorAll('#peer-table .light-btn').forEach((btn) => {
+        btn.dataset.state = 'green';
+        btn.textContent = '🟢 OK';
       });
-      counterEl.textContent = `${n + 1} / ${slidesList.length}`;
-      slideSelect.value = n;
-      progressBar.style.width = `${((n + 1) / slidesList.length) * 100}%`;
-      const active = slidesList[n];
-      blockBadge.textContent = active.dataset.block || '';
-      blockBadge.className = `pill ${active.dataset.badge || 'b1'}`;
+      updatePeerSummary();
     }
 
-    function nextSlide() { showSlide(currentSlide + 1, slides, counter); }
-    function prevSlide() { showSlide(currentSlide - 1, slides, counter); }
-    function jumpToSlide(val) { showSlide(parseInt(val, 10), slides, counter); }
-
-    function changeScale(delta) {
-      currentScale = Math.min(1.4, Math.max(0.75, +(currentScale + delta).toFixed(2)));
-      document.documentElement.style.setProperty('--scale', currentScale);
-    }
-    function resetScale() {
-      currentScale = 1;
-      document.documentElement.style.setProperty('--scale', 1);
-    }
-    function toggleTheme() {
-      document.body.classList.toggle('dark');
-      themeBtn.textContent = document.body.classList.contains('dark') ? '☀️ Chiaro' : '☀️ Chiaro (LIM)';
-    }
-    function copyHiddenPrompt(id, btn) {
-      const text = document.getElementById(id).textContent.trim();
-      navigator.clipboard.writeText(text).then(() => {
+    function copyPeerChecklist(btn) {
+      const lines = ['CHECKLIST PEER-REVIEW — KIT VALUTATIVO INCLUSIVO (VALUTARE PER CRESCERE)', ''];
+      document.querySelectorAll('#peer-table tbody tr').forEach((row) => {
+        const label = row.dataset.label || '';
+        const status = row.querySelector('.light-btn')?.textContent.trim() || '🟢 OK';
+        const criteria = row.cells[2]?.innerText.trim() || '';
+        lines.push(`- [${status}] ${label}: ${criteria}`);
+      });
+      lines.push('', 'Note / 1 miglioramento rapido suggerito dal collega: ___________________________');
+      const text = lines.join('\n');
+      const done = () => {
         const old = btn.textContent;
-        btn.textContent = '✅ Prompt Copiato negli Appunti!';
+        btn.textContent = '✅ Checklist Copiata!';
         setTimeout(() => { btn.textContent = old; }, 1800);
-      });
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(() => {});
+      }
     }
-    function toggleFullScreen() {
-      if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
-      else document.exitFullscreen().catch(() => {});
-    }
-
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); nextSlide(); }
-      else if (e.key === 'ArrowLeft') { e.preventDefault(); prevSlide(); }
-      else if (e.key === '+' || e.key === '=') { changeScale(0.1); }
-      else if (e.key === '-') { changeScale(-0.1); }
-    });
-
-    initSelect();
-    showSlide(0, slides, counter);
   </script>
 </body>
 </html>

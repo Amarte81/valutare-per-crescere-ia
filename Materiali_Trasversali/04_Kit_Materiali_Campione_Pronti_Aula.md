@@ -58,12 +58,49 @@
 ---
 
 <a id="parte-3"></a>
-## Parte 3 — Guida alla Mini-Playlist Video YouTube per l'Incontro 5 (Fase 5A)
+## Parte 3 — Mini-Playlist Video YouTube Testati & Mini-Dispensa Campione per l'Incontro 5 (Fase 5A)
 
-Prima dell'Incontro 5, il formatore predispone nella cartella Drive condivisa del corso un file `Playlist_Video_Testati_Incontro5` contenente **1 link YouTube già collaudato (durata 3–5 minuti, con sottotitoli/trascrizione attiva per NotebookLM)** per ciascuna macro-area disciplinare:
-1. **Area Lettere (Storia / Italiano / Geografia)**: un breve video didattico (es. Rai Scuola / Hub Scuola / Zanichelli, 3–5 min) su un evento storico, un autore o un bioma europeo;
-2. **Area STEM (Scienze / Matematica)**: un breve video di esperimento scientifico di laboratorio (es. circuiti elettrici, cellula, leve) o spiegazione visiva geometrica;
-3. **Area Lingue (Inglese / 2ª Lingua)**: un breve video *Listening* A1/A2 con sottotitoli in lingua originale (3–4 min);
-4. **Area Tecnico-Artistica e Motoria (Arte / Musica / Tecnologia / Ed. Fisica)**: un breve video di analisi di un'opera d'arte, ascolto guidato (*La Primavera* di Vivaldi) o dimostrazione di un gesto motorio/Primo Soccorso.
+Per partire al minuto zero durante la **Fase 5A** senza disperdere tempo nella ricerca, ecco una **Mini-Playlist di 6 video YouTube didattici già individuati per la Scuola Secondaria di I grado** (uno per ciascun esempio del Ricettario dell'Incontro 5) più la **Mini-Dispensa campione di Storia (Novecento)** pronta da copiare o salvare in PDF per l'Esempio Guida in NotebookLM.
 
-> ✅ **Regola di controllo rapido prima dell'aula (30 secondi):** apri il link YouTube → verifica che il pulsante **CC (Sottotitoli)** sia attivo → testa il caricamento in un taccuino vuoto di **NotebookLM** prima dell'inizio della giornata.
+### 3.1 Mini-Playlist Video YouTube Pronti all'Uso
+
+| Area / Esempio | Titolo Video & Canale | Link YouTube | Sottotitoli / Trascrizione & Note per NotebookLM |
+| :--- | :--- | :--- | :--- |
+| **⭐ Storia · 3ª Media** *(Esempio Guida #15)* | **La Prima guerra mondiale** *(HUB Scuola)* | [Apri su YouTube ↗](https://www.youtube.com/watch?v=Z-WEIA1iQ1U) | ✅ Parlato chiaro + trascrizione italiana attiva · ideale da incrociare con la Mini-Dispensa §3.2 in **NotebookLM**. |
+| **🔬 Scienze · 3ª Media** *(Esempio #19)* | **L'eredità dei caratteri / La prima legge di Mendel** *(HUB Scuola / Zanichelli)* | [HUB Scuola ↗](https://www.youtube.com/watch?v=zzM68vaqjHU) · [Zanichelli ↗](https://www.youtube.com/watch?v=NxMgmPF8kKc) | ✅ Trascrizione italiana attiva · ottimi per domande lungo il metodo sperimentale (*Osserva → Ipotizza → Verifica*). |
+| **🇬🇧 Inglese · 3ª Media (A2)** *(Esempio #13)* | **A day around London** *(British Council · LearnEnglish Teens)* | [Apri su YouTube ↗](https://www.youtube.com/watch?v=ihC-1DJG7cw) | ✅ Breve (~3 min), inglese A2 chiaro con sottotitoli CC in lingua originale · ottimo per *Before / While / After watching*. |
+| **🎨 Arte e Immagine · 3ª Media** *(Esempio #25)* | **Come leggere il Futurismo / Come leggere il Cubismo** *(HUB Scuola · Irene Baldriga)* | [Futurismo ↗](https://www.youtube.com/watch?v=IneC5xBHeWc) · [Cubismo ↗](https://www.youtube.com/watch?v=y1xhCpfj4-A) | ✅ Trascrizione italiana attiva con analisi diretta delle opere · perfetto per *Caccia all'errore nell'audioguida*. |
+| **🎵 Musica · 2ª–3ª Media** *(Esempio #27)* | **La Primavera di Vivaldi raccontata ai ragazzi** *(commentato)* + **Esecuzione 1° mov.** *(strumentale)* | [Video commentato ↗](https://www.youtube.com/watch?v=CcXUjRhNqzI) · [Solo brano ↗](https://www.youtube.com/watch?v=5Eaxcioiy2w) | ⚠️ **Piano B Musica:** usa il video commentato in NotebookLM; per il brano solo strumentale passa a Gemini i minutaggi chiave `[M]`. |
+| **🏃 Ed. Fisica · 3ª Media** *(Esempio #29)* | **I fondamentali della pallavolo** *(con spiegazione vocale)* | [Apri su YouTube ↗](https://www.youtube.com/watch?v=uNUMEEii4co) | ✅ Spiegazione vocale dei fondamentali con trascrizione attiva · per clip solo dimostrative/mute usa il blocco `[M]` o note vocali in Edpuzzle. |
+
+> ✅ **Regola di controllo rapido prima dell'aula (30 secondi):** apri il link YouTube → verifica che il pulsante **CC (Sottotitoli)** sia attivo → se un video non ha trascrizione (o è solo strumentale/muto), attiva subito il **Piano B** (*video commentato*, *scaletta minutaggi `[M]` in Gemini* oppure *Note Vocali in Edpuzzle*).
+
+---
+
+### 3.2 Mini-Dispensa Campione Pronta per l'Esempio Guida (Storia 3ª Media — La Prima guerra mondiale)
+
+Copia questo testo in un Documento Google (o esportalo in PDF come `Dispensa_Prima_Guerra_3Media.pdf`) e caricalo in **NotebookLM** insieme al video YouTube **HUB Scuola — La Prima guerra mondiale** (`https://www.youtube.com/watch?v=Z-WEIA1iQ1U`) per replicare dal vivo l'Esempio Guida dell'Incontro 5:
+
+```text
+DISPENSA EASY-TO-READ — LA PRIMA GUERRA MONDIALE (1914–1918) · STORIA 3ª MEDIA
+
+§1. LE CAUSE E LA SCINTILLA (1914)
+All'inizio del Novecento l'Europa è divisa in due grandi alleanze rivali:
+- Triplice Alleanza: Germania, Impero Austro-Ungarico e Italia (dal 1882);
+- Triplice Intesa: Francia, Gran Bretagna e Russia.
+Il 28 giugno 1914 a Sarajevo viene ucciso l'arciduca Francesco Ferdinando, erede al trono austro-ungarico. Nel giro di un mese le alleanze fanno scattare una guerra europea.
+
+§2. DALLA GUERRA LAMPO ALLA GUERRA DI TRINCEA (1914–1916)
+Tutti pensavano a una guerra breve ("a casa prima di Natale"). Invece i fronti si bloccano presto: i soldati scavano chilometri di trincee fangose, protette da filo spinato e mitragliatrici.
+L'Italia nel 1914 resta neutrale; poi firma il Patto di Londra ed entra in guerra nel maggio 1915 accanto alla Triplice Intesa per ottenere Trento e Trieste.
+
+§3. IL 1917: L'ANNO DELLA SVOLTA
+Nel 1917 succedono tre fatti decisivi:
+1. In Russia scoppia la Rivoluzione e il Paese si ritira dalla guerra (si chiude il fronte orientale);
+2. Gli Stati Uniti del presidente Wilson entrano in guerra accanto all'Intesa, portando soldati freschi e rifornimenti;
+3. In Italia avviene la sconfitta di Caporetto (ottobre 1917): l'esercito italiano si ritira ma riesce a fermare l'avanzata nemica sulla linea difensiva del fiume Piave.
+
+§4. LA FINE DEL CONFLITTO E LE CONSEGUENZE (1918–1919)
+Nel 1918 gli Imperi Centrali sono stremati. Il generale italiano Armando Diaz guida la controffensiva di Vittorio Veneto e conquista Trento e Trieste (armistizio del 4 novembre 1918).
+Con i trattati di pace del 1919 l'Impero Austro-Ungarico si dissolve in nuovi Stati nazionali, mentre la Germania è ritenuta responsabile del conflitto ed è costretta al disarmo e a pesanti risarcimenti economici.
+```

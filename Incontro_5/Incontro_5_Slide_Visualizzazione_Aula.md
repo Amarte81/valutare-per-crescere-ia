@@ -4,12 +4,12 @@
 ### *Area 3 — Verifiche integrate a contenuti video e materiali (`2/20`) e VerifichIAmo con l'IA (Parte III · `2h su 10/20`): da NotebookLM, Moduli+YouTube ed Edpuzzle alla Validazione e Showcase del Kit Valutativo Inclusivo*
 
 > [!TIP]
-> **Guida per il Formatore in Laboratorio (Scansione 4 ore = 240 min)**  
+> **Guida per il Formatore in Laboratorio (Scansione 4 ore = 240 min · 16 Slide)**  
 > * L'**Incontro 5 (4h)** chiude il percorso di 20 ore completando due moduli:
->   * `00:00 – 01:50` **Blocco 1 · AREA 3 (110 min · 2h nominali)**: Perché la valutazione multimodale (video + audio + testo + immagini) moltiplica l'inclusione, i 3 percorsi online (**Google NotebookLM Multimodale**, **Google Moduli + Video YouTube**, **Edpuzzle**), demo lampo della soluzione locale **Lumi Education (H5P)** e **Lavoro Pratico 5 — Fase 5A (50')**.
+>   * `00:00 – 01:50` **Blocco 1 · AREA 3 (110 min · 2h nominali)**: Perché la valutazione multimodale moltiplica l'inclusione + **4 Regole di Mayer**, Timeline KSM `40/40/20`, i 3 percorsi online (**NotebookLM Multimodale**, **Google Moduli + Video YouTube**, **Edpuzzle**) + **Lumi H5P**, **Matrice Decisionale + Piano B tecnico**, **Esempio Guida dal Vivo (Storia 3ª Media — Il Novecento)** e **Lavoro Pratico 5 — Fase 5A in 3 Micro-Step (50')**.
 >   * `01:50 – 02:10` ☕ **PAUSA CENTRALE (20 min)**.
->   * `02:10 – 04:00` **Blocco 2 · VERIFICHIAMO PARTE III (110 min · 2h nominali)**: Orchestrazione dell'intero Kit Valutativo in **Google Classroom** (assegnazione differenziata senza stigma), presentazione del **Modulo Extra B (Prova Orale Inclusiva)**, **Lavoro Pratico 5 — Fase 5B (Scheda di Regia + Peer-Review in 5 Semafori, 45')** e **Showcase Finale tra Dipartimenti (40')**.  
-> * Per la proiezione interattiva in aula apri [Incontro_5_Presentazione_Aula.html](Incontro_5_Presentazione_Aula.html) (con player video interattivo animato, mockup di Google Classroom e mappa visuale del Kit).
+>   * `02:10 – 04:00` **Blocco 2 · VERIFICHIAMO PARTE III (110 min · 2h nominali)**: Mappa dei **5 Componenti del Kit** (con Incontro 4 aggiornato e KSM `40/40/20`), Orchestrazione in **Google Classroom** (*Assegnazione Differenziata Invisibile* + trucco ***Riutilizza post***), **Moduli Extra A & B** (Uso Etico IA a casa & Prova Orale Inclusiva), **Lavoro Pratico 5 — Fase 5B in 3 Micro-Step (45')**, **Peer-Review Interattiva in 5 Semafori** e **Showcase Finale tra Dipartimenti (40' con scaletta lampo da 4 min)**.  
+> * Per la proiezione interattiva in aula apri [Incontro_5_Presentazione_Aula.html](Incontro_5_Presentazione_Aula.html) (allineata al design system condiviso con zoom `A− / 100% / A+`, screenshot cliccabili in modale, accordion dell'Esempio Guida Storia e semafori cliccabili live).
 
 ---
 
@@ -21,56 +21,88 @@
 ### SLIDE 1 — Benvenuti all'Incontro 5 di 5 (4 ore · Giornata Conclusiva)
 * **Titolo**: **Area 3 — Verifiche su video e materiali (`2h = 2/20`) + VerifichIAmo con l'IA — Parte III (`2h` → totale `10/20`)**
 * **Obiettivi operativi di oggi**:
-  1. Progettare e realizzare una **Verifica Multimodale integrata a un video didattico e ai materiali del docente** in crescendo **LOTS → HOTS** (*Fase 5A*).
-  2. Orchestrare i **5 componenti del Kit Valutativo Inclusivo** dentro **Google Classroom** (inclusa l'assegnazione differenziata "invisibile" e il raccordo con la prova orale inclusiva).
-  3. Validare il proprio Kit completo tramite **Peer-Review tra colleghi** (*Fase 5B*) e condividerlo nello **Showcase Finale**.
+  1. Progettare e realizzare una **Verifica Multimodale KSM `40/40/20`** integrata a un video didattico e ai materiali del docente (*Fase 5A in 3 Micro-Step*).
+  2. Orchestrare i **5 componenti del Kit Valutativo Inclusivo** dentro **Google Classroom** (assegnazione differenziata "invisibile" con *Riutilizza post* + raccordo con Moduli Extra A e B).
+  3. Validare il proprio Kit completo tramite **Peer-Review in 5 Semafori** (*Fase 5B*) e condividerlo nello **Showcase Finale**.
 
 ---
 
-### SLIDE 2 — Perché la Valutazione Multimodale Moltiplica l'Inclusione?
-* **Doppio canale cognitivo (Paivio & Mayer)**: unire **immagini/video + voce + testo** aggira il collo di bottiglia della sola lettura per gli alunni con **dislessia (DSA)** e **Italiano L2 (NAI)**.
-* **Attenzione segmentata (*Chunking temporale*)**: per gli studenti con **ADHD**, un video di 3–4 minuti scandito da domande con **minutaggio preciso (*timestamp*)** mantiene alta la concentrazione.
-* **Riascolto senza ansia**: lo studente può mettere in pausa e rivedere i 30 secondi chiave prima di rispondere.
+### SLIDE 2 — Perché la Valutazione Multimodale Include + 4 Regole d'Oro di Mayer
+* **Perché funziona (Paivio & Mayer)**:
+  * **Doppio canale cognitivo**: unire immagini/video + voce + sottotitoli aggira il collo di bottiglia della sola lettura per **DSA** e **Italiano L2 (NAI)**.
+  * **Attenzione segmentata (*Chunking*)**: domande ancorate a un **minutaggio esatto** mantengono alta la concentrazione per studenti con **ADHD**.
+  * **Riascolto senza ansia**: lo studente mette in pausa e rivede i 30 secondi chiave prima di rispondere.
+* **4 Regole d'Oro di Mayer per scegliere il video (controllo da 30")**:
+  1. **Durata 3–5 min** (*Segmenting*);
+  2. **Sottotitoli `CC` attivi** (indispensabili per NAI e per NotebookLM);
+  3. **Voce chiara senza musica invadente** (*Coherence*);
+  4. **Minutaggi espliciti su ogni domanda** (*Signaling*, es. `[02:05–02:45]`).
 
 ---
 
-### SLIDE 3 — La Timeline della Video-Verifica: Domande in Crescendo `LOTS → Ponte → HOTS`
-Come disponiamo le domande lungo un breve video didattico (3–5 minuti):
-1. **`01:10` · Domanda 1–2 (LOTS `1–2` — Osservare e Comprendere)**: *"Guarda dal minuto 00:30 al 01:10: quale fenomeno/elemento compare?"*
-2. **`02:30` · Domanda 3–4 (Ponte `3–4` — Applicare e Collegare)**: *"Metti in pausa prima dell'esperimento: secondo la regola studiata, cosa succederà adesso?"*
-3. **`03:50` · Domanda 5 (HOTS `5` — Valutare / Caccia all'errore)**: *"Uno studente afferma che il video dimostra... Spiega perché non è così (usa la frase-avvio: 'Nel video al minuto... si vede invece che...')"*.
+### SLIDE 3 — La Timeline della Video-Verifica: `LOTS → Ponte → HOTS` & KSM `40/40/20`
+Come disponiamo i **5 quesiti (2 pt ciascuno = 10 pt)** lungo un breve video didattico (3–5 minuti):
+1. **`00:25–01:55` · Q1–Q2 · Asse K (`40% = 4 pt` · LOTS `[A2, B2]`)**: *"Osservare e Comprendere ciò che accade nel video con intervallo esatto"*.
+2. **`02:05–02:55` · Q3–Q4 · Asse S (`40% = 4 pt` · Ponte `[B4, C3]`)**: *"Collegare il passaggio del video con la regola/paragrafo della dispensa"*.
+3. **`03:00–03:35` · Q5 · Asse M (`20% = 2 pt` · HOTS `[A5, B5]`)**: *"Valutazione critica / Caccia all'errore supportata da 2 sentence starters"*.
 
 ---
 
 ### SLIDE 4 — I 3 Percorsi Online Gratuiti (+ 1 Locale Offline)
-1. **Percorso 1 — Google NotebookLM Multimodale**: carichi nello stesso taccuino **la tua dispensa PDF + le tue Slide + il link al video YouTube** → NotebookLM incrocia testo e trascrizione del video generando domande con minutaggio, citazioni cliccabili, Mappa Mentale e Audio Overview!
-2. **Percorso 2 — Google Moduli + Video YouTube Integrato**: 100% dentro Google Workspace (zero account esterni!): clicchi su **`🎬 Aggiungi video`** in Google Moduli e incolli sotto le domande generate da Gemini con feedback automatico.
-3. **Percorso 3 — Edpuzzle collegato a Google Classroom**: il video si mette in pausa da solo nel secondo esatto per mostrare la domanda o far ascoltare la tua **Nota Vocale di supporto**.
-4. **Bonus Locale per il PC Personale — Lumi Education (H5P Desktop)**: crea video interattivi offline esportabili in **1 singolo file `.html`** per Classroom!
+1. **Percorso 1 — Google NotebookLM Multimodale**: carichi nello stesso taccuino **Dispensa PDF + Slide + Link YouTube** → genera domande KSM `40/40/20` che incrociano video e testo con citazioni, Mappa Mentale PNG e Audio Overview!
+2. **Percorso 2 — Google Moduli + Video YouTube Integrato** *(Binario Base)*: 100% dentro Google Workspace (zero account esterni!): clicchi **`🎬 Aggiungi video`** in Google Moduli e incolli sotto i 5 quesiti con *Descrizione* (minutaggio) e feedback automatico.
+3. **Percorso 3 — Edpuzzle collegato a Google Classroom** *(Approfondimento)*: il video si mette in pausa da solo nel secondo esatto per mostrare la domanda o far ascoltare la tua **Nota Vocale di orientamento**.
+4. **Bonus Locale Offline — Lumi Education (H5P Desktop)**: crea video interattivi sul PC personale esportabili in **1 singolo file `.html`** per Classroom!
 
 ---
 
-### SLIDE 5 — I 6 Esempi Pronti per l'Incontro 5 nel Ricettario (Clicca per Aprire il Prompt)
-Nel [Ricettario dei 30 Esempi](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md) trovate i 6 modelli specifici per l'Incontro 5:
-1. **[Esempio #13 — Inglese (3ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-13)**: Video-verifica *Listening* su YouTube in 3 tappe (*Before / While / After watching* con *sentence starters*).
-2. **[Esempio #15 — Storia (3ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-15)**: Taccuino **NotebookLM** che incrocia Dispensa PDF + Video documentario sul Novecento con valutazione delle fonti (`[A5, B5]`).
-3. **[Esempio #19 — Scienze (3ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-19)**: Verifica su video di esperimento scientifico lungo il metodo sperimentale (*Osserva → Ipotizza → Verifica → Caccia all'errore*).
-4. **[Esempio #25 — Arte e Immagine (3ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-25)**: Verifica visiva e multimodale sulle Avanguardie con *"Caccia all'errore nella scheda del museo"*.
-5. **[Esempio #27 — Musica (2ª–3ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-27)**: Verifica multimodale di **Ascolto Guidato** su video/audio musicale (*Vivaldi / Grieg*) da `LOTS` a `HOTS`.
-6. **[Esempio #29 — Educazione Fisica (3ª media)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-29)**: Video-verifica su gesto tecnico-motorio o procedura di **Primo Soccorso** con *"Occhio all'errore motorio"*.
+### SLIDE 5 — Quale Strumento Scelgo Lunedì? Matrice Decisionale & Piano B Tecnico
+* **Confronto rapido in 5 criteri**: *Account studenti* · *GDPR/Workspace* · *Pausa automatica* · *Funziona offline* · *Ideale per…*
+  * **NotebookLM**: progettazione docente (incrocia PDF + Video) + creazione Audio/Mappa.
+  * **Google Moduli + Video**: scelta più immediata e 100% conforme a Google Workspace per tutta la classe.
+  * **Edpuzzle**: ideale per **ADHD / Flipped** (pausa automatica + *Prevent Skipping* + Note Vocali), previa autorizzazione d'istituto.
+  * **Lumi H5P**: zero account, 100% locale e offline (1 file `.html` autonomo).
+* ⚠️ **Trappole di NotebookLM + YouTube & Piano B**:
+  * NotebookLM legge **solo la trascrizione parlata (`CC`)**, non "ascolta" la musica strumentale né analizza clip mute!
+  * **Piano B immediato**: se il video è senza `CC`, musicale (es. Vivaldi) o dimostrativo (es. pallavolo), usa una **video-lezione commentata**, passa a Gemini il blocco **`[M - MINUTAGGI CHIAVE]`** (Esempi #27 e #29), oppure inserisci **Note Vocali** in Edpuzzle.
 
 ---
 
-### SLIDE 6 — 🛠️ LAVORO PRATICO 5 · FASE 5A (`01:00 – 01:50` · 50 minuti)
-### *Costruisci la tua Verifica Integrata a un Video e a un Materiale Proprio*
-1. Scegli un breve video YouTube (3–5 minuti) sul tuo argomento e scegli il tuo percorso (**NotebookLM Multimodale**, **Google Moduli + Video YouTube** o **Edpuzzle**).
-2. Usa il **Prompt della Fase 5A** (dalla [Scheda del Lavoro Pratico 5](../Materiali_Trasversali/02_Schede_Operative_5_Lavori_Pratici.md)) per generare 5 quesiti in crescendo **LOTS → HOTS** con indicazione del minutaggio e *sentence starters*.
-3. Salva la tua verifica multimodale nella cartella Drive → `05_Incontro5_Verifica_Multimodale_e_Kit_Finale`.
+### SLIDE 6 — ⭐ Esempio Guida dal Vivo: Storia 3ª Media (Il Novecento — La Prima guerra mondiale)
+* **Fonti incrociate in NotebookLM**:
+  * 📄 **Mini-Dispensa Easy-to-Read (§1–§4)** ([pronta nel Kit Campione](../Materiali_Trasversali/04_Kit_Materiali_Campione_Pronti_Aula.md#parte-3))
+  * 🎬 **Video YouTube HUB Scuola — *La Prima guerra mondiale*** (`03:46`, `CC` attivi)
+* **Architettura KSM `40/40/20` (10 pt) pronta per Google Moduli + Video**:
+  * **K (`40% = 4 pt`)**: Q1 (`00:25–01:05` Sarajevo 1914) + Q2 (`01:10–01:55` Guerra di trincea).
+  * **S (`40% = 4 pt`)**: Q3 (`02:05–02:45 + §3` Svolta del 1917: uscita Russia + ingresso USA) + Q4 (`02:30–03:15 + §3–§4` Sequenza Caporetto → Piave → Trento e Trieste).
+  * **M (`20% = 2 pt`)**: Q5 HOTS (`03:00–03:35 + §4`) **Caccia all'errore storico** sul dopoguerra (Impero Austro-Ungarico e Germania) con 2 *sentence starters*!
+* *(Nella presentazione HTML: anteprima interattiva della scheda Modulo + accordion espandibile con tutti i 5 quesiti, opzioni e feedback formativi!)*
 
 ---
 
-## ☕ PAUSA CENTRALE (`01:50 – 02:10` · 20 minuti)
-*Ultima pausa del corso (20 minuti)! Al rientro (`02:10`): VerifichIAmo Parte III — Orchestrazione in Classroom, Modulo Extra B (Prova Orale), Peer-Review e Showcase finale!*
+### SLIDE 7 — I 6 Esempi Pronti nel Ricettario + Mini-Playlist Video Testati
+Nel [Ricettario dei 30 Esempi](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md) (tutti aggiornati a **KSM `40/40/20`**) e nella [Mini-Playlist Video Testati](../Materiali_Trasversali/04_Kit_Materiali_Campione_Pronti_Aula.md#parte-3):
+1. **[#13 — Inglese (3ª)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-13)**: Video-Listening *British Council* (*Before* con Word Bank bilingue / *While* / *After* HOTS).
+2. **[⭐ #15 — Storia (3ª · Esempio Guida)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-15)**: NotebookLM Dispensa + Video HUB Scuola (*La Prima guerra mondiale*).
+3. **[#19 — Scienze (3ª)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-19)**: Video Mendel / Circuiti lungo il metodo sperimentale + feedback esatto/errato.
+4. **[#25 — Arte e Immagine (3ª)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-25)**: Video HUB Scuola su Futurismo/Cubismo + *"Caccia all'errore nell'audioguida"*.
+5. **[#27 — Musica (2ª–3ª)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-27)**: Ascolto Guidato (*Vivaldi*) con blocco `[M - MINUTAGGI CHIAVE]` per Piano B strumentale.
+6. **[#29 — Ed. Fisica (3ª)](../Materiali_Trasversali/01_Ricettario_Prompt_30_Esempi_Scuola_Media.md#esempio-29)**: Video fondamentali pallavolo / Primo Soccorso con blocco `[M]` + *sentence starters*.
+
+---
+
+### SLIDE 8 — 🛠️ LAVORO PRATICO 5 · FASE 5A (`01:00 – 01:50` · 50 minuti · 3 Micro-Step)
+### *Dal Video + Dispensa alla Verifica Multimodale KSM `40/40/20`*
+1. **Step 5A.1 (`5 min` · Selezione Video)**: usa un tuo link YouTube (3–5 min, `CC` attivi) oppure scegli subito uno dei 6 video verificati dalla **Mini-Playlist** (o replica l'**Esempio Guida di Storia**).
+2. **Step 5A.2 (`20 min` · NotebookLM Multimodale)**: carica Dispensa PDF + URL YouTube nel tuo taccuino *(Piano B: blocco `[M]` su Gemini se video muto/strumentale)* e genera i **5 quesiti KSM `40/40/20`** con minutaggi, citazioni e feedback.
+3. **Step 5A.3 (`25 min` · Messa in Opera a Doppio Binario)**:
+   * 🟢 **Binario Base**: **Google Moduli + `🎬 Aggiungi video`** (100% Workspace) con *Descrizione* (minutaggio) e *Feedback* in `05_Incontro5_Verifica_Multimodale_e_Kit_Finale`.
+   * 🔵 **Binario Approfondimento**: timeline con pause automatiche e Nota Vocale su **Edpuzzle**, oppure file offline `.html` con **Lumi H5P**.
+
+---
+
+## ☕ SLIDE 9 — PAUSA CENTRALE (`01:50 – 02:10` · 20 minuti)
+*Ultima pausa del corso (20 minuti)! Al rientro (`02:10`): VerifichIAmo Parte III — Mappa del Kit Completo, Orchestrazione in Classroom, Moduli Extra A & B, Fase 5B, Peer-Review e Showcase finale!*
 
 ---
 
@@ -79,39 +111,66 @@ Nel [Ricettario dei 30 Esempi](../Materiali_Trasversali/01_Ricettario_Prompt_30_
 
 ---
 
-### SLIDE 7 — Il Cerchio si Chiude: I 5 Tasselli del tuo Kit Valutativo Inclusivo
-Guarda la tua cartella Google Drive `Corso_Valutare_Per_Crescere`:
-1. 📁 **`01_Incontro1_Studio_Accessibile`**: Scheda *Easy-to-Read* + Glossario + **Mappa Mentale PNG e Audio Overview** (NotebookLM).
-2. 📁 **`02_Incontro2_Verifica_UDL_Multilivello`**: Verifica a **3 Livelli** (`A Facilitata, B Standard, C Potenziamento`) bilanciata **LOTS → HOTS** con *"Caccia all'errore"* + **Skill**.
-3. 📁 **`03_Incontro3_Rubrica_KSM_e_Feedback`**: **Rubrica KSM × Anderson & Krathwohl** in Fogli + **Scheda Autovalutazione** + **Feedback *Feed-Forward* e Micro-Recupero**.
-4. 📁 **`04_Incontro4_Banca_Quesiti_e_Quiz_Digitale`**: **Banca di 10 quesiti in Fogli** + **Google Modulo Quiz ramificato**.
-5. 📁 **`05_Incontro5_Verifica_Multimodale_e_Kit_Finale`**: **Verifica integrata a Video/Materiali** + **Scheda di Regia per la Classe**.
+### SLIDE 10 — Il Cerchio si Chiude: I 5 Componenti del tuo Kit Valutativo Inclusivo
+1. 📁 **Incontro 1 (`01_Incontro1_Studio_Accessibile`)**: Scheda *Easy-to-Read* + Glossario + **Mappa Mentale PNG e Audio Overview** (NotebookLM).
+2. 📁 **Incontro 2 (`02_Incontro2_Verifica_UDL_Multilivello`)**: Verifica a **3 Livelli** (`A Facilitata, B Standard, C Potenziamento`) bilanciata **LOTS → HOTS** con *"Caccia all'errore"* + **Skill**.
+3. 📁 **Incontro 3 (`03_Incontro3_Rubrica_KSM_e_Feedback`)**: **Rubrica KSM `40/40/20`** in Fogli + **Scheda Autovalutazione** + **Feedback *Feed-Forward* e Micro-Recupero da 10'**.
+4. 📁 **Incontro 4 (`Didattica_AS_2025_26 / [Classe]`)**: **Cartelle Drive organiche per classi / Antigravity** (argomento completo) + **Mini-Modulo Quiz ramificato KSM `40/40/20`**.
+5. 📁 **Incontro 5 (`05_Incontro5_Verifica_Multimodale_e_Kit_Finale`)**: **Verifica integrata a Video/Materiali KSM `40/40/20`** + **Scheda di Regia & Simulazione Classroom**.
 
 ---
 
-### SLIDE 8 — Come Orchestrare il Kit in Google Classroom (Inclusione Senza Stigma)
-* **Prima della prova**: pubblichi per tutta la classe il **Pacchetto di Studio (Incontro 1)**, la **Video-Verifica formativa (Incontro 5)** e rendi visibile la **Griglia KSM (Incontro 3)**.
-* **Durante la prova (Assegnazione Differenziata "Invisibile")**: in Classroom usi il menu **`Per: Tutti gli studenti ▾`** per inviare la **Versione A** ai ragazzi con PDP/BES, la **Versione B** al gruppo centrale e la **Versione C** come sfida di potenziamento → **nessuno in classe si sente etichettato!**
-* **Dopo la prova**: restituzione con la **Griglia KSM cliccabile**, compilazione della **Scheda di Autovalutazione (3 min)** e invio del **Micro-Recupero mirato (10 min)**.
-* 📌 **E per l'orale?** Nel [Modulo Extra B](../Moduli_Extra/Modulo_Extra_B_Prova_Orale_Inclusiva.md) trovi i prompt per la **Scaletta "Semi-Muta" dell'interrogazione** e la **Griglia KSM della Prova Orale** (anche per l'Esame di 3ª media)!
+### SLIDE 11 — Orchestrazione in Google Classroom: Inclusione Senza Stigma + *Riutilizza post*
+* **Prima della prova**: pubblichi per tutta la classe il **Pacchetto di Studio (Inc. 1)**, la **Video-Verifica formativa (Inc. 5)** e la **Griglia KSM `40/40/20` (Inc. 3)**.
+* **Durante la prova (Assegnazione Differenziata "Invisibile")**:
+  1. Crea il compito con la **Versione A** + **Importa Griglia KSM da Fogli**; nel menu **`Per: Tutti gli studenti ▾`** deseleziona tutti e spunta solo i destinatari della Versione A.
+  2. ♻️ **Trucco risparmio tempo (`＋ Crea → Riutilizza post`)**: duplica il compito in 10 secondi mantenendo **lo stesso titolo e la stessa Griglia KSM**, sostituisci l'allegato con la **Versione B** (e poi **C**) e seleziona gli altri destinatari!
+* **Dopo la prova**: restituzione con Griglia cliccabile, **Autovalutazione (3 min)** e **Micro-Recupero mirato (10 min)**.
 
 ---
 
-### SLIDE 9 — 🛠️ LAVORO PRATICO 5 · FASE 5B (`02:35 – 03:20` · 45 minuti)
-### *Scheda di Regia Didattica e Peer-Review in 5 Semafori*
-1. **Primi 15 minuti**: genera con Gemini la **"Scheda di Regia Didattica in 1 Pagina"** del tuo Kit (con il prompt della Fase 5B) e salvala in `05_Incontro5_Verifica_Multimodale_e_Kit_Finale`.
-2. **Successivi 30 minuti — Peer-Review in coppia di dipartimento**: scambiati la postazione (o condividi lo schermo) con un collega e verificate insieme i **5 Semafori di Qualità Inclusiva**:
-   * 🟢 **Semaforo 1 (Studio)**: *Easy-to-Read* + Mappa/Audio NotebookLM presenti?
-   * 🟢 **Semaforo 2 (Verifica UDL)**: 3 versioni parallele con *"Caccia all'errore"* HOTS + *scaffolding*?
-   * 🟢 **Semaforo 3 (Rubrica KSM)**: Assi `K (35%), S (40%), M (25%)` con codici `[A-D][1-6]` e verbi osservabili?
-   * 🟢 **Semaforo 4 (Quiz Digitale)**: zero doppie negazioni, 3 opzioni diagnostiche e feedback automatico?
-   * 🟢 **Semaforo 5 (Video & GDPR)**: domande in crescendo LOTS→HOTS sul video e **zero dati personali** in tutte le 5 cartelle?
+### SLIDE 12 — Moduli Extra A & B: Uso Etico a Casa (Flipped) & Prova Orale Inclusiva
+* 📚 **[Modulo Extra A — Uso Etico dell'IA a Casa](../Moduli_Extra/Modulo_Extra_A_Uso_Etico_IA_Alunni_Casa.md)**:
+  * Fondamentale quando assegni una **video-verifica *Flipped*** o un recupero a casa su Classroom.
+  * Include il **Patto di Corresponsabilità IA** per alunni e famiglie (*l'IA chiarisce un dubbio, non scrive al posto tuo la risposta HOTS*).
+* 🗣️ **[Modulo Extra B — Prova Orale Inclusiva](../Moduli_Extra/Modulo_Extra_B_Prova_Orale_Inclusiva.md)**:
+  * Prompt per la **Scaletta "Semi-Muta" per parole-gancio** (ammessa all'interrogazione) + allenamento con Audio/Mappa di NotebookLM.
+  * Prompt per **collegamenti interdisciplinari con "Frasi-Ponte"** e **Griglia KSM `40/40/20` della Prova Orale** (anche per l'Esame di 3ª media).
 
 ---
 
-### SLIDE 10 — Showcase Finale tra Dipartimenti e Piano d'Azione (`03:20 – 04:00` · 40 min)
-* **Galleria plenaria (30')**: presentazione lampo (5 minuti ciascuno) di **4–5 Kit Valutativi Inclusivi completi** realizzati dai docenti delle diverse aree (Lettere, STEM, Lingue, Area Tecnico-Artistica e Motoria).
+### SLIDE 13 — 🛠️ LAVORO PRATICO 5 · FASE 5B (`02:35 – 03:20` · 45 minuti · 3 Micro-Step)
+### *Scheda di Regia, Simulazione Classroom dal Vivo e Peer-Review*
+1. **Step 5B.1 (`10 min` · Scheda di Regia)**: genera con Gemini la **"Scheda di Regia Didattica in 1 Pagina"** del tuo Kit (Prima / Durante / Dopo) e salvala in `05_Incontro5_Verifica_Multimodale_e_Kit_Finale`.
+2. **Step 5B.2 (`15 min` · Simulazione Classroom dal Vivo)**: nella **Classroom di prova** simula l'assegnazione differenziata "invisibile" caricando Versione A + Griglia KSM e duplicando con **`＋ Crea → Riutilizza post`** per la Versione B con lo stesso titolo.
+3. **Step 5B.3 (`20 min` · Peer-Review in Coppia)**: scambia la postazione (o lo schermo) con un collega di dipartimento e completate la **Checklist Interattiva in 5 Semafori** (Slide 14).
+
+---
+
+### SLIDE 14 — Checklist Peer-Review in 5 Semafori (`🟢 OK` / `🟡 Da rifinire` / `🔴 Manca`)
+*(Nella presentazione HTML i 5 semafori sono cliccabili live in aula ed è presente il pulsante **"📋 Copia Checklist Peer-Review"** pronto per Google Documenti o Classroom!)*
+* 🟢 **Semaforo 1 — Studio (`01_Incontro1`)**: *Easy-to-Read* (Lexend, grassetto, glossario) + Mappa/Audio NotebookLM.
+* 🟢 **Semaforo 2 — Verifica UDL (`02_Incontro2`)**: 3 versioni parallele (A, B, C) con *"Caccia all'errore"* HOTS + *scaffolding*.
+* 🟢 **Semaforo 3 — Rubrica KSM (`03_Incontro3`)**: Assi **`K (40%), S (40%), M (20%)`** con codici `[A-D][1-6]`, verbi osservabili + Autovalutazione e Feedback *Feed-Forward*.
+* 🟢 **Semaforo 4 — Drive Organico & Quiz (`Didattica_AS_2025_26`)**: Cartelle Drive per classi + argomento organico + Mini-Modulo Quiz ramificato (zero doppie negazioni, 3 opzioni diagnostiche).
+* 🟢 **Semaforo 5 — Video & GDPR (`05_Incontro5`)**: Domande `LOTS → HOTS` (KSM `40/40/20`) con minutaggio + simulazione Classroom + **ZERO nomi o dati clinici** in tutte le cartelle!
+
+---
+
+### SLIDE 15 — Showcase Finale tra Dipartimenti & Scaletta Lampo (`03:20 – 04:00` · 40 min)
+* **Galleria plenaria (30' — 4–5 Kit, 4–5 minuti ciascuno)** seguendo la **Scaletta Lampo in 3 punti**:
+  1. **Classe e Argomento** (30") — quale unità hai costruito;
+  2. **Lo strumento "salva-tempo"** (2') — quale passaggio del Kit ti fa risparmiare più tempo nella routine settimanale;
+  3. **Come include BES / DSA / NAI** (1'30") — quale scelta UDL (video, mappa, versione A invisibile, feedback) fa la differenza nella tua classe.
 * **Il mio primo passo in classe la prossima settimana (10')**:
-  * Ogni docente sceglie **1 strumento del proprio Kit** da sperimentare subito in classe nei prossimi 7 giorni!
-  * 🔒 **Ultimo controllo Drive e LOGOUT finale dai PC del laboratorio.**
-  * 🎉 **Grazie per il vostro lavoro e buon percorso con "VALUTARE PER CRESCERE"!**
+  * Giro di tavolo rapido: ogni docente dichiara **1 strumento del proprio Kit** che porterà subito in classe nei prossimi 7 giorni!
+
+---
+
+### SLIDE 16 — Conclusione del Corso (20 Ore) & Logout Finale
+* **Messaggio conclusivo**: *"L'IA riduce il tempo di preparazione tecnica, così l'insegnante può dedicare più tempo alla relazione, all'osservazione e alla crescita di ogni studente."*
+* 🔒 **Checklist di uscita dal laboratorio**:
+  1. Verifica che le tue 5 cartelle su Google Drive siano salvate e ordinate;
+  2. Controlla di aver chiuso NotebookLM, Gemini, Classroom e Drive;
+  3. Effettua il **LOGOUT finale** dall'account Google sul PC del laboratorio!
+* 🎉 **Grazie per il vostro lavoro e buon percorso con "VALUTARE PER CRESCERE"!**

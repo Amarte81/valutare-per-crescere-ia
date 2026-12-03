@@ -527,124 +527,139 @@ Articola la prova in 4 quesiti lungo la scala LOTS -> HOTS:
 
 <a id="esempio-13"></a>
 ### Esempio #13 — Inglese (3ª Media · Incontro 5 — Area 3)
-* **Tema**: Verifica multimodale di *Listening & Comprehension* integrata a un video YouTube con **NotebookLM / Edpuzzle**.
+* **Tema**: Verifica multimodale di *Listening & Comprehension* integrata a un video YouTube (es. British Council LearnEnglish Teens) con **NotebookLM / Google Moduli / Edpuzzle**.
 * **Strumento**: **Google NotebookLM** (o **Gemini** su trascrizione YouTube) + **Google Moduli / Edpuzzle**.
-* **Profilo Funzionale**: Supporto bimodale (video + sottotitoli in inglese + domande pre-orientate con minutaggio).
-* **Scala Cognitiva**: `LOTS [A2, B2] → Ponte [B3] → HOTS [B5, D5]`.
+* **Profilo Funzionale**: Supporto bimodale (video + sottotitoli in inglese + Word Bank visiva/bilingue per A1/NAI + minutaggi guida).
+* **Scala Cognitiva & KSM (`40/40/20`)**: `K — LOTS [A1, A2, B2] (40%) → S — Ponte [B3] (40%) → M — HOTS [B5, D5] (20%)`.
 
 ```text
-[R] Agisci come docente di Inglese di 3ª media.
-[C] Classe 3ª media (13-14 anni, livello A2) — Verifica di comprensione audiovisiva su un breve video YouTube (3-4 minuti) su un tema di cultura/attualità (es. "Environment & Recycling" o "London Landmarks").
-[N] A partire dalla trascrizione/fonte del video caricata nel taccuino, progetta una scheda di video-comprensione in 3 fasi:
-- Fase 1 (Before watching - Attivazione [A1]): 5 parole chiave che sentiranno nel video con traduzione e minuto in cui compaiono;
-- Fase 2 (While watching - LOTS/Ponte [A2, B2]): 4 domande a scelta multipla (3 opzioni) ordinate cronologicamente con indicazione esatta del minutaggio "[Watch from 0:45 to 1:20]";
-- Fase 3 (After watching - HOTS [B5, D5]): 1 domanda di opinione personale in inglese guidata da 3 sentence starters ("In my opinion...", "I think the most important tip is... because...").
-[A] Domande brevi in inglese chiaro, consegne tradotte anche in italiano tra parentesi per garantire che tutti comprendano cosa è richiesto.
-[F] Scheda pronta per Google Moduli + Video YouTube o Edpuzzle.
+[R] Agisci come docente di Inglese di 3ª media esperto in didattica inclusiva (UDL, DSA, A1/NAI).
+[C] Classe 3ª media (13-14 anni, livello A2) — Verifica di comprensione audiovisiva su un breve video YouTube (3-4 minuti, sottotitoli CC attivi in inglese) su un tema di cultura/attualità (es. "A day around London" o "Environment & Recycling").
+[N] A partire dalla trascrizione/fonte del video caricata nel taccuino, progetta una scheda di video-comprensione in 3 fasi bilanciata KSM 40/40/20 (5 quesiti × 2 pt = 10 pt):
+- Fase 1 (Before watching — Attivazione & Word Bank [A1]): tabella con 5 parole chiave del video + traduzione in italiano + emoji/contesto d'uso + minuto in cui compaiono (supporto A1/NAI);
+- Fase 2 (While watching — K 40% [A2, B2] + S 40% [B3]): 4 domande a scelta multipla (3 opzioni A, B, C, zero doppie negazioni) ordinate cronologicamente con minutaggio esatto "[Watch from 0:45 to 1:20]";
+- Fase 3 (After watching — M 20% HOTS [B5, D5]): 1 domanda di opinione personale o "Spot the mistake" in inglese guidata da 3 sentence starters ("In my opinion...", "I think the most important tip is... because...", "In the video at 02:10 we see that...").
+[A] Domande brevi in inglese chiaro, consegne tradotte anche in italiano tra parentesi; aggiungi per ogni quesito a scelta multipla il feedback formativo (per risposta esatta e per risposta errata con rimando al minuto da riascoltare).
+[F] Testo strutturato pronto per copia-incolla in Google Moduli + Video YouTube o Edpuzzle.
 ```
 
 ---
 
 <a id="esempio-15"></a>
-### Esempio #15 — Storia (3ª Media · Incontro 5 — Area 3)
-* **Tema**: Percorso multimodale su **Google NotebookLM** (Dispensa PDF + Video documentario YouTube sul Novecento) con Mappa Mentale, Audio Overview e verifica sulle fonti.
-* **Strumento**: **Google NotebookLM** (`notebooklm.google`).
-* **Profilo Funzionale**: Apprendimento multisensoriale (visivo + uditivo + testuale) e preparazione al colloquio d'esame.
-* **Scala Cognitiva**: `LOTS [B2] → Ponte [B4] → HOTS [A5, B5]`.
+### Esempio #15 — Storia (3ª Media · Incontro 5 — Area 3 · ⭐ Esempio Guida Ufficiale)
+* **Tema**: Percorso multimodale su **Google NotebookLM** (Dispensa PDF del docente + Video YouTube HUB Scuola sul Novecento: *La Prima guerra mondiale 1914–1918*) con Tabella *Causa → Evento → Conseguenza*, Mappa Mentale, Audio Overview e micro-verifica KSM `40/40/20`.
+* **Strumento**: **Google NotebookLM** (`notebooklm.google`) + **Google Moduli con Video YouTube** (o **Edpuzzle**).
+* **Profilo Funzionale**: Apprendimento multisensoriale (visivo + uditivo + testuale) con citazioni verificabili e preparazione al colloquio d'esame.
+* **Scala Cognitiva & KSM (`40/40/20`)**: `K — LOTS [A2, B2] (40%) → S — Ponte [B4, C3] (40%) → M — HOTS [A5, B5] (20%)`.
+* **Output svolto completo dalla A alla Z**: vedi [Capitolo 3 della Dispensa Incontro 5](../Incontro_5/Incontro_5_Dispensa_Studio_Approfondito.md#capitolo-3--esempio-guida-completo-dalla-a-alla-z-storia-3ª-media-il-novecento) e la [Mini-Dispensa + Link Video pronti in aula](04_Kit_Materiali_Campione_Pronti_Aula.md#parte-3).
 
 ```text
-[Prompt da inserire nella chat di Google NotebookLM dopo aver caricato la dispensa PDF del docente e un video documentario YouTube]
+[Prompt da inserire nella chat di Google NotebookLM dopo aver caricato la dispensa PDF del docente e il video YouTube sul Novecento con sottotitoli CC attivi]
 
-Basandoti ESCLUSIVAMENTE sulla dispensa e sul video caricati in questo taccuino (indicando sempre le citazioni delle fonti):
-1. Costruisci una Tabella Causa -> Evento -> Conseguenza con i 4 passaggi fondamentali spiegati con frasi brevi ad alta leggibilità (max 15 parole per cella);
-2. Genera 5 domande di verifica progressiva (LOTS -> HOTS):
-   - 2 domande di comprensione dei fatti principali [B2];
-   - 2 domande di confronto tra ciò che mostra il video e ciò che approfondisce la dispensa [B4];
-   - 1 domanda HOTS di valutazione di una fonte storica citata nei materiali [A5, B5], fornendo 2 incipit guidati ("Questa fonte ci permette di capire che...", "Il punto di vista dell'autore è...") per supportare gli studenti nell'argomentazione.
+Basandoti ESCLUSIVAMENTE sulla dispensa e sul video YouTube caricati in questo taccuino (riportando sempre le citazioni puntuali — minuto esatto del video e/o paragrafo della dispensa — per ogni risposta):
+1. Costruisci una Tabella "Causa -> Evento -> Conseguenza" con i 4 passaggi chiave del periodo (frasi brevi ad alta leggibilità, max 15 parole per cella);
+2. Genera una micro-verifica multimodale KSM 40/40/20 (5 quesiti da 2 punti = 10 punti) in crescendo LOTS -> Ponte -> HOTS, pronta per Google Moduli + Video YouTube:
+   - Q1 e Q2 (Asse K · 40% · LOTS [A2, B2]): 2 domande a scelta multipla (3 opzioni A, B, C, zero doppie negazioni) sui fatti principali mostrati nel video, con indicazione dell'intervallo esatto "[Guarda dal minuto ... al minuto ...]";
+   - Q3 e Q4 (Asse S · 40% · Ponte [B4, C3]): 2 domande a scelta multipla che mettono in relazione il video con la dispensa (es. svolta del 1917 o sequenza cronologica), citando sia il minuto del video sia il paragrafo della dispensa;
+   - Q5 (Asse M · 20% · HOTS [A5, B5]): 1 domanda aperta di "Caccia all'errore storico / valutazione della fonte" con 2 sentence starters guidati ("Nel video al minuto ... si vede invece che...", "Confrontando il video con la dispensa capiamo che...").
+3. Per ogni quesito inserisci: Suggerimento (campo Descrizione di Google Moduli), risposta esatta, feedback formativo per risposta esatta e feedback formativo per risposta errata (che rimandi al minuto esatto da rivedere).
 ```
 
 ---
 
 <a id="esempio-19"></a>
 ### Esempio #19 — Scienze (3ª Media · Incontro 5 — Area 3)
-* **Tema**: Verifica integrata a un video di esperimento scientifico (Leggi della genetica di Mendel o Elettricità/Circuiti) basata sul metodo sperimentale (`Osservare → Ipotizzare → Verificare`).
-* **Strumento**: **Google Gemini (*Thinking*)** + **Google Moduli con Video YouTube** (o **Edpuzzle**).
-* **Profilo Funzionale**: Apprendimento esperienziale e visivo.
-* **Scala Cognitiva**: `LOTS [A2, B2] → Ponte [C3, B4] → HOTS [C5, B6]`.
+* **Tema**: Verifica integrata a un video di esperimento scientifico (Leggi della genetica di Mendel o Elettricità/Circuiti) basata sul metodo sperimentale (`Osservare → Ipotizzare → Verificare → Valutare`).
+* **Strumento**: **Google NotebookLM** / **Google Gemini (*Thinking*)** + **Google Moduli con Video YouTube** (o **Edpuzzle**).
+* **Profilo Funzionale**: Apprendimento esperienziale e visivo, ancorato ai momenti chiave dell'esperimento.
+* **Scala Cognitiva & KSM (`40/40/20`)**: `K — LOTS [A2, B2] (40%) → S — Ponte [B3, B4] (40%) → M — HOTS [C5] (20%)`.
 
 ```text
-[R] Agisci come docente di Scienze di 3ª media.
-[C] Classe 3ª media (13-14 anni) — Verifica multimodale basata su un breve video di un esperimento scientifico di laboratorio (es. circuito elettrico in serie e in parallelo, oppure incroci di Mendel).
-[N] Progetta 5 domande in crescendo cognitivo lungo le fasi del metodo scientifico (LOTS -> HOTS) da inserire sotto il video in Google Moduli o lungo la timeline di Edpuzzle:
-- Q1 (Minuto iniziale - Osservazione [A2]): quali materiali/variabili sono presenti all'inizio dell'esperimento?
-- Q2 (Prima della prova - Ipotesi [B3]): "Metti in pausa il video prima dell'esperimento: secondo la legge studiata, cosa accadrà se svitiamo la prima lampadina nel circuito in serie?" (3 opzioni);
-- Q3 (Dopo l'esperimento - Comprensione [B2]): spiegazione del fenomeno osservato nel video;
-- Q4 (Analisi [B4]): confronto tra i due casi mostrati nel video;
-- Q5 (HOTS - Valutazione/Caccia all'errore sperimentale [C5]): "Uno studente sostiene che... Spiega perché l'esperimento del video dimostra il contrario" (con frase-avvio guidata).
-[A] Frasi brevi, lessico scientifico evidenziato in grassetto e feedback formativo per ogni quesito.
-[F] Testo completo pronto per Google Moduli o Edpuzzle.
+[R] Agisci come docente di Scienze di 3ª media esperto in metodo sperimentale e didattica inclusiva UDL.
+[C] Classe 3ª media (13-14 anni) — Verifica multimodale basata su un breve video di un esperimento/spiegazione scientifica (3-5 minuti, es. leggi di Mendel o circuiti elettrici in serie e in parallelo).
+[N] Progetta 5 domande KSM 40/40/20 (2 pt ciascuna = 10 pt) in crescendo cognitivo lungo le fasi del metodo scientifico (LOTS -> HOTS) da inserire sotto il video in Google Moduli o lungo la timeline di Edpuzzle:
+- Q1 (Asse K · Osservazione [A2] · "[Guarda da 0:00 a 0:50]"): quali materiali/caratteri o variabili sono presenti all'inizio? (3 opzioni A, B, C);
+- Q2 (Asse K · Comprensione [B2] · "[Guarda da 0:50 a 1:50]"): spiegazione chiara del fenomeno osservato nel video (3 opzioni);
+- Q3 (Asse S · Ipotesi prima della prova [B3] · "[Metti in pausa a 1:50]"): "Secondo la legge studiata, cosa accadrà adesso se...?" (3 opzioni);
+- Q4 (Asse S · Analisi [B4] · "[Guarda da 2:00 a 3:00]"): confronto tra i due casi mostrati nel video e la regola scritta nella dispensa (3 opzioni);
+- Q5 (Asse M · HOTS — Caccia all'errore sperimentale [C5]): "Uno studente sostiene che... Spiega perché l'esperimento del video dimostra il contrario" supportata da 2 sentence starters guidati ("Nell'esperimento al minuto ... si osserva invece che...", "Questo dimostra la regola secondo cui...").
+[A] Frasi brevi, zero doppie negazioni, lessico scientifico spiegato tra parentesi; aggiungi per ogni quesito il Suggerimento (Descrizione) e il feedback formativo sia per risposta esatta sia per risposta errata (con minuto da rivedere).
+[F] Testo strutturato pronto per copia-incolla in Google Moduli + Video YouTube o Edpuzzle.
 ```
 
 ---
 
 <a id="esempio-25"></a>
 ### Esempio #25 — Arte e Immagine (3ª Media · Incontro 5 — Area 3)
-* **Tema**: Verifica visiva e multimodale sulle Avanguardie del Novecento (*Impressionismo, Espressionismo, Cubismo, Futurismo*) integrata a un breve video documentario/tour museale e alle schede del docente.
+* **Tema**: Verifica visiva e multimodale sulle Avanguardie del Novecento (*Impressionismo, Espressionismo, Cubismo, Futurismo*) integrata a un breve video didattico (es. HUB Scuola *Come leggere il Futurismo / Cubismo*) e alle schede del docente.
 * **Strumento**: **Google NotebookLM** (Dispensa/Slide + Video YouTube) + **Google Moduli con Video YouTube** (o **Edpuzzle**).
 * **Profilo Funzionale**: Apprendimento multisensoriale (video + immagini di opere + minutaggi guida) basato sul riconoscimento visivo dello stile anziché sulla sola memorizzazione di date.
-* **Scala Cognitiva**: `LOTS [B1, B2] → Ponte [B3, B4] → HOTS [B5, B6]`.
+* **Scala Cognitiva & KSM (`40/40/20`)**: `K — LOTS [B1, B2] (40%) → S — Ponte [B3, B4] (40%) → M — HOTS [B5, B6] (20%)`.
 
 ```text
 [R] Agisci come docente di Arte e Immagine di 3ª media esperto in didattica visiva e valutazione multimodale inclusiva.
-[C] Classe 3ª media (13-14 anni) — Argomento: Riconoscere e comprendere il linguaggio visivo di Impressionismo, Espressionismo, Cubismo e Futurismo attraverso un breve video didattico (3-5 minuti) e le immagini delle opere caricate dal docente.
-[N] Incrociando il video YouTube e i materiali sulle Avanguardie, progetta una micro-verifica multimodale di 6 quesiti in crescendo LOTS -> HOTS:
-- Q1-Q2 (LOTS [B1, B2]): osservando l'opera mostrata nel video (con indicazione del minutaggio "[Guarda da 0:30 a 1:15]"), individuare il movimento artistico in base a pennellata, colore o scomposizione delle forme (3 opzioni A, B, C);
-- Q3-Q4 (Ponte [B3, B4]): mettere in relazione la scelta stilistica spiegata nel video (es. scomposizione da più punti di vista in Picasso o linee di velocità in Boccioni) con la scheda del docente;
-- Q5 (HOTS - Valutare [B5]): "Caccia all'errore nell'audioguida del museo": individuare 1 errore stilistico o storico nascosto in una breve descrizione di un quadro celebre;
-- Q6 (HOTS - Creare [B6]): breve scelta espressiva UDL (scrivere una didascalia di 3 righe per un museo per ragazzi OPPURE descrivere come fotograferesti un'aula scolastica in stile Cubista o Futurista, con 2 sentence starters di supporto).
-[A] Frasi brevi, zero doppie negazioni, lessico artistico spiegato tra parentesi (es. "prospettiva", "pennellata"), indicazione dell'opera di pubblico dominio/minutaggio per ogni quesito e feedback formativo che aiuti lo studente a "vedere" l'elemento visivo chiave.
-[F] Testo completo pronto per Google Moduli con Video YouTube integrato, NotebookLM o Edpuzzle.
+[C] Classe 3ª media (13-14 anni) — Argomento: Riconoscere e comprendere il linguaggio visivo di Impressionismo, Cubismo e Futurismo attraverso un breve video didattico (3-5 minuti, CC attivi) e le schede caricate dal docente.
+[N] Incrociando il video YouTube e i materiali sulle Avanguardie, progetta una micro-verifica multimodale KSM 40/40/20 (5 quesiti × 2 pt = 10 pt, più 1 opzione creativa bonus):
+- Q1-Q2 (Asse K · 40% · LOTS [B1, B2]): osservando l'opera mostrata nel video (con minutaggio esatto "[Guarda da 0:30 a 1:15]"), individuare il movimento artistico in base a pennellata, colore o scomposizione delle forme (3 opzioni A, B, C);
+- Q3-Q4 (Asse S · 40% · Ponte [B3, B4]): mettere in relazione la scelta stilistica spiegata nel video (es. scomposizione da più punti di vista in Picasso o linee di velocità in Boccioni) con la scheda del docente (3 opzioni);
+- Q5 (Asse M · 20% · HOTS — Valutare/Creare [B5, B6]): "Caccia all'errore nell'audioguida del museo" (individuare 1 errore stilistico o storico in una breve descrizione di un quadro) OPPURE breve didascalia UDL di 3 righe per un museo per ragazzi, con 2 sentence starters di supporto ("Osservando l'opera al minuto ... noto che...", "L'errore nell'audioguida è ... perché lo stile del movimento usa invece...").
+[A] Frasi brevi, zero doppie negazioni, lessico artistico spiegato tra parentesi (es. "prospettiva", "dinamismo"), campo Descrizione/Suggerimento e feedback formativo (risposta esatta + risposta errata con elemento visivo da riosservare nel video).
+[F] Testo strutturato pronto per copia-incolla in Google Moduli con Video YouTube integrato, NotebookLM o Edpuzzle.
 ```
 
 ---
 
 <a id="esempio-27"></a>
 ### Esempio #27 — Musica (2ª o 3ª Media · Incontro 5 — Area 3)
-* **Tema**: Verifica multimodale di **Ascolto Guidato** integrata a un video/audio musicale su YouTube (es. *La Primavera* di Vivaldi, *Quinta Sinfonia* di Beethoven o un brano Jazz/Colonna sonora).
-* **Strumento**: **Google Gemini** + **Google Moduli con Video YouTube** (o **Edpuzzle**).
+* **Tema**: Verifica multimodale di **Ascolto Guidato** integrata a un video/audio musicale su YouTube (es. *La Primavera* di Vivaldi o *In the Hall of the Mountain King* di Grieg).
+* **Strumento**: **Google Gemini** (con minutaggi del docente per brani strumentali) oppure **NotebookLM** (se si usa una video-lezione commentata) + **Google Moduli con Video YouTube / Edpuzzle**.
 * **Profilo Funzionale**: Canale uditivo primario; domande ancorate a minutaggi precisi del brano.
-* **Scala Cognitiva**: `LOTS [A1, B2] → Ponte [B3, B4] → HOTS [B5, B6]`.
+* **Scala Cognitiva & KSM (`40/40/20`)**: `K — LOTS [A1, B2] (40%) → S — Ponte [B3, B4] (40%) → M — HOTS [B5, B6] (20%)`.
+
+> ⚠️ **Nota tecnica (Piano B per video strumentali):** NotebookLM e Gemini su YouTube leggono la **trascrizione parlata**, non la partitura strumentale. Se usi una **video-lezione commentata** puoi caricarla direttamente in NotebookLM; se usi l'**esecuzione solo musicale**, compila il blocco `[M - MINUTAGGI CHIAVE]` nel prompt qui sotto così l'IA costruirà domande e feedback perfettamente sincronizzati!
 
 ```text
-[R] Agisci come docente di Musica nella Scuola Secondaria di I grado.
-[C] Classe 2ª/3ª media — Verifica di ascolto guidato integrata al video/audio di un brano celebre (es. "La Primavera" di A. Vivaldi, 1° movimento, oppure "In the Hall of the Mountain King" di E. Grieg).
-[N] Progetta una scheda di ascolto digitale di 5 quesiti lungo la scala LOTS -> HOTS riferiti a momenti precisi dell'ascolto:
-- Q1 (Timbro e Organico - LOTS [A1]): quali strumenti solisti o famiglie orchestrali emergono nella prima sezione?
-- Q2 (Dinamica e Agogica - LOTS/Ponte [B2]): come cambiano intensità (piano/forte/crescendo) e velocità (tempo) nel passaggio centrale?
-- Q3 (Struttura e Forma - Ponte [B3, B4]): riconoscere il ritorno del tema principale (ritornello) rispetto agli episodi descrittivi;
-- Q4 (Analisi espressiva - HOTS [B4, B5]): quale immagine o scena il compositore dipinge con i suoni in questo episodio e con quale mezzo musicale la ottiene (es. trilli degli archi = canto degli uccelli)?
-- Q5 (Valutazione/Creazione - HOTS [B6]): se dovessi usare questo brano come colonna sonora di una scena cinematografica di oggi, quale scena sceglieresti e perché? (con 2 sentence starters di supporto).
-[A] Domande chiare, lessico musicale spiegato tra parentesi (es. "timbro = la voce dello strumento") e feedback formativo per i quesiti a scelta multipla.
-[F] Testo pronto per Google Moduli + Video YouTube o Edpuzzle.
+[R] Agisci come docente di Musica nella Scuola Secondaria di I grado esperto in didattica inclusiva UDL.
+[C] Classe 2ª/3ª media — Verifica di ascolto guidato integrata al video/audio di un brano celebre (es. "La Primavera" di A. Vivaldi, 1° movimento Allegro, oppure "In the Hall of the Mountain King" di E. Grieg).
+[M - MINUTAGGI CHIAVE FORNITI DAL DOCENTE (compila se il video è solo strumentale)]
+- 0:00–0:33: Ritornello (tutti gli archi, clima gioioso)
+- 0:34–1:06: Episodio 1 — Canto degli uccelli (violini solisti con trilli)
+- 1:07–1:42: Episodio 2 — Ruscello e brezza (note ribattute e morbide)
+- 1:43–2:15: Episodio 3 — Temporale (tremoli, scale rapide, dinamica forte)
+[N] Progetta una scheda di ascolto digitale KSM 40/40/20 (5 quesiti × 2 pt = 10 pt) lungo la scala LOTS -> HOTS riferiti ai minutaggi sopra:
+- Q1 (Asse K · Timbro e Organico — LOTS [A1]): quali strumenti solisti o famiglie orchestrali emergono nell'intervallo [0:34–1:06]? (3 opzioni A, B, C);
+- Q2 (Asse K · Dinamica e Agogica — LOTS [B2]): come cambiano intensità (piano/forte) e carattere nel passaggio del temporale [1:43–2:15]? (3 opzioni);
+- Q3 (Asse S · Struttura e Forma — Ponte [B3]): riconoscere il ritorno del tema principale (ritornello) rispetto agli episodi descrittivi (3 opzioni);
+- Q4 (Asse S · Analisi espressiva — Ponte [B4]): collegare il mezzo musicale ascoltato (es. trilli / tremoli) all'immagine del sonetto di Vivaldi (3 opzioni);
+- Q5 (Asse M · Valutazione/Creazione — HOTS [B5, B6]): "Se dovessi usare il passaggio [1:43–2:15] come colonna sonora di una scena cinematografica di oggi, quale scena sceglieresti e perché?" supportata da 2 sentence starters ("Sceglierei questo passaggio per una scena in cui...", "Gli elementi musicali che mi aiutano a creare questa atmosfera sono...").
+[A] Domande chiare, zero doppie negazioni, lessico musicale spiegato tra parentesi (es. "timbro = la voce dello strumento"), campo Suggerimento (Descrizione) e feedback formativo sia per risposta esatta sia per risposta errata (con minutaggio da riascoltare).
+[F] Testo strutturato pronto per copia-incolla in Google Moduli + Video YouTube o Edpuzzle.
 ```
 
 ---
 
 <a id="esempio-29"></a>
 ### Esempio #29 — Educazione Fisica (3ª Media · Incontro 5 — Area 3)
-* **Tema**: Verifica multimodale su video di un gesto tecnico-motorio o di Primo Soccorso / Sicurezza (es. *fondamentale del palleggio/bagher* oppure *catena del soccorso e posizione laterale di sicurezza*).
-* **Strumento**: **Google Gemini** + **Google Moduli con Video YouTube** (o **Edpuzzle**).
+* **Tema**: Verifica multimodale su video di un gesto tecnico-motorio o di Primo Soccorso / Sicurezza (es. *fondamentali della pallavolo: palleggio/bagher* oppure *catena del soccorso e posizione laterale di sicurezza*).
+* **Strumento**: **Google Gemini** (con minutaggi del docente se il video è dimostrativo/muto) o **NotebookLM** (se il video è spiegato a voce) + **Google Moduli con Video YouTube / Edpuzzle**.
 * **Profilo Funzionale**: Osservazione visiva del movimento scomposto in fasi (*analisi biomeccanica/procedurale accessibile*).
-* **Scala Cognitiva**: `LOTS [C1, B2] → Ponte [C3, C4] → HOTS [C5]`.
+* **Scala Cognitiva & KSM (`40/40/20`)**: `K — LOTS [C1, C2] (40%) → S — Ponte [C3, C4] (40%) → M — HOTS [C5] (20%)`.
+
+> ⚠️ **Nota tecnica (Piano B per video dimostrativi):** se il video mostra il gesto tecnico con solo sottofondo musicale o poche parole, compila il blocco `[M - MINUTAGGI CHIAVE]` nel prompt qui sotto (oppure aggiungi note vocali in Edpuzzle).
 
 ```text
-[R] Agisci come docente di Educazione Fisica di 3ª media.
-[C] Classe 3ª media (13-14 anni) — Verifica multimodale associata a un breve video dimostrativo (2-3 minuti) su [es. "Il fondamentale del bagher nella pallavolo" oppure "Cosa fare e cosa NON fare nel Primo Soccorso a scuola"].
-[N] Progetta 5 quesiti lungo la scala LOTS -> HOTS che guidino lo studente nell'osservazione attiva del video:
-- Q1 [C1 - Ricordare la sequenza]: rimettere nel giusto ordine le 3 fasi della procedura mostrata nel video;
-- Q2 [C2 - Comprendere il perché]: perché nel video viene spiegato di tenere [es. le gambe piegate / oppure di verificare prima la sicurezza della scena]?
-- Q3 [C3 - Applicare]: in una situazione simulata in palestra, quale azione immediata compi?
-- Q4-Q5 [C4, C5 - HOTS "Occhio all'Errore Motorio/Procedurale"]: osservando l'esecuzione sbagliata mostrata nella seconda parte del video (o descritta nel quesito), individua qual è l'errore di postura/procedura, quale conseguenza provoca e come va corretto.
-[A] Consegne brevi, 3 opzioni chiare e feedback formativo immediato.
-[F] Testo pronto per Google Moduli + Video YouTube o Edpuzzle.
+[R] Agisci come docente di Educazione Fisica di 3ª media esperto in didattica inclusiva UDL e analisi del gesto motorio.
+[C] Classe 3ª media (13-14 anni) — Verifica multimodale associata a un breve video dimostrativo (2-4 minuti) su [es. "I fondamentali della pallavolo: palleggio e bagher" oppure "Cosa fare e cosa NON fare nel Primo Soccorso a scuola"].
+[M - MINUTAGGI CHIAVE FORNITI DAL DOCENTE (compila se il video ha poco parlato)]
+- 0:00–0:50: Posizione di attesa (piedi, ginocchia piegate, baricentro basso)
+- 0:51–1:45: Impatto con la palla / sequenza corretta del gesto
+- 1:46–2:30: Errore frequente da evitare (es. braccia piegate nel bagher / manovra errata)
+[N] Progetta 5 quesiti KSM 40/40/20 (2 pt ciascuno = 10 pt) lungo la scala LOTS -> HOTS che guidino lo studente nell'osservazione attiva del video:
+- Q1 (Asse K · LOTS [C1] · "[Guarda 0:00–0:50]"): rimettere nel giusto ordine le 3 fasi della posizione di partenza mostrate nel video (3 opzioni A, B, C);
+- Q2 (Asse K · LOTS [C2] · "[Guarda 0:51–1:45]"): perché nel video viene spiegato di tenere [es. le ginocchia piegate e le braccia distese / oppure di verificare prima la sicurezza della scena]? (3 opzioni);
+- Q3 (Asse S · Ponte [C3]): in una situazione reale simulata in palestra, quale azione immediata compi? (3 opzioni);
+- Q4 (Asse S · Ponte [C4] · "[Guarda 1:46–2:30]"): confronta il gesto corretto e l'esecuzione errata individuando quale dettaglio posturale cambia l'esito (3 opzioni);
+- Q5 (Asse M · HOTS — "Occhio all'Errore Motorio/Procedurale" [C5]): descrivi una breve esecuzione sbagliata in palestra e chiedi allo studente di individuare l'errore, spiegarne la conseguenza e proporre la correzione, fornendo 2 sentence starters di supporto ("L'errore che noto al minuto ... riguarda...", "Per correggere il gesto e prevenire il problema bisogna invece...").
+[A] Consegne brevi, zero doppie negazioni, 3 opzioni diagnostiche chiare, campo Suggerimento (Descrizione) e feedback formativo sia per risposta esatta sia per risposta errata (con minutaggio da riosservare).
+[F] Testo strutturato pronto per copia-incolla in Google Moduli + Video YouTube o Edpuzzle.
 ```
